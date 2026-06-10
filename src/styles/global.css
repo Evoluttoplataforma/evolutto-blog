@@ -1,0 +1,19 @@
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/700.css';
+@import '@fontsource/inter/800.css';
+
+body { font-family: 'Inter', sans-serif; }
+
+/* Tipografia do conteúdo do post */
+.prose-evolutto { color: #3f424b; line-height: 1.8; }
+.prose-evolutto h2 { font-size: 1.6rem; font-weight: 700; color: #18191b; margin: 2.4rem 0 1rem; letter-spacing: -0.02em; }
+.prose-evolutto h3 { font-size: 1.25rem; font-weight: 700; color: #18191b; margin: 2rem 0 .75rem; }
+.prose-evolutto p { margin: 1rem 0; }
+.prose-evolutto ul { margin: 1rem 0; padding-left: 1.25rem; list-style: disc; }
+.prose-evolutto li { margin: .4rem 0; }
+.prose-evolutto a { color: #3363ff; font-weight: 600; text-decoration: underline; }
+.prose-evolutto blockquote { border-left: 3px solid #3363ff; padding-left: 1rem; color: #57534e; font-style: italic; margin: 1.5rem 0; }
+.prose-evolutto strong { color: #18191b; }
+.prose-evolutto img { border-radius: 1rem; margin: 1.5rem 0; }

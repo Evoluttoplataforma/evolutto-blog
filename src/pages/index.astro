@@ -1,0 +1,56 @@
+---
+import { getCollection } from 'astro:content';
+import BlogLayout from '../layouts/BlogLayout.astro';
+
+const posts = (await getCollection('posts', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+const [featured, ...rest] = posts;
+const fmt = (d: Date) => d.toLocaleDateString('pt-BR', { day: '2-digit', month: 'short', year: 'numeric' });
+---
+
+<BlogLayout title="Blog Evolutto — Consultoria digital, escala e produtização">
+  <!-- Hero -->
+  <section class="relative bg-evolutto-black text-white overflow-hidden">
+    <div class="absolute top-[-20%] left-1/2 -translate-x-1/2 w-[70%] h-80 bg-evolutto-blue/25 blur-[130px] rounded-full"></div>
+    <div class="relative z-10 max-w-5xl mx-auto px-6 py-16 lg:py-20 text-center">
+      <span class="text-[12px] font-bold uppercase tracking-[0.18em] text-evolutto-blue">Blog Evolutto</span>
+      <h1 class="text-4xl lg:text-6xl font-extrabold tracking-tighter mt-4 mb-4 leading-[1.05]">As últimas tendências sobre o universo da <span class="text-evolutto-blue">consultoria</span>.</h1>
+      <p class="text-lg text-gray-400 max-w-2xl mx-auto">Estratégia, escala, produtização e os insights da equipe Evolutto para você crescer sua consultoria.</p>
+    </div>
+  </section>
+
+  <div class="max-w-5xl mx-auto px-6 py-14 lg:py-20">
+    {featured && (
+      <a href={`/${featured.slug}`} class="group grid md:grid-cols-2 gap-8 items-center mb-16 bg-[#F3F3F1] rounded-[2rem] overflow-hidden border border-gray-200 hover:shadow-xl transition-shadow">
+        <div class="aspect-[16/10] md:h-full bg-evolutto-gradient relative overflow-hidden">
+          {featured.data.cover && <img src={featured.data.cover} alt={featured.data.title} class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />}
+        </div>
+        <div class="p-8">
+          <span class="text-[0.6rem] font-bold uppercase tracking-widest text-evolutto-blue">{featured.data.category}</span>
+          <h2 class="text-2xl lg:text-3xl font-bold tracking-tight text-gray-900 mt-3 mb-3 leading-tight">{featured.data.title}</h2>
+          <p class="text-gray-500 leading-relaxed mb-5">{featured.data.description}</p>
+          <div class="flex items-center gap-3 text-xs text-gray-400">
+            <span>{featured.data.author}</span><span>·</span><span>{fmt(featured.data.pubDate)}</span>
+          </div>
+        </div>
+      </a>
+    )}
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      {rest.map((p) => (
+        <a href={`/${p.slug}`} class="group bg-white rounded-[1.5rem] border border-gray-200 overflow-hidden hover:shadow-lg transition-all flex flex-col">
+          <div class="aspect-[16/10] bg-evolutto-gradient relative overflow-hidden">
+            {p.data.cover && <img src={p.data.cover} alt={p.data.title} class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />}
+          </div>
+          <div class="p-6 flex flex-col flex-1">
+            <span class="text-[0.6rem] font-bold uppercase tracking-widest text-evolutto-blue mb-2">{p.data.category}</span>
+            <h3 class="text-lg font-bold tracking-tight text-gray-900 leading-snug mb-2">{p.data.title}</h3>
+            <p class="text-sm text-gray-500 leading-relaxed flex-1">{p.data.description}</p>
+            <div class="mt-4 text-xs text-gray-400">{fmt(p.data.pubDate)}</div>
+          </div>
+        </a>
+      ))}
+    </div>
+  </div>
+</BlogLayout>

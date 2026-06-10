@@ -1,0 +1,56 @@
+---
+import '../styles/global.css';
+interface Props {
+  title?: string;
+  description?: string;
+}
+const { title = 'Blog Evolutto', description = 'Tendências e insights sobre o universo da consultoria digital.' } = Astro.props;
+const SITE = 'https://www.evolutto.com';
+---
+
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+  </head>
+  <body class="bg-white text-gray-900 antialiased min-h-screen flex flex-col">
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-200/70">
+      <div class="max-w-5xl mx-auto px-5 sm:px-6 h-[64px] flex items-center justify-between gap-4">
+        <a href="/" class="inline-flex items-center gap-2.5">
+          <img src="/evolutto-logo-white.png" alt="Evolutto" height="24" style="height:24px;width:auto;filter:brightness(0)" />
+          <span class="text-xs font-bold uppercase tracking-[0.18em] text-evolutto-blue border-l border-gray-300 pl-2.5">Blog</span>
+        </a>
+        <div class="flex items-center gap-2">
+          <a class="hidden sm:inline-flex text-[13px] font-semibold text-gray-700 hover:text-evolutto-blue transition-colors px-3 py-2" href={SITE}>← Voltar ao site</a>
+          <a class="inline-flex items-center gap-2 bg-evolutto-blue text-white text-[12px] sm:text-[13px] font-bold px-4 sm:px-5 py-2.5 rounded-full hover:brightness-110 hover:scale-105 transition-all shadow-lg shadow-evolutto-blue/30" href={`${SITE}/#cta`}>Faça seu Diagnóstico <i class="w-3.5 h-3.5" data-lucide="arrow-up-right"></i></a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <slot />
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-evolutto-black text-gray-400 mt-20">
+      <div class="max-w-5xl mx-auto px-6 py-12 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <img src="/evolutto-logo-white.png" alt="Evolutto" height="24" style="height:24px;width:auto" />
+        <div class="flex items-center gap-6 text-sm">
+          <a class="hover:text-white transition-colors" href={SITE}>Site</a>
+          <a class="hover:text-white transition-colors" href={`${SITE}/plataforma`}>Plataforma</a>
+          <a class="hover:text-white transition-colors" href={`${SITE}/do-zero-a-escala`}>Do Zero a Escala</a>
+        </div>
+        <p class="text-xs text-gray-600">Evolutto © 2025</p>
+      </div>
+    </footer>
+
+    <script>
+      import { createIcons, ArrowRight, ArrowUpRight, ArrowLeft, Calendar } from 'lucide';
+      createIcons({ icons: { ArrowRight, ArrowUpRight, ArrowLeft, Calendar } });
+    </script>
+  </body>
+</html>

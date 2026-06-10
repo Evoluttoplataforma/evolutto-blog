@@ -4,7 +4,7 @@ description: "Em tempos frenéticos de nova economia , crescimento exponencial, 
 pubDate: 2019-03-18
 category: "Digitalização"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xkit-produtizacao-servico-evolutto-min.jpg.pagespeed.ic_.bOLRtw7oeo-1024x495.jpg"
+cover: "/wp-content/uploads/2023/06/xkit-produtizacao-servico-evolutto-min.jpg.pagespeed.ic_.bOLRtw7oeo-1024x495.jpg"
 ---
 
 <div id="fws_6490ca27250aa" class="wpb_row vc_row-fluid vc_row" data-column-margin="default" data-midnight="dark">
@@ -54,7 +54,7 @@ O ponto é que os testes nunca irão performar com os piores produtos. Para come
 
 Fiz uma planilha onde sugiro um cálculo simples para descobrir qual produto deve ter atenção primeiro, para acessar é só clicar na imagem abaixo.
 
-<span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;"><a href="https://blog.evolutto.com?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_produtizar_consultoria"><img class="alignnone size-large wp-image-118037" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xkit-produtizacao-servico-evolutto-min.jpg.pagespeed.ic_.bOLRtw7oeo-1024x495.jpg" alt="" width="840" height="406" /></a></span>
+<span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;"><a href="https://blog.evolutto.com?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_produtizar_consultoria"><img class="alignnone size-large wp-image-118037" src="/wp-content/uploads/2023/06/xkit-produtizacao-servico-evolutto-min.jpg.pagespeed.ic_.bOLRtw7oeo-1024x495.jpg" alt="" width="840" height="406" /></a></span>
 
 <span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;">Outra coisa muito importante é: na hora de produtizar o serviço escolhido é essencial já ter definido de forma clara o método que você usa para conduzir os seus clientes para a transformação prometida.</span>
 
@@ -114,7 +114,7 @@ A imagem a seguir ilustra a estrutura simples de uma consultoria para auxiliar e
 <div class="wpb_wrapper">
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
-<h3><strong><img class="alignnone size-large wp-image-118042" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xevolutto-plataforma1.jpg.pagespeed.ic_.yEkMnRJfjB-1024x432.jpeg" alt="" width="840" height="354" /></strong></h3>
+<h3><strong><img class="alignnone size-large wp-image-118042" src="/wp-content/uploads/2023/06/xevolutto-plataforma1.jpg.pagespeed.ic_.yEkMnRJfjB-1024x432.jpeg" alt="" width="840" height="354" /></strong></h3>
 <h3><strong>Provoque a sensação de avanço ao produtizar consultoria</strong></h3>
 Recheie cada fase com etapas, o objetivo é granularizar o trabalho. Isso dará ao cliente  a sensação de controle e avanço além de permitir que o consultor organize o trabalho e garanta o melhor desempenho.
 
@@ -151,7 +151,7 @@ Na próxima imagem encontramos um exemplo de conteúdo de uma determinada etapa,
 <div class="wpb_wrapper">
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
-<h4><b><img class="alignnone size-large wp-image-118043" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xevolutto-plataforma2.jpg.pagespeed.ic_.vlfcBRxTBL-1024x570.jpeg" alt="" width="840" height="468" /></b></h4>
+<h4><b><img class="alignnone size-large wp-image-118043" src="/wp-content/uploads/2023/06/xevolutto-plataforma2.jpg.pagespeed.ic_.vlfcBRxTBL-1024x570.jpeg" alt="" width="840" height="468" /></b></h4>
 <h4><b>Dica: Cuidado com o tom professoral. Seu cliente contratou uma consultoria, ele quer a transformação e não a aula!</b></h4>
 <h3></h3>
 <h3>Documentação: Saiba quando e como travar o processo</h3>
@@ -198,7 +198,7 @@ A estrutura final de seu produto será composta por Fases, Etapas, Atividades e 
 </div>
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
-<div class="wpb_wrapper"><a href="https://blog.evolutto.com?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_produtizar_consultoria"><img class="alignnone size-large wp-image-118037" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xkit-produtizacao-servico-evolutto-min.jpg.pagespeed.ic_.bOLRtw7oeo-1024x495.jpg" alt="" width="840" height="406" /></a></div>
+<div class="wpb_wrapper"><a href="https://blog.evolutto.com?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_produtizar_consultoria"><img class="alignnone size-large wp-image-118037" src="/wp-content/uploads/2023/06/xkit-produtizacao-servico-evolutto-min.jpg.pagespeed.ic_.bOLRtw7oeo-1024x495.jpg" alt="" width="840" height="406" /></a></div>
 </div>
 </div>
 </div>
@@ -258,7 +258,7 @@ As atividades vêm sempre na sequência assim como a troca de documentos, quando
 <div id="fws_6490ca272cea2" class="wpb_row vc_row-fluid vc_row" data-column-margin="default" data-midnight="dark">
 <div class="row-bg-wrap" data-bg-animation="none" data-bg-animation-delay="" data-bg-overlay="false">
 <div class="inner-wrap row-bg-layer">
-<div class="row-bg viewport-desktop"><img class="alignnone size-large wp-image-118044" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xevolutto-plataforma-4.jpg.pagespeed.ic_.4ef2_tjJ6R-1024x615.jpeg" alt="" width="840" height="504" /></div>
+<div class="row-bg viewport-desktop"><img class="alignnone size-large wp-image-118044" src="/wp-content/uploads/2023/06/xevolutto-plataforma-4.jpg.pagespeed.ic_.4ef2_tjJ6R-1024x615.jpeg" alt="" width="840" height="504" /></div>
 </div>
 </div>
 <div class="row_col_wrap_12 col span_12 dark left">

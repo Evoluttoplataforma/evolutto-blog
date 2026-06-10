@@ -4,7 +4,7 @@ description: "Conforme vamos adquirindo experiência, podemos enxergar armadilha
 pubDate: 2020-09-29
 category: "Escala"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/x06_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.5vXmXzODBY.webp"
+cover: "/wp-content/uploads/2023/06/x06_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.5vXmXzODBY.webp"
 ---
 
 <section class="push--ends">
@@ -27,7 +27,7 @@ Até 10 anos atrás a idade era um fator crítico, hoje já não é mais! Seu c
 <h4>Perguntas para afastar as armadilhas mentais</h4>
 </section><section class="push--ends">
 <div class="formatted_content">
-<h3><strong><a href="https://www.youtube.com/watch?v=trR8sQiL898"><img class="aligncenter size-full wp-image-118113" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/x06_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.5vXmXzODBY.webp" alt="" width="601" height="310" /></a>2. Vender por pacote de horas ou de dias</strong></h3>
+<h3><strong><a href="https://www.youtube.com/watch?v=trR8sQiL898"><img class="aligncenter size-full wp-image-118113" src="/wp-content/uploads/2023/06/x06_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.5vXmXzODBY.webp" alt="" width="601" height="310" /></a>2. Vender por pacote de horas ou de dias</strong></h3>
 Pense: quantos clientes cada consultor seu atende? Em geral, o consultor atende presencialmente de 3 a 5 clientes no máximo. Com certeza seu negócio tem muitas fragilidades, pois depende <strong>muito</strong> de <strong>poucos clientes</strong>!
 
 No entanto, se você nos acompanha, já sabe que a consultoria boa é aquela que está disponível quando o cliente precisa. Nós te garantimos que utilizando a tecnologia, um consultor consegue vender a consultoria com um preço fixo!

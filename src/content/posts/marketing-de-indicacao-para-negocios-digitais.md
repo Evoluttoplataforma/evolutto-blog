@@ -4,7 +4,7 @@ description: "O que é marketing de indicação? O marketing de indicação tamb
 pubDate: 2020-02-26
 category: "Escala"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/marketing-indicacao-negocios-digitais-min.png"
+cover: "/wp-content/uploads/2023/06/marketing-indicacao-negocios-digitais-min.png"
 ---
 
 <article id="post-14748" class="post-14748 post type-post status-publish format-standard has-post-thumbnail category-escala category-marketing">
@@ -69,7 +69,7 @@ Conclusão?
 <div class="wpb_wrapper">
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
-<h2><img class="alignnone size-full wp-image-118096" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/marketing-indicacao-negocios-digitais-min.png" alt="" width="800" height="600" /></h2>
+<h2><img class="alignnone size-full wp-image-118096" src="/wp-content/uploads/2023/06/marketing-indicacao-negocios-digitais-min.png" alt="" width="800" height="600" /></h2>
 <h2>Marketing de indicação e marketing de relacionamento</h2>
 Se você olhar esse funil aqui em cima, que é chamado de funil pirata, dá para observar que o melhor caminho é pensar na aquisição de novos clientes já pensando que no futuro esse cliente pode fazer algumas indicações para você.
 
@@ -113,7 +113,7 @@ Dá uma olhada nessa matriz para entender qual o momento ideal para lançar um p
 <div class="wpb_wrapper">
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
-<h2><img class="alignnone size-full wp-image-118097" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/momento-propicio-lancar-produto.png" alt="" width="821" height="524" /></h2>
+<h2><img class="alignnone size-full wp-image-118097" src="/wp-content/uploads/2023/06/momento-propicio-lancar-produto.png" alt="" width="821" height="524" /></h2>
 <h2>Programa de indicação</h2>
 Outra forma é a criação de um programa de indicação.
 
@@ -167,7 +167,7 @@ A empresa inteira precisar estar em sintonia nessas ações.
 <div class="row_col_wrap_12 col span_12 dark left">
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
-<div class="wpb_wrapper"><img class="alignnone size-large wp-image-118060" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xcaracteristicas-servicos-exponenciais-ebook-min.jpg.pagespeed.ic_.wELOwTN2I0-1024x495.webp" alt="" width="840" height="406" /></div>
+<div class="wpb_wrapper"><img class="alignnone size-large wp-image-118060" src="/wp-content/uploads/2023/06/xcaracteristicas-servicos-exponenciais-ebook-min.jpg.pagespeed.ic_.wELOwTN2I0-1024x495.webp" alt="" width="840" height="406" /></div>
 </div>
 </div>
 </div>

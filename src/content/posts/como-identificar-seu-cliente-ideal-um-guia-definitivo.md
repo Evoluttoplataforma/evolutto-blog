@@ -4,7 +4,7 @@ description: "Identificar quem você atende não é só uma vantagem competitiva
 pubDate: 2024-02-22
 category: "Marketing"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2024/02/Quer-escalar-a-sua-Consultoria-300x47.png"
+cover: "/wp-content/uploads/2024/02/Quer-escalar-a-sua-Consultoria-300x47.png"
 ---
 
 <span style="font-weight: 400;">Identificar quem você atende não é só uma vantagem competitiva, é o alicerce do seu negócio de consultoria. Ter clareza sobre o perfil do cliente ideal não só te destaca da concorrência, mas também facilita a criação de ofertas direcionadas, melhora suas estratégias de vendas e marketing, e te permite aumentar suas tarifas com menor resistência. Vamos explorar os passos essenciais para alcançar essa clareza e entender por que ela é vital para o sucesso do seu negócio.</span>
@@ -61,4 +61,4 @@ cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/20
 
 <span style="font-weight: 400;">Espero que o conteúdo tenha te auxiliado a refletir sobre o seu PCI e sobre a forma que você se comunica com ele. Se ficou com alguma dúvida, converse com um dos <a href="https://blog.evolutto.com">nossos especialistas do Evolutto</a>, eles estão prontos para te ajudar nessa jornada em direção à digitalização e escala!</span>
 
-<a href="https://blog.evolutto.com"><img class="wp-image-132818 aligncenter" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2024/02/Quer-escalar-a-sua-Consultoria-300x47.png" alt="" width="600" height="94" /></a>
+<a href="https://blog.evolutto.com"><img class="wp-image-132818 aligncenter" src="/wp-content/uploads/2024/02/Quer-escalar-a-sua-Consultoria-300x47.png" alt="" width="600" height="94" /></a>

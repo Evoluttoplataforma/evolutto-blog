@@ -4,7 +4,7 @@ description: "A transformação e escala dos serviços de consultoria são cruci
 pubDate: 2024-02-15
 category: "Digitalização"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2024/02/Quer-escalar-a-sua-Consultoria-300x47.png"
+cover: "/wp-content/uploads/2024/02/Quer-escalar-a-sua-Consultoria-300x47.png"
 ---
 
 <span style="font-weight: 400;">A transformação e escala dos serviços de consultoria são cruciais para o sucesso e sustentabilidade a longo prazo. Este artigo detalha estratégias vitais para transformar o modelo tradicional de consultoria em um mais adaptado à era digital, com um enfoque na criação de produtos escaláveis, gestão eficiente de performance, tecnologia aplicada e estratégias de mercado e vendas robustas.</span>
@@ -39,4 +39,4 @@ https://www.youtube.com/watch?v=-E3-3MQAiBA&t=1s
 
 &nbsp;
 
-<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/"><img class="wp-image-132818 aligncenter" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2024/02/Quer-escalar-a-sua-Consultoria-300x47.png" alt="" width="601" height="94" /></a>
+<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/"><img class="wp-image-132818 aligncenter" src="/wp-content/uploads/2024/02/Quer-escalar-a-sua-Consultoria-300x47.png" alt="" width="601" height="94" /></a>

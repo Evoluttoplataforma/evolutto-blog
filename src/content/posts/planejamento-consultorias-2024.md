@@ -4,7 +4,7 @@ description: "Planejamento Estratégico 2024: Transformando Consultorias em Pot�
 pubDate: 2024-01-22
 category: "Digitalização"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2024/01/Quer-escalar-a-sua-Consultoria-1-300x47.png"
+cover: "/wp-content/uploads/2024/01/Quer-escalar-a-sua-Consultoria-1-300x47.png"
 ---
 
 <h2>Planejamento Estratégico 2024: Transformando Consultorias em Potências Digitais</h2>
@@ -38,4 +38,4 @@ https://www.youtube.com/watch?v=cqtYEogaw8E
 
 <span style="font-weight: 400;">Este é um ano não apenas para a adaptação, mas para a redefinição e liderança das consultorias. Com o planejamento estratégico certo, você pode não só se adaptar a este novo cenário, mas também prosperar e alcançar novos patamares de sucesso. Quer escalar a sua consultoria? <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/">Fale com a gente!</a></span>
 
-<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/"><img class="wp-image-132713 aligncenter" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2024/01/Quer-escalar-a-sua-Consultoria-1-300x47.png" alt="" width="600" height="94" /></a>
+<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/"><img class="wp-image-132713 aligncenter" src="/wp-content/uploads/2024/01/Quer-escalar-a-sua-Consultoria-1-300x47.png" alt="" width="600" height="94" /></a>

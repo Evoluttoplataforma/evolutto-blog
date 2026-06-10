@@ -4,7 +4,7 @@ description: "Nós já tratamos aqui no Blog sobre o conceito do modelo de consu
 pubDate: 2019-02-06
 category: "Geral"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xkit-produtizacao-servico-evolutto-min.jpg.pagespeed.ic_.bOLRtw7oeo-1024x495.jpg"
+cover: "/wp-content/uploads/2023/06/xkit-produtizacao-servico-evolutto-min.jpg.pagespeed.ic_.bOLRtw7oeo-1024x495.jpg"
 ---
 
 <div id="fws_64933e8abf4de" class="wpb_row vc_row-fluid vc_row" data-column-margin="default" data-midnight="dark">
@@ -41,7 +41,7 @@ E não é que funciona! Consultores e empresas de consultorias utilizam a nossa 
 
 Inclusive, temos um post sobre <a href="https://4835301274e2609ad925a.admin.hardypress.com/digitalizacao/como-produtizar-consultoria/" target="_blank" rel="noopener">como produtizar a sua consultoria</a> que fala um pouco sobre isso. Afinal, quando você transformar um dos seus serviços em produtos escaláveis (produtizar) você precisará fundamentar o roadmap desse produto na andragogia.
 
-<span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;"><a href="https://blog.evolutto.com"><img class="alignnone size-large wp-image-118037" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xkit-produtizacao-servico-evolutto-min.jpg.pagespeed.ic_.bOLRtw7oeo-1024x495.jpg" alt="" width="840" height="406" /></a></span>
+<span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;"><a href="https://blog.evolutto.com"><img class="alignnone size-large wp-image-118037" src="/wp-content/uploads/2023/06/xkit-produtizacao-servico-evolutto-min.jpg.pagespeed.ic_.bOLRtw7oeo-1024x495.jpg" alt="" width="840" height="406" /></a></span>
 
 <span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;">Independentemente da área de negócios, quando o consultor fragmenta o conteúdo da sua consultoria, divide em processos e etapas claras, estabelece um ponto de partida com uma rota de chegada a um objetivo fim e delega as tarefas aos seus clientes: eles realizam as etapas com maestria!</span>
 

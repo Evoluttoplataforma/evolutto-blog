@@ -4,15 +4,15 @@ description: "Mini Podcast Impacto, velocidade e inovação. Esses são os pilar
 pubDate: 2025-11-24
 category: "Geral"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2025/11/Banner-Linkedin-1-300x103.png"
+cover: "/wp-content/uploads/2025/11/Banner-Linkedin-1-300x103.png"
 ---
 
 <strong>Mini Podcast</strong>
 
-<audio controls src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2025/11/minipodcast.mp3" style="width:100%"></audio>
+<audio controls src="/wp-content/uploads/2025/11/minipodcast.mp3" style="width:100%"></audio>
 
 Impacto, velocidade e inovação. Esses são os pilares da implantação de software escalável e do novo estágio dos processos consultivos digitais. Luiz, imagine: aquilo que levava meses para ser entregue, agora pode acontecer em uma semana. É possível! Essa é a revolução que muitos desejam mas poucos conseguem entregar, e aqui vamos mostrar como chegar lá com clareza, método e exemplos reais.
-<h2><a href="http://evolutto-plataforma.rds.land/implantacao-de-software-escalavel-da-produtividade-ao-sucesso-consultivo"><img class="alignnone wp-image-134684" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2025/11/Banner-Linkedin-1-300x103.png" alt="" width="338" height="116" /></a></h2>
+<h2><a href="http://evolutto-plataforma.rds.land/implantacao-de-software-escalavel-da-produtividade-ao-sucesso-consultivo"><img class="alignnone wp-image-134684" src="/wp-content/uploads/2025/11/Banner-Linkedin-1-300x103.png" alt="" width="338" height="116" /></a></h2>
 <h2>Escalabilidade como Janela de Aprendizagem e Inovação</h2>
 Cada interação com o cliente ou time é uma chance de evoluir. Em sala de aula, cada pergunta promove um desdobramento e aprofunda o conhecimento – o mesmo acontece nos processos consultivos. A cada projeto implantado, aprendemos mais do que ensinamos, descobrindo na prática os desafios e as soluções mais eficientes para a implantação de software escalável.
 
@@ -58,7 +58,7 @@ O consultor não cobra hora a mais nem gera ineficiência. O interesse mútuo é
 
 <hr />
 
-<h2><a href="http://evolutto-plataforma.rds.land/implantacao-de-software-escalavel-da-produtividade-ao-sucesso-consultivo"><img class="alignnone wp-image-134684" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2025/11/Banner-Linkedin-1-300x103.png" alt="" width="338" height="116" /></a></h2>
+<h2><a href="http://evolutto-plataforma.rds.land/implantacao-de-software-escalavel-da-produtividade-ao-sucesso-consultivo"><img class="alignnone wp-image-134684" src="/wp-content/uploads/2025/11/Banner-Linkedin-1-300x103.png" alt="" width="338" height="116" /></a></h2>
 <h2>IA, Automação e Experiência do Cliente</h2>
 A automação por meio de inteligência artificial já é realidade. Roteirização de vídeos, geração automática de tarefas, criação de trilhas customizadas, avaliação automática de etapas e painéis completos de análise já fazem parte da rotina de quem investe em implantação de software escalável.
 
@@ -104,5 +104,5 @@ A implantação de software escalável é a chave para multiplicar resultados, g
 
 <hr />
 
-<h2><a href="http://evolutto-plataforma.rds.land/implantacao-de-software-escalavel-da-produtividade-ao-sucesso-consultivo"><img class="alignnone wp-image-134684" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2025/11/Banner-Linkedin-1-300x103.png" alt="" width="338" height="116" /></a></h2>
+<h2><a href="http://evolutto-plataforma.rds.land/implantacao-de-software-escalavel-da-produtividade-ao-sucesso-consultivo"><img class="alignnone wp-image-134684" src="/wp-content/uploads/2025/11/Banner-Linkedin-1-300x103.png" alt="" width="338" height="116" /></a></h2>
 &nbsp;

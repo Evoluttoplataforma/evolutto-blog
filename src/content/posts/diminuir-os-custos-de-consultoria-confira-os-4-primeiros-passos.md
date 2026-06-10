@@ -4,7 +4,7 @@ description: "Todo negócio precisa ter seus custos controlados para ser sustent
 pubDate: 2019-07-25
 category: "Gestão"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/planilha-precificacao-evolutto-min-1024x495.jpg"
+cover: "/wp-content/uploads/2023/06/planilha-precificacao-evolutto-min-1024x495.jpg"
 ---
 
 <div id="fws_6492214c25dd9" class="wpb_row vc_row-fluid vc_row" data-column-margin="default" data-midnight="dark">
@@ -52,7 +52,7 @@ Pare e pense: quanto você gastou com logística no mês passado?
 <div class="row_col_wrap_12 col span_12 dark left">
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
-<div class="wpb_wrapper"><a href="https://materiais.evolutto.com/quanto-cobrar-por-uma-consultoria-digital?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Diminuir_custos_consultoria"><img class="alignnone size-large wp-image-118063" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/planilha-precificacao-evolutto-min-1024x495.jpg" alt="" width="840" height="406" /></a></div>
+<div class="wpb_wrapper"><a href="https://materiais.evolutto.com/quanto-cobrar-por-uma-consultoria-digital?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Diminuir_custos_consultoria"><img class="alignnone size-large wp-image-118063" src="/wp-content/uploads/2023/06/planilha-precificacao-evolutto-min-1024x495.jpg" alt="" width="840" height="406" /></a></div>
 </div>
 </div>
 <div class="vc_col-sm-8 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">

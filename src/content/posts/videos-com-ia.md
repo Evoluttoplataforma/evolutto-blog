@@ -4,15 +4,15 @@ description: "Mini Podcast Imagine, com apenas um vídeo curto e produzido por i
 pubDate: 2025-11-27
 category: "Geral"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2025/11/Banner-Blog-2-300x103.png"
+cover: "/wp-content/uploads/2025/11/Banner-Blog-2-300x103.png"
 ---
 
 <strong>Mini Podcast</strong>
 
-<audio controls src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2025/11/Dobre_Leads_e_Reduza_Custo_com_IA.mp3" style="width:100%"></audio>
+<audio controls src="/wp-content/uploads/2025/11/Dobre_Leads_e_Reduza_Custo_com_IA.mp3" style="width:100%"></audio>
 
 Imagine, com apenas um vídeo curto e produzido por inteligência artificial, dobrar a geração de leads da sua empresa e reduzir quase pela metade o custo de aquisição de cada contato. Parece impossível? Não é mais. E é exatamente esse resultado prático e mensurável que vou detalhar neste artigo, mostrando como vídeos com IA têm revolucionado o marketing digital das PMEs, consultorias e negócios de todos os portes. <strong>Entenda como replicar esse case em sua estratégia e como se destacar nesse novo e acessível universo do audiovisual digital!</strong>
-<h2><a href="http://evolutto-plataforma.rds.land/videos-com-ia-como-duplicar-leads-e-reduzir-custos-em-anuncios"><img class="alignnone wp-image-134690" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2025/11/Banner-Blog-2-300x103.png" alt="" width="350" height="120" /></a></h2>
+<h2><a href="http://evolutto-plataforma.rds.land/videos-com-ia-como-duplicar-leads-e-reduzir-custos-em-anuncios"><img class="alignnone wp-image-134690" src="/wp-content/uploads/2025/11/Banner-Blog-2-300x103.png" alt="" width="350" height="120" /></a></h2>
 <h2>O Impacto Imediato dos Vídeos com IA: Dados Reais de Uma Nova Era</h2>
 Os números não mentem: ao aplicar a inteligência artificial para criar vídeos de anúncio, uma empresa que atuava com captação de leads via Meta Ads viu sua média mensal saltar de 268 para 538 leads – um crescimento de 100% em apenas um mês. Simultaneamente, o custo por lead caiu de R$96 para R$54, quase 50% de economia. E mais: esse esforço fez a conversão na landing page aumentar 47%. A transformação que antes parecia complexa, distante e cara mostrou-se acessível, eficiente e escalável — especialmente para quem atua em mercados digitais, profissionais autônomos e pequenas agências de marketing.
 <h3>Entendendo o Cenário: Por Que Vídeos com IA Mudam o Jogo?</h3>
@@ -51,7 +51,7 @@ Ao contrário do vídeo clássico, que demanda roteiros rígidos, grande orçame
  	<li><strong>Envolvente:</strong> ao apostar em humor, emoção e identidade visual, prende a atenção.</li>
 </ul>
 Um exemplo marcante de domínio dessa abordagem foi o vídeo tema "consultoria inca", que viralizou pela criatividade e simplicidade, tornando-se o melhor anúncio já produzido pela equipe, com máximo engajamento de vendas. Para assistir à referência, veja o vídeo completo no canal oficial: <a href="https://www.youtube.com/live/wGHiW1rhtWU" target="_blank" rel="noopener">assista aqui</a>.
-<h2><a href="http://evolutto-plataforma.rds.land/videos-com-ia-como-duplicar-leads-e-reduzir-custos-em-anuncios"><img class="alignnone wp-image-134690" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2025/11/Banner-Blog-2-300x103.png" alt="" width="350" height="120" /></a></h2>
+<h2><a href="http://evolutto-plataforma.rds.land/videos-com-ia-como-duplicar-leads-e-reduzir-custos-em-anuncios"><img class="alignnone wp-image-134690" src="/wp-content/uploads/2025/11/Banner-Blog-2-300x103.png" alt="" width="350" height="120" /></a></h2>
 <h2>Diversidade de Aplicações: De Anúncios a Materiais Institucionais</h2>
 Os vídeos com IA não servem apenas para campanhas de anúncio. Eles se encaixam perfeitamente em:
 <ul>
@@ -104,4 +104,4 @@ Além dos clássicos vídeos de anúncio, a IA permite criar:
 Anúncios que performam melhor são os que mais entretêm e engajam. Utilizar IA para explorar sátiras, situações cotidianas, mashups culturais (misturar eras históricas ao contexto atual, por exemplo) faz com que o vídeo não apenas anuncie – mas divirta, eduque e seja espontaneamente compartilhado.
 <h2>Conclusão: Aposte em Especialistas para Mais Resultados</h2>
 Com todas essas possibilidades, é natural que surjam dúvidas em estratégias mais avançadas ou integrações com sistemas de automação de marketing. Por isso, para quem deseja acelerar ganhos e atingir patamares ainda mais altos, contar com o apoio de um especialista em vídeos com IA pode ser o diferencial. Afinal, por mais acessível que a tecnologia seja, alinhar criatividade, estratégia e execução é garantia de protagonismo digital para sua marca. Que tal começar hoje mesmo e mudar o jogo da sua geração de leads?
-<h2><a href="http://evolutto-plataforma.rds.land/videos-com-ia-como-duplicar-leads-e-reduzir-custos-em-anuncios"><img class="alignnone wp-image-134690" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2025/11/Banner-Blog-2-300x103.png" alt="" width="350" height="120" /></a></h2>
+<h2><a href="http://evolutto-plataforma.rds.land/videos-com-ia-como-duplicar-leads-e-reduzir-custos-em-anuncios"><img class="alignnone wp-image-134690" src="/wp-content/uploads/2025/11/Banner-Blog-2-300x103.png" alt="" width="350" height="120" /></a></h2>

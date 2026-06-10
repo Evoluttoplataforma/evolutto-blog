@@ -4,7 +4,7 @@ description: "Em um modelo de negócio que depende da presença física do clien
 pubDate: 2020-02-17
 category: "Atendimento"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/funil-retencao-min-1024x576.png"
+cover: "/wp-content/uploads/2023/06/funil-retencao-min-1024x576.png"
 ---
 
 <div id="fws_64922184bbb8b" class="wpb_row vc_row-fluid vc_row" data-column-margin="default" data-midnight="dark">
@@ -41,7 +41,7 @@ Separei essa imagem para você dar uma olhada em um possível novo funil, que al
 <div class="wpb_wrapper">
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
-<h2><img class="alignnone size-large wp-image-118091" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/funil-retencao-min-1024x576.png" alt="" width="840" height="473" /></h2>
+<h2><img class="alignnone size-large wp-image-118091" src="/wp-content/uploads/2023/06/funil-retencao-min-1024x576.png" alt="" width="840" height="473" /></h2>
 <h2>Retenção de Clientes</h2>
 Se a sua marca ainda não é conhecida no mercado, ter uma alta taxa de conversão em vendas talvez seja um pouco mais difícil, isso requer tempo e investimento em diversos pontos distintos: branding, canais de comunicação, <a href="https://4835301274e2609ad925a.admin.hardypress.com/disrupcao/marketing-digital-para-consultoria-confira-dicas-valiosas/" target="_blank" rel="noopener">marketing digital</a>, capacitação do time de vendas, um ponto de vendas adequado e um produto impecável, tudo isso pode parecer essencial, mas de nada adianta ter todos estes itens se a sua empresa não se dedica em reter os clientes.
 

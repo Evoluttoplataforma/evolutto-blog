@@ -4,7 +4,7 @@ description: "Para se destacar no mercado de consultorias e mentorias, não bast
 pubDate: 2024-06-06
 category: "Disrupção"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2024/06/Descubra-Quanto-Cobrar-Por-Sua-Consultoria-300x47.png"
+cover: "/wp-content/uploads/2024/06/Descubra-Quanto-Cobrar-Por-Sua-Consultoria-300x47.png"
 ---
 
 <span style="font-weight: 400;">Para se destacar no mercado de consultorias e mentorias, não basta apenas oferecer serviços de qualidade; é necessário implementar estratégias inovadoras e eficazes que garantam uma vantagem competitiva. Este artigo foi desenvolvido especialmente para quem busca maneiras de escalar seus negócios de forma sustentável e diferenciada. Veja como transformar seu negócio e elevar seu impacto no mercado.</span>
@@ -29,7 +29,7 @@ cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/20
 <span style="font-weight: 400;">Adotar um modelo de precificação adequado é crucial para o sucesso. Em vez de cobrar por hora, considere precificar por projeto ou resultado.</span><span style="font-weight: 400;">
 </span>
 
-<a href="https://transformacao.evolutto.com/precificacao?utm_source=academy&amp;utm_medium=organico&amp;utm_campaign=blog&amp;utm_term=cta&amp;utm_content=trilhaprecificacao"><span style="font-weight: 400;"><img class="wp-image-133289 aligncenter" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2024/06/Descubra-Quanto-Cobrar-Por-Sua-Consultoria-300x47.png" alt="" width="600" height="94" /></span></a>
+<a href="https://transformacao.evolutto.com/precificacao?utm_source=academy&amp;utm_medium=organico&amp;utm_campaign=blog&amp;utm_term=cta&amp;utm_content=trilhaprecificacao"><span style="font-weight: 400;"><img class="wp-image-133289 aligncenter" src="/wp-content/uploads/2024/06/Descubra-Quanto-Cobrar-Por-Sua-Consultoria-300x47.png" alt="" width="600" height="94" /></span></a>
 
 <span style="font-weight: 400;">Para isso, defina um escopo claro e um preço fixo. Isso proporciona segurança para o cliente e previsibilidade para você. Nesse método você disponibiliza o cronograma da jornada com prazo e escopo bem definidos, não importa o tempo​​. Ou então, alinhe sua remuneração aos resultados alcançados. Isso motiva ambas as partes a trabalhar em direção ao sucesso. Cobrar por resultado é a grande sacada de consultorias de sucesso que estão conseguindo escalar mês após mês​​.</span>
 
@@ -47,7 +47,7 @@ https://www.youtube.com/watch?v=GYuAMNVozew&list=PL2gdBmkNMImc_FS0KpeJuoBsAHJZfm
 
 <span style="font-weight: 400;">Além disso, gostamos sempre de dizer que o Evolutto é um ecossistema, porque você também conta com uma comunidade de consultores para tirar todas as suas dúvidas a qualquer momento. Ao fazer parte da nossa plataforma, você tem acesso a uma rede de profissionais que estão no mesmo caminho de digitalização e escala. Essa comunidade oferece um espaço para troca de conhecimentos e experiências, ajudando você a aprender e crescer com outros consultores. Além disso, você pode participar de treinamentos e workshops exclusivos, que oferecem insights valiosos sobre as melhores práticas do mercado e as tendências emergentes na consultoria.</span>
 
-<span style="font-weight: 400;"><img class="wp-image-133290 aligncenter" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2024/06/Apesar-de-seguir-numa-fase-inicial-ja-vejo-muita-diferenca-na-qualidade-do-meu-atendimento-nessa-fase-digital.-1-300x150.png" alt="" width="600" height="300" /></span>
+<span style="font-weight: 400;"><img class="wp-image-133290 aligncenter" src="/wp-content/uploads/2024/06/Apesar-de-seguir-numa-fase-inicial-ja-vejo-muita-diferenca-na-qualidade-do-meu-atendimento-nessa-fase-digital.-1-300x150.png" alt="" width="600" height="300" /></span>
 
 <span style="font-weight: 400;">Superar a concorrência no mercado de consultoria exige uma combinação de estratégias inovadoras, digitalização, e uma proposta de valor clara e diferenciada. Ao quebrar paradigmas ultrapassados e adotar uma abordagem mais moderna e escalável, você pode não apenas sobreviver, mas prosperar nesse ambiente competitivo.</span>
 
@@ -55,4 +55,4 @@ https://www.youtube.com/watch?v=GYuAMNVozew&list=PL2gdBmkNMImc_FS0KpeJuoBsAHJZfm
 
 <span style="font-weight: 400;">Se ficou com alguma dúvida ou deseja explorar mais sobre como o Evolutto pode transformar sua consultoria, <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/">fale com um de nossos especialistas</a> e prospere com Lucro e Liberdade!</span>
 
-<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/"><img class="wp-image-133259 aligncenter" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2024/05/1-300x47.png" alt="" width="600" height="94" /></a>
+<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/"><img class="wp-image-133259 aligncenter" src="/wp-content/uploads/2024/05/1-300x47.png" alt="" width="600" height="94" /></a>

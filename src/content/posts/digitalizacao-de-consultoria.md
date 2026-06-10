@@ -4,12 +4,12 @@ description: "Mini Podcast No mercado atual, a digitalização de consultoria é
 pubDate: 2025-11-17
 category: "Escala"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2025/11/Banner-Blog-5-300x103.png"
+cover: "/wp-content/uploads/2025/11/Banner-Blog-5-300x103.png"
 ---
 
 <strong>Mini Podcast</strong>
 
-<audio controls src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2025/11/minipodcast-mp3.mp3" style="width:100%"></audio>
+<audio controls src="/wp-content/uploads/2025/11/minipodcast-mp3.mp3" style="width:100%"></audio>
 
 No mercado atual, a <strong>digitalização de consultoria</strong> é o divisor de águas entre consultores que sonham e os que escalam. A competição é acirrada, o público está mais criterioso e os clientes esperam agilidade, personalização e transparência. Para transformar desejo em resultados reais, é preciso mais do que ferramentas: é necessário um método estruturado, processos bem desenhados e clareza no posicionamento. Este artigo apresenta uma jornada completa, passo a passo, para digitalizar sua consultoria de forma eficiente, produtiva e sustentável.
 <h2>O novo cenário da consultoria: de encontros presenciais à inteligência digital</h2>
@@ -27,7 +27,7 @@ Para isso, utilize:
  	<li>Usabilidade de prompts inteligentes para revisar textos e transformar a comunicação;</li>
  	<li>Estratégias de segmentação e personalização, elevando a taxa de conversão.</li>
 </ul>
-<h2><a href="http://evolutto-plataforma.rds.land/ebook-digitalizacao-de-consultoria"><img class="alignnone  wp-image-134657" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2025/11/Banner-Blog-5-300x103.png" alt="" width="431" height="148" /></a></h2>
+<h2><a href="http://evolutto-plataforma.rds.land/ebook-digitalizacao-de-consultoria"><img class="alignnone  wp-image-134657" src="/wp-content/uploads/2025/11/Banner-Blog-5-300x103.png" alt="" width="431" height="148" /></a></h2>
 <h2>Do posicionamento ao funil: construção do processo digital que entrega resultados</h2>
 <h3>1. Diagnóstico e correção do posicionamento</h3>
 Reserve um tempo para responder a um bom assistente digital e revisitar sua história. O diagnóstico é o norte do funil: clareza sobre perfil, diferenciais, histórico e onde você realmente entrega valor. A partir disso, personalize toda a comunicação e abordagem com foco no nicho ideal.
@@ -72,7 +72,7 @@ Não dependa apenas das indicações! Indicação não escala, e clientes antigo
 </ul>
 <h2>Testes, experimentação e a escolha das ferramentas certas</h2>
 Não existe digitalização sem tentativas e ajustes. Teste diferentes soluções (como GPT, Gemspark, Lovable). Se possível, contrate dois sistemas por um mês, explore suas integrações e cancelamentos sem medo – o objetivo é adequação real ao seu modelo e rotina.
-<h2><a href="http://evolutto-plataforma.rds.land/ebook-digitalizacao-de-consultoria"><img class="alignnone  wp-image-134657" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2025/11/Banner-Blog-5-300x103.png" alt="" width="431" height="148" /></a></h2>
+<h2><a href="http://evolutto-plataforma.rds.land/ebook-digitalizacao-de-consultoria"><img class="alignnone  wp-image-134657" src="/wp-content/uploads/2025/11/Banner-Blog-5-300x103.png" alt="" width="431" height="148" /></a></h2>
 <h2>Conclusão: O especialista faz diferença na jornada digital</h2>
 Digitalizar de verdade sua consultoria vai além de tecnologia: exige revisão de posicionamento, organização total do fluxo de informação, processos claros e ação contínua em conteúdo e aquisição de novos clientes. Receba a mentoria de especialistas para acelerar resultados e evitar erros. A experiência de quem já implementou, testou, ajustou e consolidou diferenciais será o seu maior atalho rumo a escala sustentável e recorrência financeira.
 

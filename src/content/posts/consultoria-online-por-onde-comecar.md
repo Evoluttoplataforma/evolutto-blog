@@ -4,7 +4,7 @@ description: "Sempre houve demanda de serviços de consultoria em diversos segme
 pubDate: 2019-05-15
 category: "Digitalização"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xebook-escalar-consultoria-evolutto-min.jpg.pagespeed.ic_.XAZNQo77tB-1024x495.webp"
+cover: "/wp-content/uploads/2023/06/xebook-escalar-consultoria-evolutto-min.jpg.pagespeed.ic_.XAZNQo77tB-1024x495.webp"
 ---
 
 <article id="post-11542" class="post-11542 post type-post status-publish format-standard has-post-thumbnail category-digitalizacao category-performance">
@@ -41,7 +41,7 @@ cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/20
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
 
-<a href="https://materiais.evolutto.com/https://evolutto.com?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Por_Onde_Comecar_Topo"><img class="alignnone size-large wp-image-118027" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xebook-escalar-consultoria-evolutto-min.jpg.pagespeed.ic_.XAZNQo77tB-1024x495.webp" alt="" width="840" height="406" /></a>
+<a href="https://materiais.evolutto.com/https://evolutto.com?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Por_Onde_Comecar_Topo"><img class="alignnone size-large wp-image-118027" src="/wp-content/uploads/2023/06/xebook-escalar-consultoria-evolutto-min.jpg.pagespeed.ic_.XAZNQo77tB-1024x495.webp" alt="" width="840" height="406" /></a>
 
 Você gostaria de escalar e expandir sua empresa de consultoria?
 
@@ -85,7 +85,7 @@ Então, decidi mostrar quais são os problemas que ela resolve e quais as vantag
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
 <blockquote>
-<div class="wpb_wrapper"><span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;"><img class="alignright size-medium wp-image-118052" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xeva-carlos-consultoria-online-evolutto.png.pagespeed.ic_.XkVzGYrXJQ-207x300.webp" alt="" width="207" height="300" />Esses são a Eva e o Carlos, eles são especialistas em finanças que somente podiam oferecer consultoria na empresa do cliente, cobrando por horas trabalhadas, grande parte realizado in loco.</span></div></blockquote>
+<div class="wpb_wrapper"><span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;"><img class="alignright size-medium wp-image-118052" src="/wp-content/uploads/2023/06/xeva-carlos-consultoria-online-evolutto.png.pagespeed.ic_.XkVzGYrXJQ-207x300.webp" alt="" width="207" height="300" />Esses são a Eva e o Carlos, eles são especialistas em finanças que somente podiam oferecer consultoria na empresa do cliente, cobrando por horas trabalhadas, grande parte realizado in loco.</span></div></blockquote>
 </div>
 </div>
 </div>
@@ -221,7 +221,7 @@ O importante é saber, além dos indicadores base para uma boa gestão, detalhes
 <div class="wpb_wrapper">
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
-<h3><img class="alignnone wp-image-118056 size-full" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/dashboard-franquias.gif" alt="" width="958" height="507" /></h3>
+<h3><img class="alignnone wp-image-118056 size-full" src="/wp-content/uploads/2023/06/dashboard-franquias.gif" alt="" width="958" height="507" /></h3>
 <h3>Sistema de pagamentos</h3>
 Deverá estar disponível e automatizado diferentes formas de cobrança integradas (Cartões e boletos), envio de nota fiscal eletrônica e cadência de e-mails formatados de acordo com a régua de cobrança.
 
@@ -255,7 +255,7 @@ Responda o diagnóstico abaixo para que um especialista te retorne.
 </div>
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
-<div class="wpb_wrapper"><a href="https://materiais.evolutto.com/diagnostico?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Por_Onde_Comecar_Topo"><img class="alignnone size-large wp-image-118057" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min.jpg.pagespeed.ic_.kbcn74CPyR-1024x495.jpeg" alt="" width="840" height="406" /></a></div>
+<div class="wpb_wrapper"><a href="https://materiais.evolutto.com/diagnostico?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Por_Onde_Comecar_Topo"><img class="alignnone size-large wp-image-118057" src="/wp-content/uploads/2023/06/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min.jpg.pagespeed.ic_.kbcn74CPyR-1024x495.jpeg" alt="" width="840" height="406" /></a></div>
 </div>
 </div>
 </div>

@@ -4,7 +4,7 @@ description: "Bora mergulhar no mundo da consultoria explorando quais os modelos
 pubDate: 2020-11-27
 category: "Gestão"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min.jpg.pagespeed.ic_.kbcn74CPyR.jpeg"
+cover: "/wp-content/uploads/2023/06/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min.jpg.pagespeed.ic_.kbcn74CPyR.jpeg"
 ---
 
 <article id="post-18552" class="post-18552 post type-post status-publish format-standard has-post-thumbnail category-gestao tag-modelo-de-consultoria">
@@ -74,7 +74,7 @@ Portanto, esse é o conceito básico que você precisa saber.
 <div class="wpb_wrapper">
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
-<h2><a href="http://conteudos.evolutto.com/diagnostico-consultoria-escalavel?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_Cobrar_Meio"><img class="alignnone size-full wp-image-118057" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min.jpg.pagespeed.ic_.kbcn74CPyR.jpeg" alt="" width="1300" height="628" /></a>#1 Modelo de Consultoria Tradicional</h2>
+<h2><a href="http://conteudos.evolutto.com/diagnostico-consultoria-escalavel?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_Cobrar_Meio"><img class="alignnone size-full wp-image-118057" src="/wp-content/uploads/2023/06/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min.jpg.pagespeed.ic_.kbcn74CPyR.jpeg" alt="" width="1300" height="628" /></a>#1 Modelo de Consultoria Tradicional</h2>
 Essa é a mais famosa, conhecida e difundida no mundo inteiro.
 
 Neste modelo de consultoria, o processo de transformação acontece essencialmente através de visitas físicas.
@@ -206,7 +206,7 @@ Ficou com alguma dúvida e precisa de uma opinião? <a href="https://4835301274
 <div class="img-with-aniamtion-wrap center" data-max-width="100%" data-max-width-mobile="default" data-shadow="none" data-animation="none">
 <div class="inner">
 <div class="hover-wrap">
-<div class="hover-wrap-inner"><a class="center" href="http://conteudos.evolutto.com/diagnostico-consultoria-escalavel?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_Cobrar_Meio" target="_blank" rel="noopener"><img class="img-with-animation skip-lazy " src="https://evolutto.com" sizes="(max-width: 1300px) 100vw, 1300px" srcset="https://evolutto.com 1300w, https://blog.evolutto.com/wp-content/uploads/2020/03/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min-300x145.jpg.pagespeed.ic.KdSQQBqRnA.webp 300w, https://blog.evolutto.com/wp-content/uploads/2020/03/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min-1024x495.jpg.pagespeed.ic.roBwnvI1AG.webp 1024w, https://blog.evolutto.com/wp-content/uploads/2020/03/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min-768x371.jpg.pagespeed.ic.LqWnrIljyY.webp 768w" alt="diagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto" width="1300" height="628" data-delay="0" data-animation="none" data-pagespeed-url-hash="171030423" /></a></div>
+<div class="hover-wrap-inner"><a class="center" href="http://conteudos.evolutto.com/diagnostico-consultoria-escalavel?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_Cobrar_Meio" target="_blank" rel="noopener"><img class="img-with-animation skip-lazy " src="https://evolutto.com" sizes="(max-width: 1300px) 100vw, 1300px" srcset="https://evolutto.com 1300w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2020/03/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min-300x145.jpg.pagespeed.ic.KdSQQBqRnA.webp 300w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2020/03/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min-1024x495.jpg.pagespeed.ic.roBwnvI1AG.webp 1024w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2020/03/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min-768x371.jpg.pagespeed.ic.LqWnrIljyY.webp 768w" alt="diagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto" width="1300" height="628" data-delay="0" data-animation="none" data-pagespeed-url-hash="171030423" /></a></div>
 </div>
 </div>
 </div>

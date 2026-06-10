@@ -4,7 +4,7 @@ description: "Com a necessidade da mudança de hábitos que a pandemia do Covid-
 pubDate: 2020-09-09
 category: "Digitalização"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/x01_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.JZko0VuhFJ.jpeg"
+cover: "/wp-content/uploads/2023/06/x01_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.JZko0VuhFJ.jpeg"
 ---
 
 <div class="formatted_content">
@@ -31,7 +31,7 @@ Já a consultoria possui compromisso com a mudança em levar o cliente à transf
 É essencial partir do princípio de que toda consultoria deve ser estruturada com tarefas de transformação, necessitando de um roteiro, mapeando junto com o cliente e adaptando conforme seu negócio.
 
 </div>
-<h2><strong><img class="aligncenter size-full wp-image-118104" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/x01_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.JZko0VuhFJ.jpeg" alt="" width="659" height="495" /></strong></h2>
+<h2><strong><img class="aligncenter size-full wp-image-118104" src="/wp-content/uploads/2023/06/x01_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.JZko0VuhFJ.jpeg" alt="" width="659" height="495" /></strong></h2>
 <h2><strong>Consultoria tradicional X Consultoria híbrida</strong></h2>
 Na consultoria tradicional, um consultor atende simultaneamente de 3 a 5 clientes no máximo, com visitas semanais.
 

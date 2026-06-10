@@ -4,7 +4,7 @@ description: "No dinâmico mundo dos negócios, as consultorias enfrentam o desa
 pubDate: 2024-02-29
 category: "Precificação"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2024/02/Quer-escalar-a-sua-Consultoria-300x47.png"
+cover: "/wp-content/uploads/2024/02/Quer-escalar-a-sua-Consultoria-300x47.png"
 ---
 
 <span style="font-weight: 400;">No dinâmico mundo dos negócios, as consultorias enfrentam o desafio constante de adaptar-se para permanecerem relevantes e competitivas. Uma das mudanças mais significativas na última década é a transição para a digitalização, que alterou profundamente as metodologias de trabalho e as estruturas de precificação. Segundo um estudo da McKinsey, empresas que adotam a digitalização podem aumentar suas receitas em até 20%. Neste contexto, uma prática que vem sendo questionada é a venda de tempo como base para a cobrança de serviços consultivos. Este artigo explora por que essa abordagem é prejudicial e como a Evolutto, uma plataforma global para serviços consultivos, oferece uma alternativa promissora para consultorias que buscam inovar e escalar.</span>
@@ -31,4 +31,4 @@ https://youtu.be/onr2-Q0CZQY
 
 &nbsp;
 
-<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/"><img class="aligncenter wp-image-132818" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2024/02/Quer-escalar-a-sua-Consultoria-300x47.png" alt="deixe de vender tempo e escale a sua consultoria!" width="600" height="94" /></a>
+<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/"><img class="aligncenter wp-image-132818" src="/wp-content/uploads/2024/02/Quer-escalar-a-sua-Consultoria-300x47.png" alt="deixe de vender tempo e escale a sua consultoria!" width="600" height="94" /></a>

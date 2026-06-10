@@ -4,7 +4,7 @@ description: "O conceito de Mentorship é essencial para fazer com que o públic
 pubDate: 2020-10-03
 category: "Atendimento"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/x07_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.Ixw3MzrYJi.webp"
+cover: "/wp-content/uploads/2023/06/x07_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.Ixw3MzrYJi.webp"
 ---
 
 O conceito de Mentorship é essencial para fazer com que o público que não te conhece passe a conhecer e dessa forma, você conquiste autoridade se tornando relevante e referência no mercado no qual você atua.
@@ -23,7 +23,7 @@ E para isso existem algumas orientações básicas para conduzir mentorship (men
  	<li>Apresente pouco texto e boas imagens;</li>
  	<li>Faça lives com pessoas que você admira e acredita no trabalho.</li>
 </ul>
-<img class="aligncenter size-full wp-image-118122" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/x07_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.Ixw3MzrYJi.webp" alt="" width="601" height="460" />
+<img class="aligncenter size-full wp-image-118122" src="/wp-content/uploads/2023/06/x07_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.Ixw3MzrYJi.webp" alt="" width="601" height="460" />
 
 Os eventos também são imprescindíveis para conquistar autoridade, para isso:
 <ul>

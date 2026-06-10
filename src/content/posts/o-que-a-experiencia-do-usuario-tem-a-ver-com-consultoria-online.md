@@ -4,7 +4,7 @@ description: "Estamos na era da nova economia. E por causa disso, estamos cercad
 pubDate: 2019-04-29
 category: "Atendimento"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xkit-produtizacao-servico-evolutto-min.jpg.pagespeed.ic_.bOLRtw7oeo-1024x495.jpg"
+cover: "/wp-content/uploads/2023/06/xkit-produtizacao-servico-evolutto-min.jpg.pagespeed.ic_.bOLRtw7oeo-1024x495.jpg"
 ---
 
 <div id="fws_649223fe43136" class="wpb_row vc_row-fluid vc_row" data-column-margin="default" data-midnight="dark">
@@ -78,7 +78,7 @@ A experiência do usuário não está só nos produtos digitais, ela está em tu
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
 
-<a href="https://blog.evolutto.com"><img class="alignnone size-large wp-image-118037" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xkit-produtizacao-servico-evolutto-min.jpg.pagespeed.ic_.bOLRtw7oeo-1024x495.jpg" alt="" width="840" height="406" /></a>
+<a href="https://blog.evolutto.com"><img class="alignnone size-large wp-image-118037" src="/wp-content/uploads/2023/06/xkit-produtizacao-servico-evolutto-min.jpg.pagespeed.ic_.bOLRtw7oeo-1024x495.jpg" alt="" width="840" height="406" /></a>
 
 Pensa comigo, todo pacote de bolacha (ou biscoito) tem aquela fitinha vermelha, certo?
 
@@ -157,7 +157,7 @@ Um produto perfeito de consultoria é dividido em fases e etapas claras, objetiv
 
 </div>
 </div>
-<img class="alignnone wp-image-118048 size-full" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/produtos-evolutto-franquias.gif" alt="" width="960" height="551" />
+<img class="alignnone wp-image-118048 size-full" src="/wp-content/uploads/2023/06/produtos-evolutto-franquias.gif" alt="" width="960" height="551" />
 
 &nbsp;
 

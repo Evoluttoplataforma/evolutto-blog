@@ -4,7 +4,7 @@ description: "Hoje em dia o Brasil é um solo fértil para a prestação de serv
 pubDate: 2019-01-21
 category: "Digitalização"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xebook-escalar-consultoria-evolutto-min.jpg.pagespeed.ic_.XAZNQo77tB-1024x495.webp"
+cover: "/wp-content/uploads/2023/06/xebook-escalar-consultoria-evolutto-min.jpg.pagespeed.ic_.XAZNQo77tB-1024x495.webp"
 ---
 
 <article id="post-9509" class="post-9509 post type-post status-publish format-standard has-post-thumbnail category-digitalizacao category-produtizacao">
@@ -81,7 +81,7 @@ Em uma parceria com a galera do <a href="http://www.qualicast.com.br/">Qualicas
 </div>
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding" data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
-<h2 class="wpb_wrapper"><a href="https://materiais.evolutto.com/https://evolutto.com?utm_source=Organico&amp;utm_medium=Site&amp;utm_campaign=Online_Hibrido_Topo"><img class="alignnone wp-image-118027 size-large" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xebook-escalar-consultoria-evolutto-min.jpg.pagespeed.ic_.XAZNQo77tB-1024x495.webp" alt="" width="840" height="406" /></a></h2>
+<h2 class="wpb_wrapper"><a href="https://materiais.evolutto.com/https://evolutto.com?utm_source=Organico&amp;utm_medium=Site&amp;utm_campaign=Online_Hibrido_Topo"><img class="alignnone wp-image-118027 size-large" src="/wp-content/uploads/2023/06/xebook-escalar-consultoria-evolutto-min.jpg.pagespeed.ic_.XAZNQo77tB-1024x495.webp" alt="" width="840" height="406" /></a></h2>
 <h2 class="wpb_wrapper">Consultoria online ou híbrida? Qual a melhor?</h2>
 </div>
 </div>
@@ -129,7 +129,7 @@ E se ficou com alguma dúvida, converse com um dos nossos<a href="https://483530
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding" data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
 <div class="wpb_wrapper">
-<h2 class="wpb_wrapper"><a href="https://materiais.evolutto.com/https://evolutto.com?utm_source=Organico&amp;utm_medium=Site&amp;utm_campaign=Online_Hibrido_Topo"><img class="alignnone wp-image-118027 size-large" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xebook-escalar-consultoria-evolutto-min.jpg.pagespeed.ic_.XAZNQo77tB-1024x495.webp" alt="" width="840" height="406" /></a></h2>
+<h2 class="wpb_wrapper"><a href="https://materiais.evolutto.com/https://evolutto.com?utm_source=Organico&amp;utm_medium=Site&amp;utm_campaign=Online_Hibrido_Topo"><img class="alignnone wp-image-118027 size-large" src="/wp-content/uploads/2023/06/xebook-escalar-consultoria-evolutto-min.jpg.pagespeed.ic_.XAZNQo77tB-1024x495.webp" alt="" width="840" height="406" /></a></h2>
 </div>
 </div>
 </div>

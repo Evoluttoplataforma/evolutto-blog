@@ -4,7 +4,7 @@ description: "Isso é uma dúvida que paira sobre todo os consultores. Afinal qu
 pubDate: 2020-12-03
 category: "Gestão"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xBAIXAR-E-BOOK-3-min.png.pagespeed.ic_.vK2IcYGSgR.png"
+cover: "/wp-content/uploads/2023/06/xBAIXAR-E-BOOK-3-min.png.pagespeed.ic_.vK2IcYGSgR.png"
 ---
 
 <article id="post-18594" class="post-18594 post type-post status-publish format-standard has-post-thumbnail category-gestao category-precificacao">
@@ -54,7 +54,7 @@ cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/20
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
 
-<a href="https://blog.evolutto.com"><img class="alignnone size-full wp-image-118066" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xBAIXAR-E-BOOK-3-min.png.pagespeed.ic_.vK2IcYGSgR.png" alt="" width="728" height="90" /></a>
+<a href="https://blog.evolutto.com"><img class="alignnone size-full wp-image-118066" src="/wp-content/uploads/2023/06/xBAIXAR-E-BOOK-3-min.png.pagespeed.ic_.vK2IcYGSgR.png" alt="" width="728" height="90" /></a>
 
 Existem 3 modos de precificar a sua consultoria, são eles: tempo, projeto e resultado.
 
@@ -94,7 +94,7 @@ E esse é o modelo que tem sido utilizado por consultores que estão abandonando
 <div class="wpb_wrapper">
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
-<h2><a href="https://4835301274e2609ad925a.admin.hardypress.com/download-diagnostico/?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_Cobrar_Meio"><img class="alignnone size-large wp-image-118057" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min.jpg.pagespeed.ic_.kbcn74CPyR-1024x495.jpeg" alt="" width="840" height="406" /></a>Cobrar Consultoria Por Resultado</h2>
+<h2><a href="https://4835301274e2609ad925a.admin.hardypress.com/download-diagnostico/?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_Cobrar_Meio"><img class="alignnone size-large wp-image-118057" src="/wp-content/uploads/2023/06/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min.jpg.pagespeed.ic_.kbcn74CPyR-1024x495.jpeg" alt="" width="840" height="406" /></a>Cobrar Consultoria Por Resultado</h2>
 Essa tem sido a grande sacada de consultorias de sucesso que estão conseguindo escalar mês após mês.
 
 Ou seja, essas consultorias estão cobrando por resultados.
@@ -150,7 +150,7 @@ Lembrando que <a href="https://4835301274e2609ad925a.admin.hardypress.com/blog/
 Portanto caso escolha um dos modos sugerimos muito que seja por projeto ou por resultado.
 
 Se tiver alguma dúvida não deixe de comentar nesse artigo e ver alguns vídeos sobre o assunto na <a href="https://www.youtube.com/watch?v=Lk051D_gt9E&amp;list=PL2gdBmkNMImc3o-RoO_NWIEXFaBWDeFsX">nossa playlist no YouTube.</a>
-<h2><a href="https://4835301274e2609ad925a.admin.hardypress.com/download-diagnostico/?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_Cobrar_Meio"><img class="alignnone size-large wp-image-118057" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min.jpg.pagespeed.ic_.kbcn74CPyR-1024x495.jpeg" alt="" width="840" height="406" /></a></h2>
+<h2><a href="https://4835301274e2609ad925a.admin.hardypress.com/download-diagnostico/?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_Cobrar_Meio"><img class="alignnone size-large wp-image-118057" src="/wp-content/uploads/2023/06/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min.jpg.pagespeed.ic_.kbcn74CPyR-1024x495.jpeg" alt="" width="840" height="406" /></a></h2>
 </div>
 </div>
 </div>

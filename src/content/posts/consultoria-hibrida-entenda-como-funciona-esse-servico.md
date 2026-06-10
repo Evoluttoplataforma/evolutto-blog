@@ -4,7 +4,7 @@ description: "Se imagine sem tantas preocupações com horários, viagens a trab
 pubDate: 2020-09-10
 category: "Digitalização"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/x02_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.lvfHIa3-zR.webp"
+cover: "/wp-content/uploads/2023/06/x02_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.lvfHIa3-zR.webp"
 ---
 
 Se imagine sem tantas preocupações com horários, viagens a trabalho, questões pessoais, com muita mais atenção e tempo através de uma plataforma customizada para o seu cliente e para o negócio dele, tudo isso e mais um pouco por meio da consultoria híbrida.
@@ -23,7 +23,7 @@ Encapsular esse conhecimento com um passo a passo, seja em livros, documentos…
 A <a href="https://4835301274e2609ad925a.admin.hardypress.com/digitalizacao/consultoria-online-e-hibrida-quais-as-diferencas/" target="_blank" rel="noopener">consultoria online</a> é totalmente remota podendo utilizar algumas ferramentas que estão no mercado para te auxiliar, no entanto nenhuma foi pensada exatamente para o serviço de consultoria. Já a <a href="https://4835301274e2609ad925a.admin.hardypress.com/performance/consultoria-hibrida-case-implantta-consultoria/" target="_blank" rel="noopener">consultoria híbrida</a> te permite ganhar um poder de escala enorme, unindo o melhor do modelo online, como a disponibilidade e a flexibilidade através do auxílio da tecnologia.
 
 O consultor ainda faz as visitas nos seus clientes, mas somente quando é realmente necessário. Afinal, com a plataforma certa você tem tudo o que precisa para transferir o seu conhecimento da melhor forma possível.
-<h2><strong><img class="aligncenter size-full wp-image-118107" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/x02_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.lvfHIa3-zR.webp" alt="" width="659" height="420" />Consumindo consultoria híbrida</strong></h2>
+<h2><strong><img class="aligncenter size-full wp-image-118107" src="/wp-content/uploads/2023/06/x02_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.lvfHIa3-zR.webp" alt="" width="659" height="420" />Consumindo consultoria híbrida</strong></h2>
 <div>Principais diferenças no dia a dia:</div>
 <ul>
  	<li>Mais disponibilidade e menos presença você tem acesso a todo o conteúdo a qualquer momento e maior disponibilidade;</li>

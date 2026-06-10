@@ -4,16 +4,16 @@ description: "Mini Podcast Imagine sua consultoria evoluindo de um modelo tradic
 pubDate: 2025-12-01
 category: "Geral"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2025/12/Banner-Blog-1-300x103.jpg"
+cover: "/wp-content/uploads/2025/12/Banner-Blog-1-300x103.jpg"
 ---
 
 <strong>Mini Podcast</strong>
 
-<audio controls src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2025/12/Consultoria_Escalável_Pare_de_Vender_Horas_1.mp3" style="width:100%"></audio>
+<audio controls src="/wp-content/uploads/2025/12/Consultoria_Escalável_Pare_de_Vender_Horas_1.mp3" style="width:100%"></audio>
 
 Imagine sua consultoria evoluindo de um modelo tradicional para um negócio digital escalável. Com a <strong>produtização de consultoria</strong>, esse salto é possível e está ao seu alcance. Descubra como migrar de atendimentos presenciais para jornadas digitais, multiplicando clientes, resultados e o seu tempo para o que realmente importa. Conheça os bastidores e cases reais de quem já vive essa transformação com o Evolutto.
 
-<a href="https://evolutto-plataforma.rds.land/transformando-consultorias-como-o-evolutto-multiplica-seus-resultados"><img class="alignnone size-medium wp-image-134696" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2025/12/Banner-Blog-1-300x103.jpg" alt="" width="300" height="103" /></a>
+<a href="https://evolutto-plataforma.rds.land/transformando-consultorias-como-o-evolutto-multiplica-seus-resultados"><img class="alignnone size-medium wp-image-134696" src="/wp-content/uploads/2025/12/Banner-Blog-1-300x103.jpg" alt="" width="300" height="103" /></a>
 <h2>Por Que Produtização de Consultoria é Urgente Agora?</h2>
 Em um setor em constante evolução, consultores se veem pressionados a buscar modelos mais eficientes e centrados no resultado. O avanço da tecnologia, acelerado pela pandemia, deixou clara a necessidade de sair do tradicional – venda de horas e dependência do presencial – para migrar ao digital, onde escala, previsibilidade e liberdade são reais.
 
@@ -118,7 +118,7 @@ Além do suporte técnico, o Evolutto oferece acesso a uma comunidade vibrante d
  	<li><strong>Implemente e Refine:</strong> Utilize IA, templates e feedback da equipe/consultoria para iterar continuamente e manter o padrão elevado.</li>
  	<li><strong>Participe da Comunidade:</strong> Networking, troca de experiências e acesso ao suporte ágil garantem melhoria contínua.</li>
 </ol>
-<a href="https://evolutto-plataforma.rds.land/transformando-consultorias-como-o-evolutto-multiplica-seus-resultados"><img class="alignnone size-medium wp-image-134696" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2025/12/Banner-Blog-1-300x103.jpg" alt="" width="300" height="103" /></a>
+<a href="https://evolutto-plataforma.rds.land/transformando-consultorias-como-o-evolutto-multiplica-seus-resultados"><img class="alignnone size-medium wp-image-134696" src="/wp-content/uploads/2025/12/Banner-Blog-1-300x103.jpg" alt="" width="300" height="103" /></a>
 <h2>Conclusão: Sua Consultoria Pode Ir Muito Além do Imaginado</h2>
 A <strong>produtização de consultoria</strong> não é apenas uma tendência, mas uma necessidade para quem deseja estabilidade, escalabilidade, previsibilidade e liberdade. Ao adotar esse caminho com o Evolutto, você investe em tecnologia, educação, comunidade e gestão – e posiciona-se na elite de um mercado cada vez mais exigente.
 

@@ -4,18 +4,18 @@ description: "Mini Podcast A transformação digital não é tendência, é real
 pubDate: 2025-11-19
 category: "Geral"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2025/11/Banner-Blog-5-1-300x103.png"
+cover: "/wp-content/uploads/2025/11/Banner-Blog-5-1-300x103.png"
 ---
 
 <strong>Mini Podcast</strong>
 
-<audio controls src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2025/11/minipodcast-mp3-1.mp3" style="width:100%"></audio>
+<audio controls src="/wp-content/uploads/2025/11/minipodcast-mp3-1.mp3" style="width:100%"></audio>
 
 A transformação digital não é tendência, é realidade. E, nesse novo contexto, a gestão de consultoria digital se tornou estratégica para profissionais e empresas que desejam escalar resultados sem perder a excelência no atendimento. Imagine ter dezenas ou centenas de projetos de consultoria tocando ao mesmo tempo, com cada passo rastreável, tarefas automatizadas, engajamento mensurado e o caixa crescendo, enquanto você ganha tempo para pensar grande. Parece um sonho? Não é. É o cenário real de quem domina a gestão de consultoria digital.
 
 Neste artigo, você vai descobrir em profundidade – com exemplos detalhados, casos práticos e dicas que já transformaram consultorias de todos os portes – como funciona uma gestão de consultoria digital eficiente. Prepare-se para aprender todos os elementos críticos da digitalização, do onboarding à gestão em escala, e como a inteligência artificial e plataformas especializadas podem revolucionar o seu negócio. Não se esqueça: todas as lições deste artigo são baseadas em experiências reais, compartilhadas por quem está há mais de 15 anos digitalizando e multiplicando resultados no universo da consultoria. Assista também ao vídeo de referência deste conteúdo: <a href="https://youtube.com/live/tOj_A2Vvn8g?feature=share" target="_blank" rel="noopener noreferrer">Assista ao vídeo completo</a>.
 
-<a href="http://evolutto-plataforma.rds.land/gestao-de-consultoria-digital"><img class="alignnone  wp-image-134664" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2025/11/Banner-Blog-5-1-300x103.png" alt="" width="364" height="125" /></a>
+<a href="http://evolutto-plataforma.rds.land/gestao-de-consultoria-digital"><img class="alignnone  wp-image-134664" src="/wp-content/uploads/2025/11/Banner-Blog-5-1-300x103.png" alt="" width="364" height="125" /></a>
 
 Por Que a Gestão de Consultoria Digital Mudou o Jogo?
 
@@ -77,7 +77,7 @@ Na gestão moderna, todo evento relevante (onboarding, treinamento, reunião de 
 
 Exemplo prático: Um consultor agenda e realiza onboarding com o novo cliente. Além de checar o engajamento inicial via painel, ele registra na plataforma um resumo da reunião e a ata, tornando a experiência documentada e estruturada para todo o time.
 
-<a href="http://evolutto-plataforma.rds.land/gestao-de-consultoria-digital"><img class="alignnone  wp-image-134664" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2025/11/Banner-Blog-5-1-300x103.png" alt="" width="364" height="125" /></a>
+<a href="http://evolutto-plataforma.rds.land/gestao-de-consultoria-digital"><img class="alignnone  wp-image-134664" src="/wp-content/uploads/2025/11/Banner-Blog-5-1-300x103.png" alt="" width="364" height="125" /></a>
 
 Como Funciona, Na Prática, a Gestão de Consultoria Digital Escalável
 
@@ -233,4 +233,4 @@ A gestão de consultoria digital é um divisor de águas para quem deseja escala
 
 ▶️ Confira o vídeo completo deste tema <a href="https://youtube.com/live/tOj_A2Vvn8g?feature=share" target="_blank" rel="noopener noreferrer">clicando aqui</a> e aprofunde sua visão estratégica.
 
-<a href="http://evolutto-plataforma.rds.land/gestao-de-consultoria-digital"><img class="alignnone  wp-image-134664" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2025/11/Banner-Blog-5-1-300x103.png" alt="" width="364" height="125" /></a>
+<a href="http://evolutto-plataforma.rds.land/gestao-de-consultoria-digital"><img class="alignnone  wp-image-134664" src="/wp-content/uploads/2025/11/Banner-Blog-5-1-300x103.png" alt="" width="364" height="125" /></a>

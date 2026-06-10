@@ -4,7 +4,7 @@ description: "Sabia que a proposta para empresas de consultoria é crucial no mo
 pubDate: 2018-04-26
 category: "Gestão"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xbandeiras-cartao-300x149.png.pagespeed.ic_.VWfUhxJDfz.webp"
+cover: "/wp-content/uploads/2023/06/xbandeiras-cartao-300x149.png.pagespeed.ic_.VWfUhxJDfz.webp"
 ---
 
 Sabia que a proposta para empresas de consultoria é crucial no momento de decisão pela contratação dos serviços de consultoria? É verdade! Uma proposta mal feita pode inviabilizar a contratação de um bom consultor. Neste pequeno post vou te dar dicas infalíveis para arrasar na proposta e deixar uma excelente primeira impressão!
@@ -34,7 +34,7 @@ Em geral recomendo que esta informação esteja no site. Se quiser incluir só f
 <h3><b>6º Preço / Condições de pagamento</b></h3>
 Informe com clareza e fonte de 3 a 5 pontos maior, qual é o investimento total e as condições de pagamento. Ex: R$ 10.500 10% pagamento à vista ou 3x Cartão de crédito ou boleto. Inclua a imagem dos meios de pagamento que você aceita:
 
-<img class="aligncenter size-full wp-image-118022" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xbandeiras-cartao-300x149.png.pagespeed.ic_.VWfUhxJDfz.webp" alt="" width="300" height="149" />Se houverem condições especiais ou pagamentos por êxito, deixe isso claro e use o <b>bold para destacar. NUNCA utilize as famosas letrinhas pequenas</b>
+<img class="aligncenter size-full wp-image-118022" src="/wp-content/uploads/2023/06/xbandeiras-cartao-300x149.png.pagespeed.ic_.VWfUhxJDfz.webp" alt="" width="300" height="149" />Se houverem condições especiais ou pagamentos por êxito, deixe isso claro e use o <b>bold para destacar. NUNCA utilize as famosas letrinhas pequenas</b>
 <h3><b>7º Depoimentos </b></h3>
 Se tiver depoimentos verdadeiros, inclua de 2 a 3 menções de clientes que falam algo de bom sobre você. Preferencialmente, cite depoimentos de clientes do mesmo ramo ou que tenham contratado serviços semelhantes.
 <h3><b>8º Contato</b></h3>

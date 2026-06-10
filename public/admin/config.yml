@@ -1,0 +1,33 @@
+backend:
+  name: github
+  repo: Evoluttoplataforma/evolutto-blog
+  branch: main
+  # OAuth: aponte para o seu proxy (Cloudflare Worker). Veja public/admin/README.md
+  base_url: https://SEU-OAUTH-WORKER.workers.dev
+
+# Idioma do painel
+locale: pt
+
+media_folder: "public/wp-content/uploads/{{year}}/{{month}}"
+public_folder: "/wp-content/uploads/{{year}}/{{month}}"
+
+collections:
+  - name: "posts"
+    label: "Artigos"
+    label_singular: "Artigo"
+    folder: "src/content/posts"
+    create: true
+    slug: "{{slug}}"
+    extension: "md"
+    format: "frontmatter"
+    summary: "{{title}} — {{pubDate}}"
+    sortable_fields: ["pubDate", "title"]
+    fields:
+      - { label: "Título", name: "title", widget: "string" }
+      - { label: "Descrição (resumo)", name: "description", widget: "text" }
+      - { label: "Data", name: "pubDate", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, picker_utc: true }
+      - { label: "Categoria", name: "category", widget: "string", default: "Consultoria" }
+      - { label: "Autor", name: "author", widget: "string", default: "Equipe Evolutto" }
+      - { label: "Imagem de capa", name: "cover", widget: "image", required: false }
+      - { label: "Rascunho", name: "draft", widget: "boolean", default: false, required: false }
+      - { label: "Conteúdo", name: "body", widget: "markdown" }

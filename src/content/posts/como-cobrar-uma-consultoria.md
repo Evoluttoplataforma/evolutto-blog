@@ -4,7 +4,7 @@ description: "Se você não sabe por onde começar a precificação da sua consu
 pubDate: 2019-09-05
 category: "Precificação"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xBAIXAR-E-BOOK-3-min.png.pagespeed.ic_.vK2IcYGSgR.png"
+cover: "/wp-content/uploads/2023/06/xBAIXAR-E-BOOK-3-min.png.pagespeed.ic_.vK2IcYGSgR.png"
 ---
 
 <article id="post-12728" class="post-12728 post type-post status-publish format-standard has-post-thumbnail category-gestao category-precificacao">
@@ -40,7 +40,7 @@ cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/20
 <div class="wpb_wrapper">
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
-<h2><a href="https://blog.evolutto.com"><img class="alignnone size-full wp-image-118066" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xBAIXAR-E-BOOK-3-min.png.pagespeed.ic_.vK2IcYGSgR.png" alt="" width="728" height="90" /></a></h2>
+<h2><a href="https://blog.evolutto.com"><img class="alignnone size-full wp-image-118066" src="/wp-content/uploads/2023/06/xBAIXAR-E-BOOK-3-min.png.pagespeed.ic_.vK2IcYGSgR.png" alt="" width="728" height="90" /></a></h2>
 <h2>Quais os tipos de precificação para cobrar uma consultoria?</h2>
 Boa parte das consultorias ainda escolhem o preço da hora com base na média de mercado acreditando que isso é o mais óbvio ou o mais correto.
 
@@ -139,7 +139,7 @@ Exemplo: por mais competente que seja sua empresa e seu time, no Fator “Reconh
 </div>
 <div id="fws_6490b3fc6d73b" class="wpb_row vc_row-fluid vc_row inner_row" data-midnight="" data-column-margin="default">
 <div class="row-bg-wrap">
-<div class="row-bg"><img class="alignnone wp-image-118067 size-full" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria2.png.pagespeed.ic_.ZAc4Aza-xT.png" alt="" width="398" height="344" /></div>
+<div class="row-bg"><img class="alignnone wp-image-118067 size-full" src="/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria2.png.pagespeed.ic_.ZAc4Aza-xT.png" alt="" width="398" height="344" /></div>
 </div>
 <div class="row_col_wrap_12_inner col span_12 left">
 <div class="vc_col-sm-12 wpb_column column_container vc_column_container col child_column no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
@@ -160,7 +160,7 @@ Exemplo: por mais competente que seja sua empresa e seu time, no Fator “Reconh
 </div>
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
-<div class="wpb_wrapper"><img class="alignnone size-full wp-image-118068" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria.png.pagespeed.ic_.D_ac2-NHQQ.webp" alt="" width="545" height="54" /></div>
+<div class="wpb_wrapper"><img class="alignnone size-full wp-image-118068" src="/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria.png.pagespeed.ic_.D_ac2-NHQQ.webp" alt="" width="545" height="54" /></div>
 </div>
 </div>
 </div>
@@ -248,7 +248,7 @@ PS2. Todas as despesas / custos lançados devem ser mensalizados. Ex: O custo to
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
 
-<img class="alignnone size-full wp-image-118069" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria3.png.pagespeed.ic_.-mNndv9UJ8.webp" alt="" width="555" height="222" />
+<img class="alignnone size-full wp-image-118069" src="/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria3.png.pagespeed.ic_.-mNndv9UJ8.webp" alt="" width="555" height="222" />
 
 Com base em minha experiência na aquisição de leads é muito importante estruturar um time que tenha gente pensando minimamente em 3 coisas: marketing, qualificação e vendas.
 <h3>1.2 – Mídias:</h3>
@@ -274,7 +274,7 @@ Com base em minha experiência na aquisição de leads é muito importante estru
 <div id="fws_6490b3fc6fee3" class="wpb_row vc_row-fluid vc_row" data-column-margin="default" data-midnight="dark">
 <div class="row-bg-wrap" data-bg-animation="none" data-bg-animation-delay="" data-bg-overlay="false">
 <div class="inner-wrap row-bg-layer">
-<div class="row-bg viewport-desktop"><img class="alignnone size-full wp-image-118070" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria4.png.pagespeed.ic_.kbanTi6TvP.png" alt="" width="544" height="161" /></div>
+<div class="row-bg viewport-desktop"><img class="alignnone size-full wp-image-118070" src="/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria4.png.pagespeed.ic_.kbanTi6TvP.png" alt="" width="544" height="161" /></div>
 </div>
 </div>
 <div class="row_col_wrap_12 col span_12 dark left">
@@ -321,7 +321,7 @@ Porém, não acredito que isso é de graça. Muitos cometem este equívoco chama
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
 
-<img class="alignnone size-full wp-image-118071" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria5.png.pagespeed.ic_.h32LKbR1tC.png" alt="" width="566" height="242" />
+<img class="alignnone size-full wp-image-118071" src="/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria5.png.pagespeed.ic_.h32LKbR1tC.png" alt="" width="566" height="242" />
 
 Há uma infinidade de ferramentas disponíveis no mercado. Por isso, é importante escolher direito além de usá-las corretamente.
 
@@ -352,7 +352,7 @@ Se você tem pouco volume, ainda mais um motivo de escolher as ferramentas certa
 <div class="row_col_wrap_12 col span_12 dark left">
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
-<div class="wpb_wrapper"><img class="alignnone size-full wp-image-118072" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria6.png.pagespeed.ic_.Vp1cWtKTTl.png" alt="" width="487" height="205" /></div>
+<div class="wpb_wrapper"><img class="alignnone size-full wp-image-118072" src="/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria6.png.pagespeed.ic_.Vp1cWtKTTl.png" alt="" width="487" height="205" /></div>
 </div>
 </div>
 <div class="vc_col-sm-8 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
@@ -407,7 +407,7 @@ Vamos para o bloco 2 de como cobrar uma consultoria.
 <div class="row_col_wrap_12 col span_12 dark left">
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
-<div class="wpb_wrapper"><a href="https://4835301274e2609ad925a.admin.hardypress.com/download-diagnostico/?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_Cobrar_Meio"><img class="alignnone size-large wp-image-118057" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min.jpg.pagespeed.ic_.kbcn74CPyR-1024x495.jpeg" alt="" width="840" height="406" /></a></div>
+<div class="wpb_wrapper"><a href="https://4835301274e2609ad925a.admin.hardypress.com/download-diagnostico/?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_Cobrar_Meio"><img class="alignnone size-large wp-image-118057" src="/wp-content/uploads/2023/06/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min.jpg.pagespeed.ic_.kbcn74CPyR-1024x495.jpeg" alt="" width="840" height="406" /></a></div>
 </div>
 </div>
 <div class="vc_col-sm-8 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
@@ -435,7 +435,7 @@ Vamos para o bloco 2 de como cobrar uma consultoria.
 <div class="row_col_wrap_12 col span_12 dark left">
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
-<div class="wpb_wrapper"><img class="alignnone size-full wp-image-118073" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria7.png.pagespeed.ic_.PN9y3gbhXt.png" alt="" width="541" height="212" /></div>
+<div class="wpb_wrapper"><img class="alignnone size-full wp-image-118073" src="/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria7.png.pagespeed.ic_.PN9y3gbhXt.png" alt="" width="541" height="212" /></div>
 </div>
 </div>
 <div class="vc_col-sm-8 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
@@ -474,7 +474,7 @@ PS2. Não inclua nesta lista pessoas que não sejam 100% envolvidas com a entreg
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
 
-<img class="alignnone size-full wp-image-118074" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria8.png.pagespeed.ic_.D9yhR3LtGI.png" alt="" width="574" height="147" />
+<img class="alignnone size-full wp-image-118074" src="/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria8.png.pagespeed.ic_.D9yhR3LtGI.png" alt="" width="574" height="147" />
 
 Existe uma infinidade de ferramentas que podem apoiar a execução de serviços de consultoria.
 
@@ -501,7 +501,7 @@ No caso do valor listado é uma licença equivalente a mais de 300 clientes ativ
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
 
-<img class="alignnone size-full wp-image-118075" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria9.png.pagespeed.ic_.UB0cWCGhsp.png" alt="" width="512" height="237" />
+<img class="alignnone size-full wp-image-118075" src="/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria9.png.pagespeed.ic_.UB0cWCGhsp.png" alt="" width="512" height="237" />
 
 As 7 métricas representadas acima são essenciais no modelo de precificação. Nesse momento, nosso foco é descobrir o Custo de Atendimento por cliente pois, independente do seu modelo, este valor influenciará muito os cálculos finais.
 
@@ -540,7 +540,7 @@ Toda empresa, independente do tamanho, precisa cuidar de Finanças, Contabilidad
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
 
-<img class="alignnone size-full wp-image-118076" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria10.png.pagespeed.ic_.YDpzG4i8pY-1.png" alt="" width="552" height="155" />
+<img class="alignnone size-full wp-image-118076" src="/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria10.png.pagespeed.ic_.YDpzG4i8pY-1.png" alt="" width="552" height="155" />
 
 Se o processo estiver automatizado, poucas pessoas serão necessárias. Por experiência, um time de 3 pessoas conduz todos os processos para uma carteira de até 500 clientes ativos e 50 colaboradores.
 <h3>3.2 – Taxas e Bancos:</h3>
@@ -564,7 +564,7 @@ Se o processo estiver automatizado, poucas pessoas serão necessárias. Por expe
 <div id="fws_6490b3fc7a35a" class="wpb_row vc_row-fluid vc_row" data-column-margin="default" data-midnight="dark">
 <div class="row-bg-wrap" data-bg-animation="none" data-bg-animation-delay="" data-bg-overlay="false">
 <div class="inner-wrap row-bg-layer">
-<div class="row-bg viewport-desktop"><img class="alignnone wp-image-118077 size-full" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria12.png.pagespeed.ic_.c6vZLiIpqL.webp" alt="" width="579" height="123" /></div>
+<div class="row-bg viewport-desktop"><img class="alignnone wp-image-118077 size-full" src="/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria12.png.pagespeed.ic_.c6vZLiIpqL.webp" alt="" width="579" height="123" /></div>
 </div>
 </div>
 <div class="row_col_wrap_12 col span_12 dark left">
@@ -595,7 +595,7 @@ Estes são custos quase que insignificantes na maior parte dos casos de consulto
 <div class="row_col_wrap_12 col span_12 dark left">
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
-<div class="wpb_wrapper"><img class="alignnone size-full wp-image-118078" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria13.png.pagespeed.ic_.Gn3Z7YaSfT.webp" alt="" width="414" height="33" /></div>
+<div class="wpb_wrapper"><img class="alignnone size-full wp-image-118078" src="/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria13.png.pagespeed.ic_.Gn3Z7YaSfT.webp" alt="" width="414" height="33" /></div>
 </div>
 </div>
 <div class="vc_col-sm-8 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
@@ -630,7 +630,7 @@ Não vou me aprofundar muito no assunto neste artigo mas é claro que quanto men
 <div id="fws_6490b3fc7dfc5" class="wpb_row vc_row-fluid vc_row" data-column-margin="default" data-midnight="dark">
 <div class="row-bg-wrap" data-bg-animation="none" data-bg-animation-delay="" data-bg-overlay="false">
 <div class="inner-wrap row-bg-layer">
-<div class="row-bg viewport-desktop"><img class="alignnone size-full wp-image-118079" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria14.png.pagespeed.ic_.tpNJztOrVt.png" alt="" width="547" height="315" /></div>
+<div class="row-bg viewport-desktop"><img class="alignnone size-full wp-image-118079" src="/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria14.png.pagespeed.ic_.tpNJztOrVt.png" alt="" width="547" height="315" /></div>
 </div>
 </div>
 <div class="row_col_wrap_12 col span_12 dark left">
@@ -672,7 +672,7 @@ Aqui não há muito segredo, recomendo que siga “mensalisando” todas as desp
 <div class="row_col_wrap_12 col span_12 dark left">
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
-<div class="wpb_wrapper"><img class="alignnone size-full wp-image-118080" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria15.png.pagespeed.ic_.DjrwRFKnts-1.png" alt="" width="561" height="137" /></div>
+<div class="wpb_wrapper"><img class="alignnone size-full wp-image-118080" src="/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria15.png.pagespeed.ic_.DjrwRFKnts-1.png" alt="" width="561" height="137" /></div>
 </div>
 </div>
 <div class="vc_col-sm-8 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
@@ -699,7 +699,7 @@ Evite lançar aqui despesas que sejam custo de qualquer um dos três primeiros b
 <div class="row_col_wrap_12 col span_12 dark left">
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
-<div class="wpb_wrapper"><img class="alignnone size-full wp-image-118081" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria16.png.pagespeed.ic_.H2KD1CeFIs.png" alt="" width="554" height="86" /></div>
+<div class="wpb_wrapper"><img class="alignnone size-full wp-image-118081" src="/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria16.png.pagespeed.ic_.H2KD1CeFIs.png" alt="" width="554" height="86" /></div>
 </div>
 </div>
 <div class="vc_col-sm-8 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
@@ -731,7 +731,7 @@ Evite lançar aqui despesas que sejam custo de qualquer um dos três primeiros b
 <div class="row_col_wrap_12 col span_12 dark left">
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
-<div class="wpb_wrapper"><img class="alignnone size-full wp-image-118082" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria18.png.pagespeed.ic_.pqtm45CrNv.png" alt="" width="550" height="355" /></div>
+<div class="wpb_wrapper"><img class="alignnone size-full wp-image-118082" src="/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria18.png.pagespeed.ic_.pqtm45CrNv.png" alt="" width="550" height="355" /></div>
 </div>
 </div>
 <div class="vc_col-sm-8 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
@@ -795,7 +795,7 @@ Porém, no modelo que criei isso não significa que essa será sua margem – e 
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
 
-<img class="alignnone size-full wp-image-118083" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria20.png.pagespeed.ic_.mpPCAlPSf3.png" alt="" width="565" height="208" />
+<img class="alignnone size-full wp-image-118083" src="/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria20.png.pagespeed.ic_.mpPCAlPSf3.png" alt="" width="565" height="208" />
 
 Neste ponto, com todas as informações corretamente imputadas a planilha calcula 5 variáveis super importantes:
 <ul>
@@ -872,7 +872,7 @@ Entendendo estas variáveis você conseguirá enxergar melhor a média de mercad
 <div class="wpb_wrapper">
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
-<h2><b><img class="alignnone size-full wp-image-118084" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria21.png.pagespeed.ic_.e6UCAHuSMa.png" alt="" width="547" height="135" /></b></h2>
+<h2><b><img class="alignnone size-full wp-image-118084" src="/wp-content/uploads/2023/06/xcomo-cobrar-pela-consultoria21.png.pagespeed.ic_.e6UCAHuSMa.png" alt="" width="547" height="135" /></b></h2>
 <h2><b>Conclusão sobre como cobrar uma consultoria</b></h2>
 Este não é um daqueles assuntos elementares que se decide rapidinho. Para criar um trilho que te leva ao sucesso, é importante fundamentar seu preço e ter uma tese de defesa de seu lucro.
 
@@ -893,7 +893,7 @@ E se ficou com alguma dúvida, converse com um dos nossos <a href="https://4835
 </div>
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
-<div class="wpb_wrapper"><a href="https://4835301274e2609ad925a.admin.hardypress.com/download-diagnostico/?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_Cobrar_Meio"><img class="alignnone size-large wp-image-118057" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min.jpg.pagespeed.ic_.kbcn74CPyR-1024x495.jpeg" alt="" width="840" height="406" /></a></div>
+<div class="wpb_wrapper"><a href="https://4835301274e2609ad925a.admin.hardypress.com/download-diagnostico/?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_Cobrar_Meio"><img class="alignnone size-large wp-image-118057" src="/wp-content/uploads/2023/06/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min.jpg.pagespeed.ic_.kbcn74CPyR-1024x495.jpeg" alt="" width="840" height="406" /></a></div>
 </div>
 </div>
 </div>

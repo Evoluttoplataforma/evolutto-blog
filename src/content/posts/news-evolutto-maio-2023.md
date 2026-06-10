@@ -140,7 +140,7 @@ Mensagens de erro da plataforma, personalizadas com o logo e subdomínio de cada
  	<li><span class="WdYUQQ">Raio-x da Empresa </span><span class="WdYUQQ">se tornou:</span><span class="WdYUQQ"> Informações do Cliente</span></li>
  	<li><span class="WdYUQQ">Evidências </span><span class="WdYUQQ">se tornou:</span><span class="WdYUQQ"> Em destaque</span></li>
 </ul>
-<img class="wp-image-257204 alignleft" src="https://evolutto.com" sizes="(max-width: 750px) 100vw, 750px" srcset="https://evolutto.com 814w, https://blog.evolutto.com/wp-content/uploads/2023/05/whatsapp-image-2023-05-30-at-140040-300x136.jpeg 300w, https://blog.evolutto.com/wp-content/uploads/2023/05/whatsapp-image-2023-05-30-at-140040-768x349.jpeg 768w" alt="" width="750" height="341" />
+<img class="wp-image-257204 alignleft" src="https://evolutto.com" sizes="(max-width: 750px) 100vw, 750px" srcset="https://evolutto.com 814w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/05/whatsapp-image-2023-05-30-at-140040-300x136.jpeg 300w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/05/whatsapp-image-2023-05-30-at-140040-768x349.jpeg 768w" alt="" width="750" height="341" />
 
 &nbsp;
 

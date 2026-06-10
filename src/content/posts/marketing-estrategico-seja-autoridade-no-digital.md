@@ -4,7 +4,7 @@ description: "As consultorias estão no limiar de uma nova era, marcada por tran
 pubDate: 2024-03-22
 category: "Marketing"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2024/02/Quer-escalar-a-sua-Consultoria-300x47.png"
+cover: "/wp-content/uploads/2024/02/Quer-escalar-a-sua-Consultoria-300x47.png"
 ---
 
 <span style="font-weight: 400;">As consultorias estão no limiar de uma nova era, marcada por transformações profundas e rápidas impulsionadas pela digitalização e a chave para desbloquear um crescimento exponencial é o Marketing Estratégico. Como retratado na Parte 3 da live de “<a href="https://www.youtube.com/watch?v=tkm0vuyI-BE&amp;list=PL2gdBmkNMImdMI4cwjn26Ta7VF-oYvUTH&amp;index=3&amp;pp=iAQB">Planejamento 2024: O Motor de Crescimento Evolutto</a>", o marketing não é apenas uma ferramenta de promoção, é o que impulsiona o conhecimento especializado das consultorias ao lugar de indispensável para seus clientes.</span>
@@ -29,4 +29,4 @@ https://www.youtube.com/watch?v=tkm0vuyI-BE&list=PL2gdBmkNMImdMI4cwjn26Ta7VF-oYv
 
 <span style="font-weight: 400;">Se você está buscando formas de escalar sua consultoria e aproveitar ao máximo as oportunidades que a era digital oferece, o <a href="https://4835301274e2609ad925a.admin.hardypress.com/empresa-de-consultoria/">Motor de Crescimento Evolutto</a> pode ser o parceiro que você precisa. Convidamos você a <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/">entrar em contato</a> com um de nossos especialistas para explorar como transformar sua consultoria e colocá-la na vanguarda do setor. Juntos, podemos desbloquear o potencial de crescimento da sua empresa e trilhar o caminho para um sucesso sem precedentes. Não deixe o futuro da sua consultoria ao acaso. Entre em contato conosco hoje mesmo e comece a sua jornada de Prosperidade, Lucro e Liberdade!</span>
 
-<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/"><img class="wp-image-132818 aligncenter" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2024/02/Quer-escalar-a-sua-Consultoria-300x47.png" alt="" width="600" height="94" /></a>
+<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/"><img class="wp-image-132818 aligncenter" src="/wp-content/uploads/2024/02/Quer-escalar-a-sua-Consultoria-300x47.png" alt="" width="600" height="94" /></a>

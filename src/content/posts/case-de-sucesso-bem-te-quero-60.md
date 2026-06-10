@@ -4,7 +4,7 @@ description: "\"Centralizamos nossa gestão e ampliamos nossa capacidade de aten
 pubDate: 2024-07-05
 category: "Case de Sucesso"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2024/07/Case-de-Sucesso-Bem-Te-Quero-60-300x169.png"
+cover: "/wp-content/uploads/2024/07/Case-de-Sucesso-Bem-Te-Quero-60-300x169.png"
 ---
 
 <em><span style="font-weight: 400;">"Centralizamos nossa gestão e ampliamos nossa capacidade de atendimento com Evolutto, proporcionando mais eficiência e melhor qualidade de vida para nossos clientes."</span></em>
@@ -39,7 +39,7 @@ cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/20
 </ul>
 &nbsp;
 
-<span style="font-weight: 400;"><img class="wp-image-133368 aligncenter" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2024/07/Case-de-Sucesso-Bem-Te-Quero-60-300x169.png" alt="" width="600" height="338" /></span>
+<span style="font-weight: 400;"><img class="wp-image-133368 aligncenter" src="/wp-content/uploads/2024/07/Case-de-Sucesso-Bem-Te-Quero-60-300x169.png" alt="" width="600" height="338" /></span>
 
 &nbsp;
 

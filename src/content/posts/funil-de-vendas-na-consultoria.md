@@ -4,7 +4,7 @@ description: "Todo raciocínio de marketing está em masterizar e compreender o 
 pubDate: 2020-09-15
 category: "Marketing"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/x03_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.xcvw8DoVo5.webp"
+cover: "/wp-content/uploads/2023/06/x03_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.xcvw8DoVo5.webp"
 ---
 
 <p class="push--ends">Todo raciocínio de marketing está em masterizar e compreender o nível de vendas e taxas de conversão em todas as etapas do funil de vendas.</p>
@@ -21,7 +21,7 @@ Definir o perfil de cliente ideal, criar campanhas de Google, Facebook e Linkedi
 <div></div>
 <h3><strong>Gerir</strong></h3>
 Software desenvolvido para fazer a gestão do funil de marketing com foco em vendas.
-<h3><strong><img class="aligncenter size-full wp-image-118110" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/x03_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.xcvw8DoVo5.webp" alt="" width="659" height="250" />Vender</strong></h3>
+<h3><strong><img class="aligncenter size-full wp-image-118110" src="/wp-content/uploads/2023/06/x03_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.xcvw8DoVo5.webp" alt="" width="659" height="250" />Vender</strong></h3>
 Para acelerar as vendas da sua consultoria é importante lembrar que: <strong>clientes de consultoria compram credibilidade/resultado!</strong>
 <div></div>
 <h3><strong>Diferença entre um site, uma Landing Page e um blog</strong></h3>

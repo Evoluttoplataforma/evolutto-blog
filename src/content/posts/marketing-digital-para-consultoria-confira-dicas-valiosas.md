@@ -4,7 +4,7 @@ description: "O marketing digital está ganhando cada vez mais espaço. Sua empr
 pubDate: 2019-01-28
 category: "Disrupção"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xinfografico-autoridade-consultoria-evolutto-min.jpg.pagespeed.ic_.T451f7msqI-1024x495.jpg"
+cover: "/wp-content/uploads/2023/06/xinfografico-autoridade-consultoria-evolutto-min.jpg.pagespeed.ic_.T451f7msqI-1024x495.jpg"
 ---
 
 <div id="fws_6491958e85b0d" class="wpb_row vc_row-fluid vc_row" data-column-margin="default" data-midnight="dark">
@@ -92,7 +92,7 @@ Bom, agora que entendemos essa diferença. Vamos continuar. Uma boa sequência d
 <div class="wpb_wrapper">
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
-<h3><strong><a href="https://materiais.evolutto.com/infografico-construa-sua-autoridade?utm_source=Organico&amp;utm_medium=Site&amp;utm_campaign=Dicas_mkt_digital_TOPO"><img class="alignnone size-large wp-image-118034" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xinfografico-autoridade-consultoria-evolutto-min.jpg.pagespeed.ic_.T451f7msqI-1024x495.jpg" alt="" width="840" height="406" /></a></strong></h3>
+<h3><strong><a href="https://materiais.evolutto.com/infografico-construa-sua-autoridade?utm_source=Organico&amp;utm_medium=Site&amp;utm_campaign=Dicas_mkt_digital_TOPO"><img class="alignnone size-large wp-image-118034" src="/wp-content/uploads/2023/06/xinfografico-autoridade-consultoria-evolutto-min.jpg.pagespeed.ic_.T451f7msqI-1024x495.jpg" alt="" width="840" height="406" /></a></strong></h3>
 <h3><strong>Conversão</strong></h3>
 Agora que você atraiu visitantes para a sua página. Quantos você consegue tirar do anonimato?
 
@@ -151,7 +151,7 @@ Comece a dar atenção para esses detalhes que eu mostrei e pode acreditar que o
 <div class="row-bg-wrap" data-bg-animation="none" data-bg-animation-delay="" data-bg-overlay="false">
 <div class="inner-wrap row-bg-layer">
 <div class="row-bg viewport-desktop">
-<h3><strong><a href="https://materiais.evolutto.com/infografico-construa-sua-autoridade?utm_source=Organico&amp;utm_medium=Site&amp;utm_campaign=Dicas_mkt_digital_TOPO"><img class="alignnone size-large wp-image-118034" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/xinfografico-autoridade-consultoria-evolutto-min.jpg.pagespeed.ic_.T451f7msqI-1024x495.jpg" alt="" width="840" height="406" /></a></strong></h3>
+<h3><strong><a href="https://materiais.evolutto.com/infografico-construa-sua-autoridade?utm_source=Organico&amp;utm_medium=Site&amp;utm_campaign=Dicas_mkt_digital_TOPO"><img class="alignnone size-large wp-image-118034" src="/wp-content/uploads/2023/06/xinfografico-autoridade-consultoria-evolutto-min.jpg.pagespeed.ic_.T451f7msqI-1024x495.jpg" alt="" width="840" height="406" /></a></strong></h3>
 </div>
 </div>
 </div>

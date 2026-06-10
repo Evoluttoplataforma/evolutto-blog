@@ -4,7 +4,7 @@ description: "Primeiro de tudo é ‌preciso‌ ‌entender‌ ‌a relação do
 pubDate: 2020-09-23
 category: "Produtização"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/x05_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.5NbrWrlovS.webp"
+cover: "/wp-content/uploads/2023/06/x05_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.5NbrWrlovS.webp"
 ---
 
 Primeiro de tudo é ‌preciso‌ ‌entender‌ ‌a relação do conceito da andragogia com a produtização para consequentemente escalar sua consultoria.
@@ -34,7 +34,7 @@ Assim‌ ‌como‌ ‌a‌ ‌pedagogia‌ ‌está‌ ‌para‌ ‌as‌ ‌c
 Basicamente,‌ ‌a‌ ‌‌andragogia‌‌ ‌é‌ ‌sobre‌ ‌entregar‌ ‌conteúdos‌ ‌em‌ ‌doses‌ ‌homeopáticas,‌ ‌doses‌ ‌pequenas‌.
 
 Juntamente com a execução de atividades de transformação com base em experiências profissionais e pessoais.
-<h3><img class="aligncenter size-full wp-image-118119" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/x05_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.5NbrWrlovS.webp" alt="" width="451" height="200" /> ‌
+<h3><img class="aligncenter size-full wp-image-118119" src="/wp-content/uploads/2023/06/x05_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.5NbrWrlovS.webp" alt="" width="451" height="200" /> ‌
 <strong>Estrutura‌ ‌da produtização</strong></h3>
 <div> ‌
 Fragmente o conteúdo da sua consultoria dividindo em etapas bem estabelecidas.</div>

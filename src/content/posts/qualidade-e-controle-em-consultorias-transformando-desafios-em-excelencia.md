@@ -4,7 +4,7 @@ description: "A qualidade e o controle são aspectos cruciais para qualquer empr
 pubDate: 2024-06-12
 category: "Digitalização"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2024/06/Dashboard2.gif"
+cover: "/wp-content/uploads/2024/06/Dashboard2.gif"
 ---
 
 <span style="font-weight: 400;">A qualidade e o controle são aspectos cruciais para qualquer empresa de consultoria que deseja não apenas sobreviver, mas prosperar em um mercado competitivo. Garantir que os serviços prestados atinjam altos padrões de qualidade e que os processos internos sejam rigidamente controlados é fundamental para construir uma reputação sólida e garantir a satisfação dos clientes. Este artigo explora como implementar um sistema de qualidade e controle eficaz em consultorias, abordando desde as ferramentas necessárias até as práticas recomendadas.</span>
@@ -17,7 +17,7 @@ cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/20
 
 <span style="font-weight: 400;">Além disso, a plataforma permite o acompanhamento do cronograma e das tarefas em tempo real, permitindo que você acompanhe o progresso dos projetos para identificar rapidamente quando o seu cliente começa a desengajar e tomar ações corretivas.</span><b></b>
 <h2></h2>
-<h2><b><img class="aligncenter wp-image-133309 size-full" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2024/06/Dashboard2.gif" alt="" width="1054" height="583" /></b></h2>
+<h2><b><img class="aligncenter wp-image-133309 size-full" src="/wp-content/uploads/2024/06/Dashboard2.gif" alt="" width="1054" height="583" /></b></h2>
 <h2><b>Caso Prático: <a href="https://4835301274e2609ad925a.admin.hardypress.com/digitalizacao/como-produtizar-consultoria/">Produtização com o Evolutto</a></b></h2>
 <span style="font-weight: 400;">A produtização de serviços de consultoria é uma abordagem que transforma serviços personalizados em produtos escaláveis, permitindo que consultorias cresçam sem comprometer a qualidade. A grande questão está no fato de que estes serviços exigem tempo e esforço significativo, limitando o número de clientes que uma consultoria pode atender. </span>
 
@@ -39,4 +39,4 @@ https://youtu.be/Jdr1uNaQJiA
 
 <span style="font-weight: 400;">O Evolutto desempenha um papel crucial nessa transformação ao fornecer uma plataforma integrada que facilita a gestão da qualidade e o controle rigoroso dos processos. Através de ferramentas avançadas para monitoramento em tempo real, você garante que cada projeto atenda aos mais altos padrões de qualidade da sua consultoria. E aí, pronto para transformar sua consultoria e alcançar a excelência operacional? <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente">Entre em contato com nossos especialistas</a> hoje mesmo e descubra como nossas soluções podem ajudar a elevar a qualidade e a eficiência dos seus serviços. Ative o Motor de Crescimento Evolutto e leve sua consultoria ao próximo nível!</span>
 
-<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente"><img class="wp-image-133259 aligncenter" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2024/05/1-300x47.png" alt="" width="600" height="94" /></a>
+<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente"><img class="wp-image-133259 aligncenter" src="/wp-content/uploads/2024/05/1-300x47.png" alt="" width="600" height="94" /></a>

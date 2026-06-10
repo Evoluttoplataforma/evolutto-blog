@@ -4,7 +4,7 @@ description: "A consultoria digital é aquela que consegue proporcionar uma expe
 pubDate: 2020-09-15
 category: "Digitalização"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/x04_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.rMwMyelDTe.webp"
+cover: "/wp-content/uploads/2023/06/x04_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.rMwMyelDTe.webp"
 ---
 
 <p class="push--ends">A <a href="https://4835301274e2609ad925a.admin.hardypress.com/blog/consultoria-online-por-onde-comecar/">consultoria digital</a> é aquela que consegue proporcionar uma experiência de transformação sem a necessidade de contato presencial. No entanto, para isso é preciso ajustar seu modelo mental modificando crenças.</p>
@@ -15,7 +15,7 @@ cover: "https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/20
 <p class="formatted_content">No modelo híbrido não se pensa em hora de consultoria, mas sim no resultado do projeto. O que o cliente quer de você é o necessário para promover a transformação. O ininterrupto tem muito mais valor do que o eventual!</p>
 
 </section>
-<h3><strong><img class="aligncenter size-full wp-image-118116" src="https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/06/x04_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.rMwMyelDTe.webp" alt="" width="659" height="420" /></strong></h3>
+<h3><strong><img class="aligncenter size-full wp-image-118116" src="/wp-content/uploads/2023/06/x04_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.rMwMyelDTe.webp" alt="" width="659" height="420" /></strong></h3>
 <h3><strong>Quanto menos o cliente depender de você, melhor </strong></h3>
 <p class="push--ends">Se você quer escalar consultoria – ter muitos clientes – você precisa fazer o máximo para diminuir a dependência. Pois quanto maior a dependência menos você escala, afinal a dependência é o oposto do escalar.</p>
 

@@ -4,6 +4,21 @@ description: "Digitalização de consultoria: tudo começa na mente, não na tec
 pubDate: 2025-08-01
 category: "Digitalização"
 author: "Equipe Evolutto"
+seoDescription: "Digitalização de consultoria começa pela mente, não pelo software. Para escalar, mude primeiro o modelo de pensar o negócio — saia de vender presença e tempo."
+tldr: "Digitalizar a consultoria começa na mente, não na tecnologia. O modelo tradicional vende presença e tempo (no máximo 5–6 clientes por consultor) e não escala; a virada começa ao repensar o modelo de negócio antes de escolher qualquer ferramenta."
+keywords:
+  - "digitalização de consultoria"
+  - "escalar consultoria"
+  - "modelo mental consultoria"
+  - "vender tempo"
+  - "Igor Furniel"
+faq:
+  - pergunta: "Digitalizar consultoria é só adotar software?"
+    resposta: "Não. O ponto de partida é a mentalidade — como você pensa o negócio. A tecnologia vem depois; sem mudar o modelo, a ferramenta não resolve."
+  - pergunta: "Por que a consultoria tradicional não escala?"
+    resposta: "Porque vende presença e tempo, recursos escassos. Um consultor atende no máximo 5–6 clientes, sem padronização nem previsibilidade — mesmo com equipe, todos ainda vendem tempo."
+  - pergunta: "Como começar a escalar a consultoria?"
+    resposta: "Mudando o modelo mental: parar de vender tempo e presença e estruturar o negócio para entregar resultado de forma padronizada e replicável."
 ---
 
 <h1><b>Digitalização de consultoria: tudo começa na mente, não na tecnologia</b></h1>

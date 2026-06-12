@@ -4,6 +4,21 @@ description: "Como micro solução com IA pode escalar sua consultoria A consult
 pubDate: 2025-07-30
 category: "Digitalização"
 author: "Equipe Evolutto"
+seoDescription: "Micro soluções com IA escalam a consultoria hoje: saia da venda de tempo, ganhe recorrência e autoridade vendendo projeto e resultado em vez de horas."
+tldr: "Criar micro soluções com IA é o caminho para escalar a consultoria sem vender tempo. Quem vende disponibilidade e resultado (não horas) ganha recorrência, autoridade e se liberta do teto das horas disponíveis na semana."
+keywords:
+  - "micro solução com IA"
+  - "escalar consultoria"
+  - "IA na consultoria"
+  - "vender resultado"
+  - "recorrência consultoria"
+faq:
+  - pergunta: "O que é uma micro solução com IA na consultoria?"
+    resposta: "É uma entrega pequena, padronizada e escalável apoiada em IA, que gera recorrência e autoridade sem depender da presença e do tempo do consultor."
+  - pergunta: "Por que parar de vender tempo na consultoria?"
+    resposta: "Porque vender hora tem teto (as horas da semana) e gera exaustão e estagnação. Quem vende projeto ou resultado escala."
+  - pergunta: "Como começar a escalar com IA hoje?"
+    resposta: "Trocando a venda de hora pela venda de projeto ou resultado, empacotando parte do método em micro soluções apoiadas por IA."
 ---
 
 <h3><b>Como micro solução com IA pode escalar sua consultoria</b></h3>

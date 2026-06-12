@@ -55,9 +55,11 @@ Para cada lote de posts:
 ## Status dos lotes
 | Fase | Posts | Status | Commit |
 |------|-------|--------|--------|
-| 0 — Piloto | 3 | ✅ concluído (build ok, render ok) | (este commit) |
-| 1 — Estratégico | ~20 | pendente — aguardando aprovação do piloto | — |
-| 2..N | restante | pendente | — |
+| 0 — Piloto | 3 | ✅ concluído | 7ab0e3c |
+| 1 — Lote 1 | 10 | ✅ concluído (build ok, render ok) | 2b1b932 |
+| 2..N | ~138 restantes | em andamento (lotes de ~10) | — |
+
+**Progresso: 13/151 posts enriquecidos.**
 
 ### Posts do piloto (Fase 0)
 - modelo-de-negocio-para-consultoria-como-inovar-e-crescer

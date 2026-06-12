@@ -4,6 +4,21 @@ description: "A crise provocada pelas novas tarifas internacionais não afeta ap
 pubDate: 2025-07-11
 category: "Disrupção"
 author: "Equipe Evolutto"
+seoDescription: "Sua consultoria está pronta para escalar mesmo em crise? Com a instabilidade, o modelo por hora e presencial fica vulnerável. Escale com inteligência e tecnologia."
+tldr: "A instabilidade econômica expõe o limite do modelo tradicional: se a entrega depende da sua presença, hora e agenda, você está vulnerável. Em crise, o mercado exige modelos mais inteligentes e replicáveis — onde o valor não dependa da sua presença constante."
+keywords:
+  - "escalar consultoria em crise"
+  - "modelo por hora"
+  - "consultoria escalável"
+  - "tecnologia na consultoria"
+  - "previsibilidade"
+faq:
+  - pergunta: "Por que a crise afeta consultorias tradicionais?"
+    resposta: "Porque os clientes têm menos orçamento e tempo e exigem mais previsibilidade. Se sua entrega depende de presença e horas, fica vulnerável."
+  - pergunta: "Como blindar a consultoria em tempos de crise?"
+    resposta: "Escalando com tecnologia: modelos replicáveis e automatizados em que o valor não dependa da sua presença constante."
+  - pergunta: "O modelo por hora é arriscado na crise?"
+    resposta: "Sim. Trocar tempo por dinheiro limita a escala e expõe o negócio quando o mercado aperta."
 ---
 
 <span style="font-weight: 400;">A crise provocada pelas </span><b>novas tarifas internacionais</b><span style="font-weight: 400;"> não afeta apenas a indústria ou o comércio exterior — ela já está sendo sentida na </span><b>rotina dos consultores e prestadores de serviço</b><span style="font-weight: 400;">.</span>

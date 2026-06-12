@@ -4,6 +4,21 @@ description: "Marketing e vendas para consultoria: como escalar com estratégia 
 pubDate: 2025-07-18
 category: "Marketing"
 author: "Equipe Evolutto"
+seoDescription: "Marketing e vendas para consultoria: você não vende consultoria, vende transformação. Foque no benefício (não no atributo) e estruture uma máquina de atração e conversão."
+tldr: "Você não vende consultoria — vende transformação. O erro mais comum é comunicar atributos (diagnóstico, reuniões, planos) em vez do benefício real (vender mais, crescer, resolver). Como dizia Levitt: as pessoas não compram uma broca, compram o buraco na parede. Focar no benefício melhora a conversão na hora."
+keywords:
+  - "marketing para consultoria"
+  - "vendas de consultoria"
+  - "vender transformação"
+  - "benefício não atributo"
+  - "escalar consultoria"
+faq:
+  - pergunta: "Por que não devo vender consultoria?"
+    resposta: "Porque o cliente não quer consultoria — quer o resultado (vender mais, crescer, resolver um problema). Comunicar transformação, não o serviço, converte mais."
+  - pergunta: "Qual o erro mais comum em vendas de consultoria?"
+    resposta: "Vender atributos (o que você entrega) em vez de benefícios (o que o cliente ganha). Foque no benefício real."
+  - pergunta: "Marketing e vendas importam para consultores técnicos?"
+    resposta: "Sim. Negligenciar marketing e vendas é o que mais trava a escala de quem atua só como técnico operacional."
 ---
 
 <h2><b>Marketing e vendas para consultoria: como escalar com estratégia</b></h2>

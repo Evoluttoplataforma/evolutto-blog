@@ -4,6 +4,21 @@ description: "No cenário atual, ter uma boa metodologia e entregar resultados n
 pubDate: 2025-07-23
 category: "Marketing"
 author: "Equipe Evolutto"
+seoDescription: "Posicionamento de consultoria digital: como atrair e converter online sendo encontrado por pessoas e por IAs (Google, GPT, Siri). Autoridade, ICP e proposta de valor."
+tldr: "Entregar resultado não basta: se sua consultoria não aparece quando o cliente busca ajuda, ela está invisível. Um bom posicionamento digital — proposta de valor clara, ICP definido, canais e linguagem certos — gera autoridade e faz você ser encontrado por pessoas e por IAs (Google, GPT, Siri, Alexa)."
+keywords:
+  - "posicionamento de consultoria"
+  - "consultoria digital"
+  - "atrair clientes"
+  - "autoridade"
+  - "ICP cliente ideal"
+faq:
+  - pergunta: "O que é posicionamento de consultoria?"
+    resposta: "É como sua consultoria se apresenta e se diferencia — ser percebida como a solução relevante para um problema específico, com proposta de valor clara e ICP definido."
+  - pergunta: "Como ser encontrado pelas IAs (GPT, Siri)?"
+    resposta: "Com posicionamento e conteúdo claros sobre o problema que você resolve, para que pessoas e assistentes de IA recomendem sua consultoria quando alguém busca ajuda."
+  - pergunta: "Posicionamento é só logo e slogan?"
+    resposta: "Não. Vai muito além: é clareza de proposta de valor, entendimento do cliente ideal, canais certos e linguagem adequada."
 ---
 
 <p data-start="280" data-end="658">No cenário atual, ter uma boa metodologia e entregar resultados não é o suficiente. Se sua consultoria não aparece quando o cliente tem uma dúvida, sente uma dor ou manifesta um desejo, ela está invisível. O verdadeiro diferencial competitivo começa com um bom <strong data-start="541" data-end="574">posicionamento de consultoria</strong> no ambiente digital — e ele envolve mentalidade, conteúdo, tecnologia e estratégia.</p>

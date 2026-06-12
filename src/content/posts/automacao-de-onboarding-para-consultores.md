@@ -4,6 +4,21 @@ description: "Antes, três pessoas levavam sete dias para iniciar um único clie
 pubDate: 2025-07-17
 category: "Disrupção"
 author: "Equipe Evolutto"
+seoDescription: "Automação de onboarding na consultoria: um consultor reduziu o onboarding de 7 dias (3 pessoas) para 17 minutos com IA e no-code, usando o Evolutto e agentes inteligentes."
+tldr: "Um onboarding que levava 7 dias e três pessoas passou a levar 17 minutos, com zero interação humana — usando automação no-code e IA. Com o Evolutto para estruturar o processo e agentes inteligentes para as interações, o consultor eliminou retrabalho e destravou a escala."
+keywords:
+  - "automação de onboarding"
+  - "onboarding de consultoria"
+  - "no-code e IA"
+  - "escalar consultoria"
+  - "Evolutto"
+faq:
+  - pergunta: "Dá para automatizar o onboarding de uma consultoria?"
+    resposta: "Sim. Com automação no-code e IA, o onboarding pode passar de dias para minutos — num case real, de 7 dias para 17 minutos sem interação humana."
+  - pergunta: "Quais ferramentas automatizam o onboarding?"
+    resposta: "Uma plataforma de gestão estruturada do processo (como o Evolutto) somada a agentes inteligentes que automatizam as interações com o cliente."
+  - pergunta: "Por que o onboarding manual trava a escala?"
+    resposta: "Porque exige e-mails manuais, reuniões e repetição de informações a cada cliente — cada onboarding vira retrabalho."
 ---
 
 <span style="font-weight: 400;">Antes, </span><b>três pessoas levavam sete dias</b><span style="font-weight: 400;"> para iniciar um único cliente em um processo de consultoria. Hoje, </span><b>esse mesmo onboarding leva 17 minutos — com zero interação humana</b><span style="font-weight: 400;">.</span>

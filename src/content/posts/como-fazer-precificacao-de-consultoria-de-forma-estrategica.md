@@ -4,6 +4,21 @@ description: "Como fazer precificação de consultoria de forma estratégica Pre
 pubDate: 2025-07-17
 category: "Geral"
 author: "Equipe Evolutto"
+seoDescription: "Precificação de consultoria estratégica: por que cobrar por hora falha e como precificar pela transformação (valor) para escalar com lucratividade e autoridade."
+tldr: "Cobrar por hora limita a escala, reduz o valor percebido e aperta as margens — quem vende tempo vende limitação. A precificação estratégica é pela transformação (valor): defina qual resultado você entrega e em quanto tempo, e cobre por isso."
+keywords:
+  - "precificação de consultoria"
+  - "cobrar por valor"
+  - "precificar consultoria"
+  - "precificação estratégica"
+  - "lucratividade consultoria"
+faq:
+  - pergunta: "Por que cobrar por hora é um erro na consultoria?"
+    resposta: "Porque limita a escala (você só tem 24h por dia), diminui o valor percebido (o cliente vê tempo, não resultado) e aperta as margens."
+  - pergunta: "Como precificar consultoria por valor?"
+    resposta: "Pela transformação: defina qual resultado você entrega e em quanto tempo, e precifique com base nesse valor — não no tempo dedicado."
+  - pergunta: "Dá para precificar por valor começando agora?"
+    resposta: "Sim. Mesmo no início é possível ajustar a oferta ao mercado e cobrar pela transformação em vez de horas."
 ---
 
 <h4><span style="font-size: 16px;"><b>Como fazer precificação de consultoria de forma estratégica</b></span></h4>

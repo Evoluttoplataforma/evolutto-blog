@@ -4,6 +4,21 @@ description: "Imagine o seguinte cenário: você entra num McDonald's, faz seu p
 pubDate: 2024-08-22
 category: "Vendas"
 author: "Equipe Evolutto"
+seoDescription: "O guia para consultores ambiciosos transformarem o lucro: use o up-sell (como a batata frita do McDonald's) para aumentar a margem sem precisar de mais clientes."
+tldr: "A maior margem do McDonald's não vem do sanduíche, e sim das batatas e refrigerantes do up-sell (quer adicionar uma batata?). Essa estratégia se aplica à consultoria: oferecer complementos no momento certo aumenta o lucro sem precisar de mais clientes."
+keywords:
+  - "up-sell consultoria"
+  - "aumentar lucro"
+  - "margem de lucro"
+  - "estratégia de vendas"
+  - "ticket médio"
+faq:
+  - pergunta: "O que é up-sell na consultoria?"
+    resposta: "É oferecer um complemento ou upgrade no momento da compra (como a batata frita do McDonald's), aumentando o ticket e a margem sem precisar de novos clientes."
+  - pergunta: "Por que o up-sell aumenta tanto o lucro?"
+    resposta: "Porque a maior margem costuma vir dos complementos, não do produto principal — pequenos adicionais elevam significativamente a lucratividade."
+  - pergunta: "Como aplicar up-sell numa consultoria?"
+    resposta: "Estruturando ofertas complementares ao serviço principal e apresentando-as no momento certo da jornada do cliente."
 ---
 
 <p class="zw-paragraph heading0" data-header="0" data-textformat="{&quot;fgc&quot;:&quot;rgb(0, 0, 0)&quot;,&quot;size&quot;:&quot;12.00&quot;,&quot;type&quot;:&quot;text&quot;}" data-margin-bottom="12pt" data-margin-top="12pt" data-hd-info="0" data-line-height="1.2" data-doc-id="2003266000000531022" data-doc-type="writer">Imagine o seguinte cenário: você entra num McDonald's, faz seu pedido de um sanduíche, e, antes de finalizar, o atendente pergunta: "Você quer adicionar uma batata frita?" Você pensa por um momento e decide que sim, afinal, o combo parece muito mais completo e satisfatório com batatas fritas.</p>

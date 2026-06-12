@@ -4,6 +4,21 @@ description: "O trabalho de consultoria exige uma relação de colaboração e c
 pubDate: 2024-08-02
 category: "Atendimento"
 author: "Equipe Evolutto"
+seoDescription: "Manual para lidar com clientes desengajados na consultoria: entenda as causas (mudança de prioridades, falta de clareza) e transforme o afastamento em relação fortalecida."
+tldr: "Clientes inicialmente engajados podem se afastar e travar o projeto. Para lidar com o desengajamento, saia do piloto automático: entenda as causas (mudança de prioridades, falta de clareza, resultado não percebido) e aja para reengajar — transformando o desafio em oportunidade de fortalecer a relação."
+keywords:
+  - "clientes desengajados"
+  - "engajamento do cliente"
+  - "atendimento consultoria"
+  - "retenção"
+  - "relação com cliente"
+faq:
+  - pergunta: "Por que um cliente fica desengajado?"
+    resposta: "Por causas como mudança de prioridades internas, reestruturações, falta de clareza sobre o progresso ou não percepção de resultado."
+  - pergunta: "Como reengajar um cliente afastado?"
+    resposta: "Saindo do piloto automático: entender a causa, retomar a clareza sobre o progresso e os próximos passos e reforçar o valor entregue."
+  - pergunta: "Desengajamento do cliente é sempre culpa dele?"
+    resposta: "Não. Muitas vezes está ligado à falta de clareza da jornada — algo que o consultor pode estruturar para evitar."
 ---
 
 O trabalho de consultoria exige uma relação de colaboração e comprometimento entre o consultor e o cliente. No entanto, não é incomum que clientes, inicialmente engajados, comecem a se desinteressar ou se afastem do projeto. Isso pode ser um grande obstáculo para o progresso e o sucesso do projeto. Neste artigo, discutiremos estratégias eficazes para que você tire a mão do piloto automático e lide com clientes desengajados, transformando situações desafiadoras em oportunidades para fortalecer a relação e alcançar resultados positivos.

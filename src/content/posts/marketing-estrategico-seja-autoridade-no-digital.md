@@ -5,6 +5,21 @@ pubDate: 2024-03-22
 category: "Marketing"
 author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2024/02/Quer-escalar-a-sua-Consultoria-300x47.png"
+seoDescription: "Marketing estratégico para consultorias: como construir autoridade digital com mentalidade de inovação para desbloquear crescimento exponencial."
+tldr: "O marketing estratégico não é só promoção — é o que leva o conhecimento da consultoria ao lugar de indispensável para o cliente. Construir autoridade digital, com mentalidade de inovação, é a chave para desbloquear o crescimento exponencial num mercado em transformação."
+keywords:
+  - "marketing estratégico"
+  - "autoridade digital"
+  - "consultoria"
+  - "crescimento exponencial"
+  - "posicionamento"
+faq:
+  - pergunta: "O que é marketing estratégico na consultoria?"
+    resposta: "Mais que promoção: é o que posiciona o conhecimento especializado da consultoria como indispensável para o cliente, impulsionando o crescimento."
+  - pergunta: "Como construir autoridade digital?"
+    resposta: "Combinando conteúdo relevante, posicionamento claro e mentalidade de inovação, mostrando expertise de forma consistente no digital."
+  - pergunta: "Autoridade digital impacta o crescimento?"
+    resposta: "Sim. Empresas que adotam o digital e constroem autoridade crescem significativamente mais rápido que as que ignoram a digitalização."
 ---
 
 <span style="font-weight: 400;">As consultorias estão no limiar de uma nova era, marcada por transformações profundas e rápidas impulsionadas pela digitalização e a chave para desbloquear um crescimento exponencial é o Marketing Estratégico. Como retratado na Parte 3 da live de “<a href="https://www.youtube.com/watch?v=tkm0vuyI-BE&amp;list=PL2gdBmkNMImdMI4cwjn26Ta7VF-oYvUTH&amp;index=3&amp;pp=iAQB">Planejamento 2024: O Motor de Crescimento Evolutto</a>", o marketing não é apenas uma ferramenta de promoção, é o que impulsiona o conhecimento especializado das consultorias ao lugar de indispensável para seus clientes.</span>

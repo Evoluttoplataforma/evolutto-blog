@@ -5,6 +5,21 @@ pubDate: 2024-02-22
 category: "Marketing"
 author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2024/02/Quer-escalar-a-sua-Consultoria-300x47.png"
+seoDescription: "Como identificar seu cliente ideal na consultoria: tenha clareza do perfil para criar ofertas direcionadas, melhorar vendas e aumentar tarifas com menos resistência."
+tldr: "Saber quem você atende é o alicerce da consultoria. Ter clareza sobre o cliente ideal — necessidades, desafios, preferências e contexto — diferencia você da concorrência, facilita ofertas direcionadas, melhora marketing e vendas e permite aumentar tarifas com menor resistência."
+keywords:
+  - "cliente ideal"
+  - "ICP"
+  - "perfil de cliente"
+  - "posicionamento"
+  - "ofertas direcionadas"
+faq:
+  - pergunta: "Por que definir o cliente ideal é importante?"
+    resposta: "Porque é o alicerce do negócio: dá clareza para ofertas direcionadas, melhora marketing e vendas e permite cobrar mais com menos resistência."
+  - pergunta: "Como definir o perfil do cliente ideal?"
+    resposta: "Compreendendo suas necessidades, desafios, preferências, comportamentos e o ambiente em que operam."
+  - pergunta: "O perfil do cliente ideal ajuda na precificação?"
+    resposta: "Sim. Com clareza de para quem você entrega valor, fica mais fácil aumentar tarifas com menor resistência."
 ---
 
 <span style="font-weight: 400;">Identificar quem você atende não é só uma vantagem competitiva, é o alicerce do seu negócio de consultoria. Ter clareza sobre o perfil do cliente ideal não só te destaca da concorrência, mas também facilita a criação de ofertas direcionadas, melhora suas estratégias de vendas e marketing, e te permite aumentar suas tarifas com menor resistência. Vamos explorar os passos essenciais para alcançar essa clareza e entender por que ela é vital para o sucesso do seu negócio.</span>

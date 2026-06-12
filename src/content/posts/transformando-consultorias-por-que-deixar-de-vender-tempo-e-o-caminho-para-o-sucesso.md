@@ -5,6 +5,21 @@ pubDate: 2024-02-29
 category: "Precificação"
 author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2024/02/Quer-escalar-a-sua-Consultoria-300x47.png"
+seoDescription: "Por que deixar de vender tempo é o caminho do sucesso na consultoria: a digitalização pode aumentar a receita em até 20% (McKinsey). Veja como mudar a precificação."
+tldr: "Vender tempo prejudica a consultoria porque limita escala e valor. A digitalização — que pode aumentar a receita em até 20%, segundo a McKinsey — abre uma alternativa: precificar por valor e resultado em vez de por horas, permitindo inovar e escalar."
+keywords:
+  - "deixar de vender tempo"
+  - "precificação por valor"
+  - "digitalização"
+  - "McKinsey"
+  - "escalar consultoria"
+faq:
+  - pergunta: "Por que vender tempo prejudica a consultoria?"
+    resposta: "Porque atrela a receita ao número de horas, limitando a escala e desvalorizando o resultado entregue."
+  - pergunta: "A digitalização aumenta a receita da consultoria?"
+    resposta: "Segundo a McKinsey, empresas que adotam a digitalização podem aumentar a receita em até 20%."
+  - pergunta: "Qual a alternativa à venda de tempo?"
+    resposta: "Precificar por valor e resultado, com um modelo digital e escalável que não depende das horas do consultor."
 ---
 
 <span style="font-weight: 400;">No dinâmico mundo dos negócios, as consultorias enfrentam o desafio constante de adaptar-se para permanecerem relevantes e competitivas. Uma das mudanças mais significativas na última década é a transição para a digitalização, que alterou profundamente as metodologias de trabalho e as estruturas de precificação. Segundo um estudo da McKinsey, empresas que adotam a digitalização podem aumentar suas receitas em até 20%. Neste contexto, uma prática que vem sendo questionada é a venda de tempo como base para a cobrança de serviços consultivos. Este artigo explora por que essa abordagem é prejudicial e como a Evolutto, uma plataforma global para serviços consultivos, oferece uma alternativa promissora para consultorias que buscam inovar e escalar.</span>

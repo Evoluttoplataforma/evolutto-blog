@@ -5,6 +5,21 @@ pubDate: 2024-07-05
 category: "Case de Sucesso"
 author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2024/07/Case-de-Sucesso-Bem-Te-Quero-60-300x169.png"
+seoDescription: "Case Bem Te Quero 60+: como a empresa de cuidado humanizado a idosos centralizou a gestão e ampliou a capacidade de atendimento com o Evolutto, ganhando eficiência."
+tldr: "A Bem Te Quero 60+, especializada em serviços humanizados para idosos (São Paulo), enfrentava fragmentação da gestão. Com o Evolutto, centralizou a operação e ampliou a capacidade de atendimento — mais eficiência e melhor qualidade de vida para os clientes, nas palavras de Camila Alves."
+keywords:
+  - "case de sucesso"
+  - "Bem Te Quero 60+"
+  - "Evolutto"
+  - "centralizar gestão"
+  - "cuidado a idosos"
+faq:
+  - pergunta: "Qual desafio a Bem Te Quero 60+ enfrentava?"
+    resposta: "Fragmentação da gestão — dificuldade de centralizar profissionais, informações e o atendimento."
+  - pergunta: "Como o Evolutto ajudou a Bem Te Quero 60+?"
+    resposta: "Centralizando a gestão e ampliando a capacidade de atendimento, com mais eficiência e melhor qualidade de vida para os clientes."
+  - pergunta: "Que tipo de empresa é a Bem Te Quero 60+?"
+    resposta: "Uma empresa de São Paulo especializada em apoio e serviços humanizados para idosos, com mais de cinco anos de atuação."
 ---
 
 <em><span style="font-weight: 400;">"Centralizamos nossa gestão e ampliamos nossa capacidade de atendimento com Evolutto, proporcionando mais eficiência e melhor qualidade de vida para nossos clientes."</span></em>

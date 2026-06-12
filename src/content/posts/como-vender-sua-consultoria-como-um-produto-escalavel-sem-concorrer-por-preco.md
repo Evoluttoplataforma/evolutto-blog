@@ -79,4 +79,4 @@ O Evolutto pode te ajudar a construir <b>um modelo de consultoria digitalizado e
  	<li><b>Atraia clientes automaticamente</b>, sem depender de indicações.</li>
  	<li><b>Venda transformação, não horas de trabalho.</b></li>
 </ul>
-Se você quer transformar sua consultoria em um negócio escalável e previsível, <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/" target="_blank" rel="noopener"><b>clique aqui</b></a> e descubra como o Evolutto pode te ajudar.
+Se você quer transformar sua consultoria em um negócio escalável e previsível, <a href="https://www.evolutto.com/#cta" target="_blank" rel="noopener"><b>clique aqui</b></a> e descubra como o Evolutto pode te ajudar.

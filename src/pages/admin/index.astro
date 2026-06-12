@@ -1,0 +1,53 @@
+---
+// Painel Decap CMS — rota dedicada (funciona em dev e produção).
+// Config em /public/admin/config.yml
+---
+
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Evolutto Blog — Painel de conteúdo</title>
+    <!-- caminho absoluto do config (evita 404 quando /admin sem barra) -->
+    <link href="/admin/config.yml" type="text/yaml" rel="cms-config-url" />
+  </head>
+  <body>
+    <script src="https://unpkg.com/decap-cms@^3.3.3/dist/decap-cms.js" is:inline></script>
+    <script is:inline>
+      (function () {
+        if (!window.CMS) return;
+        try {
+          CMS.registerPreviewStyle('/admin/preview.css');
+          var PostPreview = createClass({
+            render: function () {
+              var data = this.props.entry.get('data');
+              var g = function (k) { return data.get(k); };
+              var cover = g('cover');
+              var faq = g('faq');
+              return h('div', { className: 'cms-preview' }, [
+                h('span', { className: 'cat', key: 'c' }, g('category') || 'Categoria'),
+                h('h1', { key: 't' }, g('title') || 'Título do artigo'),
+                h('div', { className: 'meta', key: 'm' }, (g('author') || 'Equipe Evolutto')),
+                cover ? h('img', { className: 'cover', key: 'img', src: this.props.getAsset(cover).toString() }) : null,
+                g('tldr') ? h('div', { className: 'tldr', key: 'tl' }, [h('b', { key: 'b' }, 'Resposta rápida'), g('tldr')]) : null,
+                h('div', { className: 'body', key: 'b2' }, this.props.widgetFor('body')),
+                faq && faq.size ? h('div', { className: 'faq', key: 'f' }, [
+                  h('h2', { key: 'fh' }, 'Perguntas frequentes'),
+                  faq.toJS().map(function (item, i) {
+                    return h('div', { key: 'fi' + i }, [
+                      h('p', { className: 'q', key: 'q' + i }, item.pergunta),
+                      h('p', { className: 'a', key: 'a' + i }, item.resposta),
+                    ]);
+                  }),
+                ]) : null,
+              ]);
+            },
+          });
+          CMS.registerPreviewTemplate('posts', PostPreview);
+        } catch (e) { console.warn('preview template:', e); }
+      })();
+    </script>
+  </body>
+</html>

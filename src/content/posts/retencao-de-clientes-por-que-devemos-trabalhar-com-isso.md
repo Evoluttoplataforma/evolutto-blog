@@ -19,7 +19,7 @@ Em um modelo de negócio que depende da presença física do cliente ou do prest
 
 Torna-se mais importante então utilizar estratégias de retenção de clientes que sejam benéficas à forma como podemos entregar valor.
 
-Em um ambiente virtual a capacidade de atendimento não depende de grandezas físicas, como o tempo ou o espaço. Como no caso da <a href="https://4835301274e2609ad925a.admin.hardypress.com/performance/consultoria-online-por-onde-comecar/" target="_blank" rel="noopener">consultoria online</a>.
+Em um ambiente virtual a capacidade de atendimento não depende de grandezas físicas, como o tempo ou o espaço. Como no caso da <a href="/consultoria-online-por-onde-comecar" target="_blank" rel="noopener">consultoria online</a>.
 
 Podemos dizer que o sonho de qualquer empreendedor é ter a casa cheia, mas o que diríamos de um modelo de negócio que permite que cada nova venda continue comprando no próximo ciclo, ou no próximo mês sem alguns limites de um modelo de negócio baseado totalmente em presença?
 
@@ -43,7 +43,7 @@ Separei essa imagem para você dar uma olhada em um possível novo funil, que al
 <div class="wpb_wrapper">
 <h2><img class="alignnone size-large wp-image-118091" src="/wp-content/uploads/2023/06/funil-retencao-min-1024x576.png" alt="" width="840" height="473" /></h2>
 <h2>Retenção de Clientes</h2>
-Se a sua marca ainda não é conhecida no mercado, ter uma alta taxa de conversão em vendas talvez seja um pouco mais difícil, isso requer tempo e investimento em diversos pontos distintos: branding, canais de comunicação, <a href="https://4835301274e2609ad925a.admin.hardypress.com/disrupcao/marketing-digital-para-consultoria-confira-dicas-valiosas/" target="_blank" rel="noopener">marketing digital</a>, capacitação do time de vendas, um ponto de vendas adequado e um produto impecável, tudo isso pode parecer essencial, mas de nada adianta ter todos estes itens se a sua empresa não se dedica em reter os clientes.
+Se a sua marca ainda não é conhecida no mercado, ter uma alta taxa de conversão em vendas talvez seja um pouco mais difícil, isso requer tempo e investimento em diversos pontos distintos: branding, canais de comunicação, <a href="/marketing-digital-para-consultoria-confira-dicas-valiosas" target="_blank" rel="noopener">marketing digital</a>, capacitação do time de vendas, um ponto de vendas adequado e um produto impecável, tudo isso pode parecer essencial, mas de nada adianta ter todos estes itens se a sua empresa não se dedica em reter os clientes.
 
 A ideia é simples: Os custos investidos para a aquisição de um novo cliente, são superiores aos custos de uma nova venda para os clientes que estão em sua base. Para se ter sucesso, segue algumas dicas práticas para te auxiliar.
 

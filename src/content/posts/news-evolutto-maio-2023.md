@@ -4,7 +4,7 @@ description: "Foi aqui que pediram mais News Evolutto? Maio veio com tudo, e seg
 pubDate: 2023-05-14
 category: "Geral"
 author: "Equipe Evolutto"
-cover: "https://4835301274e2609ad925a.admin.hardypress.com/https://evolutto.com"
+cover: "https://www.evolutto.com"
 ---
 
 <h3><i>Foi aqui que pediram mais News Evolutto?</i></h3>
@@ -13,8 +13,6 @@ Maio veio com tudo, e seguem as novidades e melhorias que trouxemos para vocês:
 1- <strong>Tela de Login:</strong>
 
 Padronização do formato de senha cadastrada na plataforma para novos usuários, para melhorar segurança no acesso:
-
-<img class="wp-image-257197 alignleft" src="https://4835301274e2609ad925a.admin.hardypress.com/https://evolutto.com" alt="" width="750" height="525" />
 
 &nbsp;
 
@@ -48,19 +46,16 @@ Padronização do formato de senha cadastrada na plataforma para novos usuários
 
 Lista de empresas apresentadas para seleção e vinculadas ao e-mail do cliente agora aparecem em ordem alfabética:
 
-<img class="aligncenter wp-image-257198" src="https://evolutto.com" alt="" width="750" height="525" />
-
 <strong>3- Projetos</strong>
 <ul>
  	<li>Ajustes de performance no filtro de chamados do seu projeto: termos, ids de chamados, visando facilitar a busca:</li>
 </ul>
-<img class="wp-image-257199 aligncenter" src="https://evolutto.com" alt="" width="750" height="419" />
 
 &nbsp;
 <ul>
  	<li>Ícone visível para identificar se a anotação é visível para o cliente:</li>
 </ul>
-<img class="wp-image-257201 alignleft" src="https://evolutto.com" alt="" width="750" height="419" />
+
 <ul>
  	<li></li>
  	<li></li>
@@ -87,8 +82,6 @@ Lista de empresas apresentadas para seleção e vinculadas ao e-mail do cliente 
 
 <span class="WdYUQQ">Apresentação do ID do cliente:</span>
 
-<img class="wp-image-257202 alignleft" src="https://evolutto.com" alt="" width="750" height="288" />
-
 &nbsp;
 
 &nbsp;
@@ -108,8 +101,6 @@ Lista de empresas apresentadas para seleção e vinculadas ao e-mail do cliente 
 <strong>5. Subdomínio personalizado nas mensagens de erro</strong>
 
 Mensagens de erro da plataforma, personalizadas com o logo e subdomínio de cada organização:
-
-<img class="wp-image-257203 alignleft" src="https://evolutto.com" alt="" width="750" height="354" />
 
 &nbsp;
 
@@ -140,7 +131,6 @@ Mensagens de erro da plataforma, personalizadas com o logo e subdomínio de cada
  	<li><span class="WdYUQQ">Raio-x da Empresa </span><span class="WdYUQQ">se tornou:</span><span class="WdYUQQ"> Informações do Cliente</span></li>
  	<li><span class="WdYUQQ">Evidências </span><span class="WdYUQQ">se tornou:</span><span class="WdYUQQ"> Em destaque</span></li>
 </ul>
-<img class="wp-image-257204 alignleft" src="https://evolutto.com" sizes="(max-width: 750px) 100vw, 750px" srcset="https://evolutto.com 814w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/05/whatsapp-image-2023-05-30-at-140040-300x136.jpeg 300w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/05/whatsapp-image-2023-05-30-at-140040-768x349.jpeg 768w" alt="" width="750" height="341" />
 
 &nbsp;
 
@@ -168,7 +158,6 @@ Mensagens de erro da plataforma, personalizadas com o logo e subdomínio de cada
  	<li>Filtro de seleção para a categoria que deve ser filtrada;</li>
  	<li>Ajustes na tradução do Dashboard</li>
 </ul>
-<img class="wp-image-257205 alignleft" src="https://evolutto.com" alt="" width="750" height="419" />
 
 &nbsp;
 
@@ -196,8 +185,6 @@ Mensagens de erro da plataforma, personalizadas com o logo e subdomínio de cada
 
 <span class="WdYUQQ">Filtro para o gestor de produtos: por nome, e id</span>
 
-<img class="alignleft wp-image-257206" src="https://evolutto.com" alt="" width="750" height="392" />
-
 &nbsp;
 
 &nbsp;
@@ -221,8 +208,6 @@ Mensagens de erro da plataforma, personalizadas com o logo e subdomínio de cada
 &nbsp;
 <p class="_04xlpA direction-ltr align-start para-style-body"><strong><span class="WdYUQQ">9. Gestor de </span><span class="WdYUQQ">Projetos</span></strong></p>
 Possibilidade de filtrar pela Categoria principal do contrato, ou por todos os contratos que pertencem a determinada categoria:
-
-<img class="wp-image-257207 alignleft" src="https://evolutto.com" alt="" width="750" height="419" />
 
 &nbsp;
 
@@ -252,4 +237,4 @@ O que achou das novidades?
 
 Em breve voltamos com mais News Evolutto!
 <h5>Consuma nosso conteúdo!</h5>
-Cansou de se limitar no modelo analógico e quer digitalizar a sua consultoria, está no processo de transformação do seu método consultivo ou apenas tem interesse nos assuntos que envolvem o mundo da consultoria? Então não deixe de acompanhar <a href="https://4835301274e2609ad925a.admin.hardypress.com/#blog">nosso blog</a> para consumir conteúdos exclusivos para você que quer se atualizar e busca a digitalização!
+Cansou de se limitar no modelo analógico e quer digitalizar a sua consultoria, está no processo de transformação do seu método consultivo ou apenas tem interesse nos assuntos que envolvem o mundo da consultoria? Então não deixe de acompanhar <a href="/artigos">nosso blog</a> para consumir conteúdos exclusivos para você que quer se atualizar e busca a digitalização!

@@ -1,11 +1,63 @@
 ---
 import '../styles/global.css';
+
 interface Props {
   title?: string;
   description?: string;
+  ogImage?: string;
+  type?: 'website' | 'article';
+  published?: string;
+  modified?: string;
+  keywords?: string[];
+  jsonLd?: object[];
 }
-const { title = 'Blog Evolutto', description = 'Tendências e insights sobre o universo da consultoria digital.' } = Astro.props;
+const {
+  title = 'Blog Evolutto',
+  description = 'Tendências e insights sobre o universo da consultoria digital.',
+  ogImage,
+  type = 'website',
+  published,
+  modified,
+  keywords,
+  jsonLd = [],
+} = Astro.props;
+
 const SITE = 'https://www.evolutto.com';
+const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://blog.evolutto.com').toString();
+const img = new URL(ogImage ?? '/evolutto-logo-white.png', Astro.site ?? 'https://blog.evolutto.com').toString();
+
+// Organization (entidade) — em todas as páginas
+const BLOG = (Astro.site ?? new URL('https://blog.evolutto.com')).toString().replace(/\/$/, '');
+const orgLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  '@id': 'https://www.evolutto.com/#organization',
+  name: 'Evolutto',
+  url: SITE,
+  logo: new URL('/evolutto-logo-white.png', Astro.site ?? 'https://blog.evolutto.com').toString(),
+  description: 'Plataforma e ecossistema para digitalizar, produtizar e escalar consultorias.',
+  sameAs: [
+    SITE,
+    'https://www.instagram.com/evoluttoplataforma/',
+    'https://www.linkedin.com/company/evolutto/',
+    'https://www.youtube.com/@evolutto',
+  ],
+};
+const websiteLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  '@id': `${BLOG}/#website`,
+  url: `${BLOG}/`,
+  name: 'Blog Evolutto',
+  inLanguage: 'pt-BR',
+  publisher: { '@id': 'https://www.evolutto.com/#organization' },
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: { '@type': 'EntryPoint', urlTemplate: `${BLOG}/buscar?q={search_term_string}` },
+    'query-input': 'required name=search_term_string',
+  },
+};
+const allLd = [orgLd, websiteLd, ...jsonLd];
 ---
 
 <!doctype html>
@@ -13,8 +65,32 @@ const SITE = 'https://www.evolutto.com';
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content={description} />
     <title>{title}</title>
+    <meta name="description" content={description} />
+    {keywords && keywords.length > 0 && <meta name="keywords" content={keywords.join(', ')} />}
+    <link rel="canonical" href={canonical} />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content={type} />
+    <meta property="og:site_name" content="Blog Evolutto" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={img} />
+    {type === 'article' && published && <meta property="article:published_time" content={published} />}
+    {type === 'article' && modified && <meta property="article:modified_time" content={modified} />}
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={img} />
+
+    <link rel="alternate" type="application/rss+xml" title="Blog Evolutto" href="/rss.xml" />
+
+    <!-- JSON-LD (dados estruturados para IA / buscadores) -->
+    {allLd.map((ld) => <script type="application/ld+json" set:html={JSON.stringify(ld)} />)}
   </head>
   <body class="bg-white text-gray-900 antialiased min-h-screen flex flex-col">
     <!-- Header -->
@@ -25,8 +101,9 @@ const SITE = 'https://www.evolutto.com';
           <span class="text-xs font-bold uppercase tracking-[0.18em] text-evolutto-blue border-l border-gray-300 pl-2.5">Blog</span>
         </a>
         <div class="flex items-center gap-2">
-          <a class="hidden sm:inline-flex text-[13px] font-semibold text-gray-700 hover:text-evolutto-blue transition-colors px-3 py-2" href={SITE}>← Voltar ao site</a>
-          <a class="inline-flex items-center gap-2 bg-evolutto-blue text-white text-[12px] sm:text-[13px] font-bold px-4 sm:px-5 py-2.5 rounded-full hover:brightness-110 hover:scale-105 transition-all shadow-lg shadow-evolutto-blue/30" href={`${SITE}/#cta`}>Faça seu Diagnóstico <i class="w-3.5 h-3.5" data-lucide="arrow-up-right"></i></a>
+          <a class="inline-flex items-center justify-center h-10 w-10 rounded-xl border border-gray-200 text-gray-700 hover:text-evolutto-blue hover:border-evolutto-blue/40 transition-colors" href="/buscar" aria-label="Buscar"><i class="w-4 h-4" data-lucide="search"></i></a>
+          <a class="hidden sm:inline-flex text-[13px] font-semibold text-gray-700 hover:text-evolutto-blue transition-colors px-3 py-2" href={SITE}>← Site</a>
+          <a class="inline-flex items-center gap-2 bg-evolutto-blue text-white text-[12px] sm:text-[13px] font-bold px-4 sm:px-5 py-2.5 rounded-full hover:brightness-110 hover:scale-105 transition-all shadow-lg shadow-evolutto-blue/30" href={`${SITE}/#cta`}>Diagnóstico <i class="w-3.5 h-3.5" data-lucide="arrow-up-right"></i></a>
         </div>
       </div>
     </header>
@@ -40,17 +117,18 @@ const SITE = 'https://www.evolutto.com';
       <div class="max-w-5xl mx-auto px-6 py-12 flex flex-col sm:flex-row items-center justify-between gap-4">
         <img src="/evolutto-logo-white.png" alt="Evolutto" height="24" style="height:24px;width:auto" />
         <div class="flex items-center gap-6 text-sm">
+          <a class="hover:text-white transition-colors" href="/artigos">Artigos</a>
           <a class="hover:text-white transition-colors" href={SITE}>Site</a>
           <a class="hover:text-white transition-colors" href={`${SITE}/plataforma`}>Plataforma</a>
-          <a class="hover:text-white transition-colors" href={`${SITE}/do-zero-a-escala`}>Do Zero a Escala</a>
         </div>
         <p class="text-xs text-gray-600">Evolutto © 2025</p>
       </div>
     </footer>
 
     <script>
-      import { createIcons, ArrowRight, ArrowUpRight, ArrowLeft, Calendar } from 'lucide';
-      createIcons({ icons: { ArrowRight, ArrowUpRight, ArrowLeft, Calendar } });
+      import { createIcons, icons } from 'lucide';
+      createIcons({ icons });
+      (window as any).lucide = { createIcons: () => createIcons({ icons }) };
     </script>
   </body>
 </html>

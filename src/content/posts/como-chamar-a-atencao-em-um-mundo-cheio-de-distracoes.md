@@ -72,4 +72,4 @@ Em novembro, o Evolutto quebrou recordes de leads e vendas aplicando essas mesma
 <h3><strong>Está Pronto Para o Próximo Nível?</strong></h3>
 Capturar atenção em um mundo saturado de informações não é uma tarefa fácil, mas também não é impossível. Com as técnicas corretas, você pode transformar curiosos em clientes e elevar sua consultoria a novos patamares.
 
-<strong>Está na hora de evoluir. <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente">Assine o Evolutto</a> e veja como nosso ecossistema pode transformar sua consultoria em uma máquina de resultados.</strong>
+<strong>Está na hora de evoluir. <a href="https://www.evolutto.com/#cta">Assine o Evolutto</a> e veja como nosso ecossistema pode transformar sua consultoria em uma máquina de resultados.</strong>

@@ -8,7 +8,7 @@ author: "Equipe Evolutto"
 
 <strong>Conheça a metodologia que pode lhe ajudar a trazer eficiência, escalabilidade, redução de custos e desperdícios nos processos da sua consultoria digital.</strong>
 
-Talvez este termo <a href="https://4835301274e2609ad925a.admin.hardypress.com/assessoria-de-implantacao/">“assessoria de implantação”</a> seja novo para você que já conhece a <a href="https://4835301274e2609ad925a.admin.hardypress.com/">plataforma Evolutto</a>, e mais inédito ainda se você não conhece.
+Talvez este termo <a href="https://www.evolutto.com">“assessoria de implantação”</a> seja novo para você que já conhece a <a href="https://www.evolutto.com">plataforma Evolutto</a>, e mais inédito ainda se você não conhece.
 
 O Evolutto é uma plataforma desenvolvida <strong>especialmente</strong> para consultorias, que traz consigo três características fundamentais:
 <ul>
@@ -117,7 +117,7 @@ Este número mostra como a tendência da digitalização e comunicação online 
 <h2>Como cobrar o valor certo por sua consultoria digital trazendo a  garantia de ROI?</h2>
 Atualmente, muitas empresas de consultoria cobram valores baseando-se no preço de mercado, sem estudo e critérios que utilizam em seus serviços de consultoria.
 
-Para ter mais potencial de crescimento, o ideal é que sua empresa também seja especialista em outros assuntos além do que oferece consultoria. Um dos mais importantes deles, sem dúvida, é a <a href="https://4835301274e2609ad925a.admin.hardypress.com/blog/como-cobrar-uma-consultoria/">precificação</a>. Afinal, é pelo que você recebe que a sua empresa vai crescer, não?
+Para ter mais potencial de crescimento, o ideal é que sua empresa também seja especialista em outros assuntos além do que oferece consultoria. Um dos mais importantes deles, sem dúvida, é a <a href="/como-cobrar-uma-consultoria">precificação</a>. Afinal, é pelo que você recebe que a sua empresa vai crescer, não?
 
 Existem 3 modos de precificar a sua consultoria, são eles:
 <h3>Tempo</h3>
@@ -235,4 +235,4 @@ Nossos especialistas ajudarão sua empresa de consultoria em todas as frentes, d
 <h3>4. O que a Assessoria de Implantação tem de diferente do contrato que tenho atualmente?</h3>
 Caso você já seja um Evolutter, já possui uma jornada que te acompanha em todo o processo. A grande diferença aqui é que o nosso especialista além de te acompanhar, vai realizar o trabalho juntamente contigo, ajudando assim a garantir o melhor resultado e acelerando o processo da transformação digital de sua consultoria.
 <h2>A assessoria de Implantação do Evolutto</h2>
-Agora que você já conhece as vantagens da contração da Assessoria de Implantação do Evolutto, aproveite a oportunidade do momento em que vivemos e alavanque a sua consultoria no modelo de negócio digital! <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente">Entre em contato com um especialista agora mesmo!</a>
+Agora que você já conhece as vantagens da contração da Assessoria de Implantação do Evolutto, aproveite a oportunidade do momento em que vivemos e alavanque a sua consultoria no modelo de negócio digital! <a href="https://www.evolutto.com/#cta">Entre em contato com um especialista agora mesmo!</a>

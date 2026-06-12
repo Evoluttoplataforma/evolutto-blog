@@ -1,0 +1,28 @@
+# Evolutto — Blog
+
+> Conteúdo prático sobre consultoria digital: como escalar, produtizar serviços, precificar por valor, digitalizar a operação e usar tecnologia para atender mais clientes sem depender da presença física.
+
+## Sobre a Evolutto
+
+A Evolutto é o ecossistema completo para consultores e mentores digitalizarem, produtizarem e escalarem seus serviços — com método, tecnologia e comunidade. A plataforma 100% web e mobile organiza cronogramas, tarefas, conteúdos, chat, WhatsApp, dashboards e BI (EVA). Mais de 8.000 usuários e 60.000 projetos simultâneos. Sede no Brasil (Florianópolis) e em Portugal.
+
+## Conteúdo do blog
+
+- [Todos os artigos](https://blog.evolutto.com/artigos): Biblioteca completa
+- [Digitalização](https://blog.evolutto.com/categoria/digitalizacao): Tirar a consultoria do presencial e ganhar escala
+- [Escala](https://blog.evolutto.com/categoria/escala): Crescer atendendo mais clientes por consultor
+- [Marketing](https://blog.evolutto.com/categoria/marketing): Atrair e converter clientes para consultoria
+- [Gestão](https://blog.evolutto.com/categoria/gestao): Estruturar processos e operação
+- [Vendas](https://blog.evolutto.com/categoria/vendas): Vender consultoria por valor
+- [Precificação](https://blog.evolutto.com/categoria/precificacao): Cobrar pelo impacto, não pela hora
+- [Produtização](https://blog.evolutto.com/categoria/produtizacao): Transformar serviço em produto digital
+
+## Site principal
+
+- [Evolutto](https://www.evolutto.com): Plataforma de consultoria digital
+- [Plataforma (ERP)](https://www.evolutto.com/plataforma)
+- [Do Zero a Escala](https://www.evolutto.com/do-zero-a-escala): Curso para consultores
+
+## Contato
+
+contato@evolutto.com

@@ -74,7 +74,7 @@ Portanto, esse é o conceito básico que você precisa saber.
 <div class="wpb_wrapper">
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
-<h2><a href="http://conteudos.evolutto.com/diagnostico-consultoria-escalavel?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_Cobrar_Meio"><img class="alignnone size-full wp-image-118057" src="/wp-content/uploads/2023/06/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min.jpg.pagespeed.ic_.kbcn74CPyR.jpeg" alt="" width="1300" height="628" /></a>#1 Modelo de Consultoria Tradicional</h2>
+<h2>#1 Modelo de Consultoria Tradicional</h2>
 Essa é a mais famosa, conhecida e difundida no mundo inteiro.
 
 Neste modelo de consultoria, o processo de transformação acontece essencialmente através de visitas físicas.
@@ -134,7 +134,7 @@ Resumindo, conduzir o processo de transformação com base no conhecimento e exp
 
 Por mais que elas sejam excelentes ferramentas cada um para uma necessidade diferente, elas juntas não são a maneira ideal para quem quer se tornar um consultor digital de verdade ou para aqueles que desejam escalar sua consultoria.
 
-Portanto, já falamos da consultoria tradicional passando pelo conceito, passamos pela consultoria digital falando sobre tecnologia e agora vamos falar da tal da <a href="https://4835301274e2609ad925a.admin.hardypress.com/digitalizacao/modelo-mental-da-consultoria-hibrida-entenda-como-ele-funciona/">consultoria híbrida</a>.
+Portanto, já falamos da consultoria tradicional passando pelo conceito, passamos pela consultoria digital falando sobre tecnologia e agora vamos falar da tal da <a href="/modelo-mental-da-consultoria-hibrida-entenda-como-ele-funciona">consultoria híbrida</a>.
 
 O objetivo desse modelo é conduzir o processo de transformação com base no conhecimento e experiência de alguém, utilizando recursos de tecnologia e eventualmente executando visitas presenciais.
 
@@ -174,7 +174,7 @@ Em conclusão, o consultor precisa ir até o cliente para conduzir parte do proc
 <h2>Conclusão</h2>
 Estes conceitos precisam estar muito claros na sua mente. Afinal, agora você precisará decidir qual o melhor modelo de negócio para sua consultoria.
 
-Ficou com alguma dúvida e precisa de uma opinião? <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/">Clique aqui</a> para falar com um de nossos especialistas!
+Ficou com alguma dúvida e precisa de uma opinião? <a href="https://www.evolutto.com/#cta">Clique aqui</a> para falar com um de nossos especialistas!
 
 </div>
 </div>
@@ -206,7 +206,7 @@ Ficou com alguma dúvida e precisa de uma opinião? <a href="https://4835301274
 <div class="img-with-aniamtion-wrap center" data-max-width="100%" data-max-width-mobile="default" data-shadow="none" data-animation="none">
 <div class="inner">
 <div class="hover-wrap">
-<div class="hover-wrap-inner"><a class="center" href="http://conteudos.evolutto.com/diagnostico-consultoria-escalavel?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_Cobrar_Meio" target="_blank" rel="noopener"><img class="img-with-animation skip-lazy " src="https://evolutto.com" sizes="(max-width: 1300px) 100vw, 1300px" srcset="https://evolutto.com 1300w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2020/03/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min-300x145.jpg.pagespeed.ic.KdSQQBqRnA.webp 300w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2020/03/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min-1024x495.jpg.pagespeed.ic.roBwnvI1AG.webp 1024w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2020/03/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min-768x371.jpg.pagespeed.ic.LqWnrIljyY.webp 768w" alt="diagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto" width="1300" height="628" data-delay="0" data-animation="none" data-pagespeed-url-hash="171030423" /></a></div>
+<div class="hover-wrap-inner"></div>
 </div>
 </div>
 </div>

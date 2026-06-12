@@ -35,7 +35,7 @@ cover: "https://evolutto.com"
 <div class="img-with-aniamtion-wrap center" data-max-width="100%" data-max-width-mobile="default" data-shadow="none" data-animation="none">
 <div class="inner">
 <div class="hover-wrap">
-<div class="hover-wrap-inner"><a class="center" href="https://open.spotify.com/episode/6WeOU6HDNM10zg6MhO50uK?si=zZdsjmiOQk6rLkp2gu2xbg" target="_blank" rel="noopener"><img class="img-with-animation skip-lazy " src="https://evolutto.com" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://evolutto.com 1920w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2021/05/sem-tempo-para-ler-ouca-nosso-podcast-min-300x47.png 300w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2021/05/sem-tempo-para-ler-ouca-nosso-podcast-min-1024x160.png 1024w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2021/05/sem-tempo-para-ler-ouca-nosso-podcast-min-768x120.png 768w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2021/05/sem-tempo-para-ler-ouca-nosso-podcast-min-1536x240.png 1536w" alt="sem-tempo-para-ler-ouca-nosso-podcast-min" width="1920" height="300" data-delay="0" data-animation="none" /></a></div>
+<div class="hover-wrap-inner"></div>
 </div>
 </div>
 </div>
@@ -71,7 +71,7 @@ Com um pitch de vendas bem construído e desenvolvido, a gestão de vendas conse
 
 A princípio, construir um discurso forte que evidencie os pontos fortes da sua consultoria não parece uma tarefa difícil, mas sabemos que na prática a história é um pouco diferente.
 
-Pensando nisso, estruturamos esse artigo com o objetivo de te auxiliar na construção de um <a href="https://4835301274e2609ad925a.admin.hardypress.com/vendas/pitch-de-vendas-para-consultorias/">pitch de vendas</a> matador que vai encantar os seus clientes e elevar o seu patamar diante dos seus concorrentes.
+Pensando nisso, estruturamos esse artigo com o objetivo de te auxiliar na construção de um <a href="/pitch-de-vendas-para-consultorias">pitch de vendas</a> matador que vai encantar os seus clientes e elevar o seu patamar diante dos seus concorrentes.
 <h1><strong><span id="pitch1">Planejando um bom pitch de vendas</span></strong></h1>
 Antes de qualquer coisa, você precisa ter em mente que existem apenas duas motivações que levam as pessoas a comprarem um produto ou contratarem um serviço: para curar uma dor ou para satisfazer um desejo.
 
@@ -254,7 +254,7 @@ Você, que é Evolutter, quer aprender a construir um pitch de vendas de alta co
 
 <a href="https://www.youtube.com/watch?v=gKkWwE9XEes&amp;t=10s&amp;utm_source=blogpost&amp;utm_medium=organico&amp;utm_campaign=pitch_de_vendas&amp;utm_term=cta">Clique aqui</a> para assistir o webinar completo onde nosso CEO e especialista em consultoria digital a mais de 10 anos, Igor Furniel, ensina o passo a passo para encantar e conquistar o seu prospect.
 
-Caso você ainda não seja um Evolutter, <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/?utm_source=blogpost&amp;utm_medium=organico&amp;utm_campaign=pitch_de_vendas&amp;utm_term=cta">clique aqui</a> para entrar em contato com um de nossos especialistas e conheça nossas soluções para descobrir como podemos te ajudar a escalar os seus serviços de consultoria!
+Caso você ainda não seja um Evolutter, <a href="https://www.evolutto.com/#cta">clique aqui</a> para entrar em contato com um de nossos especialistas e conheça nossas soluções para descobrir como podemos te ajudar a escalar os seus serviços de consultoria!
 
 </div>
 </div>

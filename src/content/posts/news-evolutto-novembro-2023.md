@@ -15,13 +15,11 @@ O ano já está na RETA FINAL, estamos com novidades incríveis chegando, mas en
 <ul>
  	<li>Filtro para projetos “Sem especialista”:</li>
 </ul>
-<img class="alignnone wp-image-264343" src="https://evolutto.com" sizes="(max-width: 363px) 100vw, 363px" srcset="https://evolutto.com 459w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/11/whatsapp-image-2023-11-22-at-113348-am-300x162.jpeg 300w" alt="" width="363" height="196" />
 
 Com esse filtro, você tem um maior rastreabilidade sobre os projetos que não possuem Especialistas delegados, facilitando sua gestão.
 <ul>
  	<li>Filtro para projetos concluídos:</li>
 </ul>
-<img class="alignnone wp-image-264344" src="https://evolutto.com" sizes="(max-width: 363px) 100vw, 363px" srcset="https://evolutto.com 367w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/11/whatsapp-image-2023-11-22-at-113607-am-300x206.jpeg 300w" alt="" width="363" height="249" />
 
 Agora, vocẽ pode optar por manter ou não os projetos Concluídos em sua visão analítica do Dashboard, o que traz mais uma oportunidade de gerenciamento conforme suas necessidades.
 
@@ -29,13 +27,9 @@ Agora, vocẽ pode optar por manter ou não os projetos Concluídos em sua visã
 
 Antes, no Dashboard, era possível efetuar a exportação de Participantes ou informações dos projetos, somente de forma separada. Agora, conforme sua necessidade, é possível exportar todas as informações unificadas, para usá-las estrategicamente, ou como você necessitar. Basta clicar em “Emportar todos:”
 
-<img class="alignnone wp-image-264345 size-full" src="https://evolutto.com" sizes="(max-width: 482px) 100vw, 482px" srcset="https://evolutto.com 482w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/11/whatsapp-image-2023-11-22-at-115151-am-300x93.jpeg 300w" alt="" width="482" height="150" />
-
 <strong>3. Editar perfil de colaborador:</strong>
 
 Antes, para editar o perfil de um colaborador (Gestor, Consultor ou Consultor Associado), era necessário reenviar o convite. Agora, é possível efetuar essa edição diretamente no perfil do usuário:
-
-<img class="alignnone wp-image-264346 size-full" src="https://evolutto.com" alt="" width="1284" height="686" />
 
 <strong>4. Padronização DDI nos campos telefone da plataforma</strong>
 
@@ -46,7 +40,6 @@ Agora, os campos ‘Telefone’ da plataforma, contém um formato de DDI padrão
  	<li><strong>Padrões Internacionais</strong></li>
  	<li><strong>Processamento Automatizado</strong></li>
 </ul>
-<img class="alignnone wp-image-264347" src="https://evolutto.com" sizes="(max-width: 363px) 100vw, 363px" srcset="https://evolutto.com 300w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2023/11/whatsapp-image-2023-11-22-at-120306-pm.jpeg 392w" alt="" width="363" height="151" />
 
 Assim, toda vez que um novo usuário se cadastrar, terá um registro que lhe confere esses benefícios.
 
@@ -58,4 +51,4 @@ O que achou das novidades?
 
 Em breve voltamos com mais News Evolutto!
 <h5>Consuma nosso conteúdo!</h5>
-Cansou de se limitar no modelo analógico e quer digitalizar a sua consultoria, está no processo de transformação do seu método consultivo ou apenas tem interesse nos assuntos que envolvem o mundo da consultoria? Então não deixe de acompanhar <a href="https://4835301274e2609ad925a.admin.hardypress.com/blog/">nosso blog</a> para consumir conteúdos exclusivos para você que quer se atualizar e busca a digitalização!
+Cansou de se limitar no modelo analógico e quer digitalizar a sua consultoria, está no processo de transformação do seu método consultivo ou apenas tem interesse nos assuntos que envolvem o mundo da consultoria? Então não deixe de acompanhar <a href="/artigos">nosso blog</a> para consumir conteúdos exclusivos para você que quer se atualizar e busca a digitalização!

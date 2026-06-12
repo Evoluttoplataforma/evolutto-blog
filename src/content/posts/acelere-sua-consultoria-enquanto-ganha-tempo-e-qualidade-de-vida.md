@@ -73,4 +73,4 @@ Adotar o modelo de consultoria escalável traz uma série de benefícios:
 <h3><strong>Sua Jornada Começa Aqui</strong></h3>
 O modelo tradicional de consultoria está com os dias contados. A boa notícia é que você pode liderar essa transformação. O Evolutto oferece a tecnologia, o suporte e o conhecimento que você precisa para fazer essa transição.
 
-<strong><a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente">Clique aqui</a> para conhecer mais sobre o Evolutto e comece sua jornada rumo à escalabilidade e liberdade.</strong>
+<strong><a href="https://www.evolutto.com/#cta">Clique aqui</a> para conhecer mais sobre o Evolutto e comece sua jornada rumo à escalabilidade e liberdade.</strong>

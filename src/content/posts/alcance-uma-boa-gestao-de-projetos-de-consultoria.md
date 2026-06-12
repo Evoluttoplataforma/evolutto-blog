@@ -17,4 +17,4 @@ author: "Equipe Evolutto"
 
 Essas estratégias ajudam a otimizar o tempo na gestão de projetos e a garantir que a equipe esteja sempre alinhada e trabalhando de forma eficiente. Além disso, a utilização de tecnologias e ferramentas permite uma melhor análise e tomada de decisão, além de aumentar a eficácia da equipe de consultoria.
 
-Para saber mais sobre o Evolutto, <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente">entre em contato com nossos especialistas</a>.
+Para saber mais sobre o Evolutto, <a href="https://www.evolutto.com/#cta">entre em contato com nossos especialistas</a>.

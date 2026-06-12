@@ -19,7 +19,7 @@ cover: "/wp-content/uploads/2023/06/xBAIXAR-E-BOOK-3-min.png.pagespeed.ic_.vK2Ic
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
 
-<strong>Isso é uma dúvida que paira sobre todo os consultores. Afinal quanto cobrar pela consultoria? Descubra nesse artigo as 3 formas de precificar sua consultoria de maneira correta e se quiser uma informação mais aprofundada <a href="https://4835301274e2609ad925a.admin.hardypress.com/blog/como-cobrar-uma-consultoria/">acesse esse nosso outro artigo.</a></strong>
+<strong>Isso é uma dúvida que paira sobre todo os consultores. Afinal quanto cobrar pela consultoria? Descubra nesse artigo as 3 formas de precificar sua consultoria de maneira correta e se quiser uma informação mais aprofundada <a href="/como-cobrar-uma-consultoria">acesse esse nosso outro artigo.</a></strong>
 
 </div>
 </div>
@@ -53,8 +53,6 @@ cover: "/wp-content/uploads/2023/06/xBAIXAR-E-BOOK-3-min.png.pagespeed.ic_.vK2Ic
 <div class="wpb_wrapper">
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
-
-<a href="https://blog.evolutto.com"><img class="alignnone size-full wp-image-118066" src="/wp-content/uploads/2023/06/xBAIXAR-E-BOOK-3-min.png.pagespeed.ic_.vK2IcYGSgR.png" alt="" width="728" height="90" /></a>
 
 Existem 3 modos de precificar a sua consultoria, são eles: tempo, projeto e resultado.
 
@@ -94,7 +92,7 @@ E esse é o modelo que tem sido utilizado por consultores que estão abandonando
 <div class="wpb_wrapper">
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
-<h2><a href="https://4835301274e2609ad925a.admin.hardypress.com/download-diagnostico/?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_Cobrar_Meio"><img class="alignnone size-large wp-image-118057" src="/wp-content/uploads/2023/06/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min.jpg.pagespeed.ic_.kbcn74CPyR-1024x495.jpeg" alt="" width="840" height="406" /></a>Cobrar Consultoria Por Resultado</h2>
+<h2>Cobrar Consultoria Por Resultado</h2>
 Essa tem sido a grande sacada de consultorias de sucesso que estão conseguindo escalar mês após mês.
 
 Ou seja, essas consultorias estão cobrando por resultados.
@@ -145,12 +143,12 @@ Onde eu tenho uma parte de remuneração por projeto e outra parte por resultado
 <h2><b>Conclusão</b></h2>
 Com esses 3 modelos de precificação de consultoria você já é capaz de definir qual é o melhor pra realidade da sua consultoria e quanto ela vai custar.
 
-Lembrando que <a href="https://4835301274e2609ad925a.admin.hardypress.com/blog/como-cobrar-uma-consultoria/">cobrar pela sua consultoria</a> por tempo não é a melhor opção e pode prejudicar muito a escala da sua consultoria.
+Lembrando que <a href="/como-cobrar-uma-consultoria">cobrar pela sua consultoria</a> por tempo não é a melhor opção e pode prejudicar muito a escala da sua consultoria.
 
 Portanto caso escolha um dos modos sugerimos muito que seja por projeto ou por resultado.
 
 Se tiver alguma dúvida não deixe de comentar nesse artigo e ver alguns vídeos sobre o assunto na <a href="https://www.youtube.com/watch?v=Lk051D_gt9E&amp;list=PL2gdBmkNMImc3o-RoO_NWIEXFaBWDeFsX">nossa playlist no YouTube.</a>
-<h2><a href="https://4835301274e2609ad925a.admin.hardypress.com/download-diagnostico/?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_Cobrar_Meio"><img class="alignnone size-large wp-image-118057" src="/wp-content/uploads/2023/06/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min.jpg.pagespeed.ic_.kbcn74CPyR-1024x495.jpeg" alt="" width="840" height="406" /></a></h2>
+<h2></h2>
 </div>
 </div>
 </div>

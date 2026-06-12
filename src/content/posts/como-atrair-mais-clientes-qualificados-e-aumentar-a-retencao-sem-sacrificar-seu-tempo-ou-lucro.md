@@ -143,4 +143,4 @@ O jogo não é sobre conquistar mais clientes a qualquer custo. É sobre ter um 
 
 Se você quer transformar sua consultoria e finalmente sair do ciclo de frustração com prospecção ineficiente e retenção falha, o <strong>Evolutto</strong> pode ser o parceiro ideal para essa jornada.
 
-<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente">Clique aqui</a> e descubra como transformar sua operação em uma verdadeira máquina de resultados.
+<a href="https://www.evolutto.com/#cta">Clique aqui</a> e descubra como transformar sua operação em uma verdadeira máquina de resultados.

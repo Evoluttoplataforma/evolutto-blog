@@ -67,4 +67,4 @@ Aplique essas estratégias e veja como a conexão emocional pode transformar o i
 No Evolutto, ajudamos consultores como você a abandonar o modelo ultrapassado de venda de horas e a criar uma abordagem baseada em valor e transformação. Por meio de metodologias práticas e inovadoras, como andragogia e gamificação, você aprende a implementar processos que geram resultados concretos e sustentáveis.
 
 <strong>Assuma o controle do futuro da sua consultoria!</strong>
-<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente">Clique aqui</a> e descubra como nosso ecossistema pode transformar a forma como você vende e entrega resultados. Seja a mudança que seu negócio precisa hoje!
+<a href="https://www.evolutto.com/#cta">Clique aqui</a> e descubra como nosso ecossistema pode transformar a forma como você vende e entrega resultados. Seja a mudança que seu negócio precisa hoje!

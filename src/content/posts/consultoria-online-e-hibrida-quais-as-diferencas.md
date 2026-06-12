@@ -29,7 +29,7 @@ E mais, também temos o maior percentual de pessoas na internet, inclusive na cl
 
 Além desses dados, a nova economia também chama a atenção de empreendedores. E por que não a sua, consultor?
 
-E te faço uma pergunta agora: mas <a href="https://4835301274e2609ad925a.admin.hardypress.com/https://evolutto.com" target="_blank" rel="noopener noreferrer">o que é nova economia</a>?
+E te faço uma pergunta agora: mas <a href="https://www.evolutto.com" target="_blank" rel="noopener noreferrer">o que é nova economia</a>?
 
 A nova economia é baseada em serviços. E como o próprio nome diz, ela é nova.
 
@@ -81,7 +81,7 @@ Em uma parceria com a galera do <a href="http://www.qualicast.com.br/">Qualicas
 </div>
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding" data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
-<h2 class="wpb_wrapper"><a href="https://materiais.evolutto.com/https://evolutto.com?utm_source=Organico&amp;utm_medium=Site&amp;utm_campaign=Online_Hibrido_Topo"><img class="alignnone wp-image-118027 size-large" src="/wp-content/uploads/2023/06/xebook-escalar-consultoria-evolutto-min.jpg.pagespeed.ic_.XAZNQo77tB-1024x495.webp" alt="" width="840" height="406" /></a></h2>
+<h2 class="wpb_wrapper"></h2>
 <h2 class="wpb_wrapper">Consultoria online ou híbrida? Qual a melhor?</h2>
 </div>
 </div>
@@ -115,11 +115,11 @@ Claro que é.
 
 Só depende de você.
 
-Se você quiser se inspirar na minha história, escrevi um e-book sobre a <a href="https://4835301274e2609ad925a.admin.hardypress.com/https://evolutto.com">consultoria escalável</a>.
+Se você quiser se inspirar na minha história, escrevi um e-book sobre a <a href="https://www.evolutto.com">consultoria escalável</a>.
 
 Lembre-se: você piscou e o seu concorrente se atentou a tudo isso antes de você.
 
-E se ficou com alguma dúvida, converse com um dos nossos<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Nova_economia_topo"> especialistas Evolutto</a>, eles estão prontos para te ajudar nessa jornada em direção ao novo, disruptivo e ultra lucrativo!
+E se ficou com alguma dúvida, converse com um dos nossos<a href="https://www.evolutto.com/#cta"> especialistas Evolutto</a>, eles estão prontos para te ajudar nessa jornada em direção ao novo, disruptivo e ultra lucrativo!
 
 </div>
 </div>
@@ -129,7 +129,7 @@ E se ficou com alguma dúvida, converse com um dos nossos<a href="https://483530
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding" data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
 <div class="wpb_wrapper">
-<h2 class="wpb_wrapper"><a href="https://materiais.evolutto.com/https://evolutto.com?utm_source=Organico&amp;utm_medium=Site&amp;utm_campaign=Online_Hibrido_Topo"><img class="alignnone wp-image-118027 size-large" src="/wp-content/uploads/2023/06/xebook-escalar-consultoria-evolutto-min.jpg.pagespeed.ic_.XAZNQo77tB-1024x495.webp" alt="" width="840" height="406" /></a></h2>
+<h2 class="wpb_wrapper"></h2>
 </div>
 </div>
 </div>

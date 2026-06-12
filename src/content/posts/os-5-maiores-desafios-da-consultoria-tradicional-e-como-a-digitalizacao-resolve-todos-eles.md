@@ -54,4 +54,4 @@ A consultoria não precisa ser um trabalho desgastante e limitado. Ao adotar a t
 
 Transforme a maneira como você oferece seus serviços de consultoria! Com o <strong>Evolutto</strong>, você pode ampliar seu alcance, otimizar seu tempo e entregar resultados ainda mais impactantes para seus clientes, tudo sem sair do conforto do seu escritório. Chegou a hora de elevar sua consultoria a um novo patamar, com uma plataforma que oferece tecnologia avançada e suporte completo.
 
-<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente">Clique aqui</a> e descubra como o Evolutto pode<strong> revolucionar o seu negócio</strong>.
+<a href="https://www.evolutto.com/#cta">Clique aqui</a> e descubra como o Evolutto pode<strong> revolucionar o seu negócio</strong>.

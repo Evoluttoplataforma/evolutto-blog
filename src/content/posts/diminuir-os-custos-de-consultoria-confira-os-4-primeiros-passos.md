@@ -52,7 +52,7 @@ Pare e pense: quanto você gastou com logística no mês passado?
 <div class="row_col_wrap_12 col span_12 dark left">
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
-<div class="wpb_wrapper"><a href="https://materiais.evolutto.com/quanto-cobrar-por-uma-consultoria-digital?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Diminuir_custos_consultoria"><img class="alignnone size-large wp-image-118063" src="/wp-content/uploads/2023/06/planilha-precificacao-evolutto-min-1024x495.jpg" alt="" width="840" height="406" /></a></div>
+<div class="wpb_wrapper"></div>
 </div>
 </div>
 <div class="vc_col-sm-8 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
@@ -107,7 +107,7 @@ Os gastos com deslocamento acabam sendo imensos e prejudicando, por exemplo, o c
 
 Pensando nesses pontos, muitos consultores estão optando por novos modelos de aplicar a sua consultoria, como o modelo online e o híbrido. Digitalizar a consultoria já é uma realidade.
 
-Separei para você um artigo que mostra a <a href="https://4835301274e2609ad925a.admin.hardypress.com/digitalizacao/consultoria-online-e-hibrida-quais-as-diferencas/" target="_blank" rel="noopener">diferença entre consultoria online e híbrida</a>.
+Separei para você um artigo que mostra a <a href="/consultoria-online-e-hibrida-quais-as-diferencas" target="_blank" rel="noopener">diferença entre consultoria online e híbrida</a>.
 <h2>PASSO 3: Avalie novas tecnologias do mercado</h2>
 Esse passo reúne todos.
 

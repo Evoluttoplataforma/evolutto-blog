@@ -57,7 +57,7 @@ Confira 7 motivos para fazer parte do programa de indicação Evolutto Digital P
 </div>
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding" data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
-<div class="wpb_wrapper"><a href="https://4835301274e2609ad925a.admin.hardypress.com/indicacao/"><img class="alignnone size-full wp-image-118100" src="/wp-content/uploads/2023/06/xevolutto-digital-partners-1-min.jpg.pagespeed.ic_.VZZIX7lG3o.jpeg" alt="" width="927" height="230" /></a></div>
+<div class="wpb_wrapper"></div>
 </div>
 </div>
 </div>
@@ -101,7 +101,7 @@ Veja a tabela abaixo:
 <div class="row_col_wrap_12 col span_12 dark left">
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding" data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
-<div class="wpb_wrapper"><a href="http://evolutto-digital-partners/"><img class="alignnone size-full wp-image-118101" src="/wp-content/uploads/2023/06/xevolutto-digital-partners.jpg.pagespeed.ic_.gZinU-Ya4k.jpeg" alt="" width="1134" height="587" /></a></div>
+<div class="wpb_wrapper"></div>
 </div>
 </div>
 <div class="vc_col-sm-8 wpb_column column_container vc_column_container col no-extra-padding" data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
@@ -122,7 +122,7 @@ A partir de uma indicação a sua consultoria já passará a ser uma parceira ce
 Podemos concluir esse tópico ressaltando que quanto mais consultores você resgatar da vida analógica mais exclusiva será sua consultoria, o que a torna muito mais competitiva e desejada no mercado.
 <h3>2. Indicação Prática e Rápida</h3>
 Tirar o amigo consultor da vida analógica com uma indicação é extremamente fácil.
-Tudo é feito através do site, acessando o a página oficial do programa <a href="https://4835301274e2609ad925a.admin.hardypress.com/indicacao/" target="_blank" rel="noopener">Evolutto Digital Partners</a>
+Tudo é feito através do site, acessando o a página oficial do programa <a href="https://www.evolutto.com/indicacao" target="_blank" rel="noopener">Evolutto Digital Partners</a>
 Basta você preencher o formulário com seus dados e os dados do indicado e pronto!
 Mas lembre-se, não será aceito o registro da indicação com informações faltantes ou falsificadas.
 <h3>3. Consultores Inteligentes Ganham Juntos</h3>
@@ -154,7 +154,7 @@ Inclusive, todos os consultores do Evolutto com produto pronto participam de um 
 <div class="row_col_wrap_12 col span_12 dark left">
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding" data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
-<div class="wpb_wrapper"><a href="http://conteudos.evolutto.com/diagnostico-consultoria-escalavel?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Evolutto_Digital_Partners_Fundo"><img class="alignnone size-large wp-image-118057" src="/wp-content/uploads/2023/06/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min.jpg.pagespeed.ic_.kbcn74CPyR-1024x495.jpeg" alt="" width="840" height="406" /></a></div>
+<div class="wpb_wrapper"></div>
 </div>
 </div>
 <div class="vc_col-sm-8 wpb_column column_container vc_column_container col no-extra-padding" data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
@@ -190,13 +190,13 @@ Afinal seu indicado merece ter uma consultoria digital dentro do Evolutto e ter 
 
 Sem contar que nossa equipe é totalmente preparada e focada na satisfação do cliente, o que torna a jornada muito mais empolgante.
 
-Entenda que o programa Evolutto Digital Partners é um programa de <a href="https://4835301274e2609ad925a.admin.hardypress.com/escala/marketing-de-indicacao-para-negocios-digitais/" target="_blank" rel="noopener">marketing de indicação</a>, o que é uma ferramenta incrível para todo e qualquer tipo de empresa que busca realizar ações de retenção de clientes.
+Entenda que o programa Evolutto Digital Partners é um programa de <a href="/marketing-de-indicacao-para-negocios-digitais" target="_blank" rel="noopener">marketing de indicação</a>, o que é uma ferramenta incrível para todo e qualquer tipo de empresa que busca realizar ações de retenção de clientes.
 
-Se você deseja conhecer um pouco mais sobre essa ferramenta incrível que é o marketing de indicação e como colocar em prática em sua empresa buscando a fidelização de clientes, sugiro que você leia esse nosso outro artigo sobre <a href="https://4835301274e2609ad925a.admin.hardypress.com/escala/retencao-de-clientes-por-que-devemos-trabalhar-com-isso/" target="_blank" rel="noopener">retenção de clientes</a>.
+Se você deseja conhecer um pouco mais sobre essa ferramenta incrível que é o marketing de indicação e como colocar em prática em sua empresa buscando a fidelização de clientes, sugiro que você leia esse nosso outro artigo sobre <a href="/retencao-de-clientes-por-que-devemos-trabalhar-com-isso" target="_blank" rel="noopener">retenção de clientes</a>.
 
 Agora que você já conheceu os 7 motivos para fazer parte do programa de indicação do Evolutto, que tal começar a resgatar seus amigos consultores da vida analógica nesse instante?
 
-Para fazer isso é muito fácil, basta preencher o formulário através do link: <a href="https://4835301274e2609ad925a.admin.hardypress.com/indicacao/" target="_blank" rel="noopener">https://4835301274e2609ad925a.admin.hardypress.com/indicacao/</a> com seu nome completo no campo “indicado por”. No campo “Seu email” preencha com o seu melhor email.
+Para fazer isso é muito fácil, basta preencher o formulário através do link: <a href="https://www.evolutto.com/indicacao" target="_blank" rel="noopener">https://www.evolutto.com</a> com seu nome completo no campo “indicado por”. No campo “Seu email” preencha com o seu melhor email.
 
 Em seguida nos campos “Nome do Indicado”, “Email do Indicado” e “Telefone do Indicado” preencha com todos os dados do seu amigo consultor.
 
@@ -213,7 +213,7 @@ E você, consultor, está esperando o que para participar do programa Evolutto D
 </div>
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding" data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
-<div class="wpb_wrapper"><a href="http://conteudos.evolutto.com/diagnostico-consultoria-escalavel?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Evolutto_Digital_Partners_Fundo"><img class="alignnone size-large wp-image-118057" src="/wp-content/uploads/2023/06/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min.jpg.pagespeed.ic_.kbcn74CPyR-1024x495.jpeg" alt="" width="840" height="406" /></a></div>
+<div class="wpb_wrapper"></div>
 </div>
 </div>
 </div>

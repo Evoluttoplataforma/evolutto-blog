@@ -13,7 +13,7 @@ Com a necessidade da mudança de hábitos que a pandemia do Covid-19 nos trouxe,
 
 Apesar do fim do distanciamento social, elas devem permanecer em nossa rotina por pelo menos um longo período.
 Big Ramy is in Full Beast Mode and Looks Olympia Ready With Latest Instagram Post – Generation Iron Fitness &amp; Bodybuilding Network <a title="modalert" href="http://power-energy.net/12051-buy-modalert-200">modalert</a> safe steroids for bodybuilding in india, are anabolic steroids legal in india | profile
-Isso porque muitas empresas já perceberam que é possível melhorar a qualidade de vida por meio das vantagens da <a href="https://4835301274e2609ad925a.admin.hardypress.com/blog/consultoria-online-por-onde-comecar/">consultoria online.</a>
+Isso porque muitas empresas já perceberam que é possível melhorar a qualidade de vida por meio das vantagens da <a href="/consultoria-online-por-onde-comecar">consultoria online.</a>
 
 Se imagine na seguinte situação:
 

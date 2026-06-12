@@ -81,7 +81,7 @@ Consultores que estruturam sua entrega com o Evolutto conseguem:
 </ul>
 <span data-doc-id="2003266000001251098" data-doc-type="writer">E mais: conseguem escalar sem se sobrecarregar.</span>
 
-Agora se você ficou na dúvida sobre como aplicar esse conceito na sua consultoria, <a href="https://4835301274e2609ad925a.admin.hardypress.com/precificacao/precificacao-de-consultoria-como-definir-o-valor-do-seu-servico/">clique aqui</a> e leia o nosso artigo sobre precificação!
+Agora se você ficou na dúvida sobre como aplicar esse conceito na sua consultoria, <a href="/precificacao-de-consultoria-como-definir-o-valor-do-seu-servico">clique aqui</a> e leia o nosso artigo sobre precificação!
 <h2>Como vender consultoria digital com mais facilidade</h2>
 Agora que você conhece os principais erros, veja o que realmente funciona:
 <ul data-spread="false">

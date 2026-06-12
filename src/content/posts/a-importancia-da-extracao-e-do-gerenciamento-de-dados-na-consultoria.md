@@ -27,4 +27,4 @@ Gestão financeira: No setor financeiro, é importante extrair e gerenciar dados
 
 Em resumo, a extração e o gerenciamento de dados são fundamentais para a eficiência operacional, a tomada de decisão informada e a melhoria da colaboração e comunicação em projetos Independentemente do setor.
 
-Se você tiver alguma dúvida ou gostaria de saber mais sobre como aplicar esses conceitos na prática, não hesite em <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente">entrar em contato conosco</a>. Estamos sempre prontos para ajudar!
+Se você tiver alguma dúvida ou gostaria de saber mais sobre como aplicar esses conceitos na prática, não hesite em <a href="https://www.evolutto.com/#cta">entrar em contato conosco</a>. Estamos sempre prontos para ajudar!

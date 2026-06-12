@@ -92,7 +92,7 @@ Bom, agora que entendemos essa diferença. Vamos continuar. Uma boa sequência d
 <div class="wpb_wrapper">
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
-<h3><strong><a href="https://materiais.evolutto.com/infografico-construa-sua-autoridade?utm_source=Organico&amp;utm_medium=Site&amp;utm_campaign=Dicas_mkt_digital_TOPO"><img class="alignnone size-large wp-image-118034" src="/wp-content/uploads/2023/06/xinfografico-autoridade-consultoria-evolutto-min.jpg.pagespeed.ic_.T451f7msqI-1024x495.jpg" alt="" width="840" height="406" /></a></strong></h3>
+<h3><strong></strong></h3>
 <h3><strong>Conversão</strong></h3>
 Agora que você atraiu visitantes para a sua página. Quantos você consegue tirar do anonimato?
 
@@ -132,7 +132,7 @@ Bom, você já deve ter ouvido alguma coisa do tipo: quem não é visto, não é
 
 Sua consultoria precisa ser vista, precisa ser lembrada e precisa estar presente quando um potencial cliente estiver com alguma dúvida ou procurando por uma solução que você oferece.
 
-Além desses benefícios que já conhecemos, com o marketing digital bem estruturado, você consegue <a href="https://4835301274e2609ad925a.admin.hardypress.com/digitalizacao/como-produtizar-consultoria/">escalar a sua consultoria</a>. Quanto mais pessoas procurarem pelo seu negócio, mais vendas, mais clientes e, claro, mais receita também.
+Além desses benefícios que já conhecemos, com o marketing digital bem estruturado, você consegue <a href="/como-produtizar-consultoria">escalar a sua consultoria</a>. Quanto mais pessoas procurarem pelo seu negócio, mais vendas, mais clientes e, claro, mais receita também.
 
 Fique à vontade para nos perguntar se ficou com alguma dúvida. Nós estamos sempre prontos para ajudar.
 
@@ -151,7 +151,7 @@ Comece a dar atenção para esses detalhes que eu mostrei e pode acreditar que o
 <div class="row-bg-wrap" data-bg-animation="none" data-bg-animation-delay="" data-bg-overlay="false">
 <div class="inner-wrap row-bg-layer">
 <div class="row-bg viewport-desktop">
-<h3><strong><a href="https://materiais.evolutto.com/infografico-construa-sua-autoridade?utm_source=Organico&amp;utm_medium=Site&amp;utm_campaign=Dicas_mkt_digital_TOPO"><img class="alignnone size-large wp-image-118034" src="/wp-content/uploads/2023/06/xinfografico-autoridade-consultoria-evolutto-min.jpg.pagespeed.ic_.T451f7msqI-1024x495.jpg" alt="" width="840" height="406" /></a></strong></h3>
+<h3><strong></strong></h3>
 </div>
 </div>
 </div>

@@ -1,0 +1,18 @@
+body { font-family: 'Inter', -apple-system, sans-serif; color: #18191b; }
+.cms-preview { max-width: 720px; margin: 0 auto; padding: 32px 28px 60px; }
+.cms-preview .cat { display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #3363ff; margin-bottom: 12px; }
+.cms-preview h1 { font-size: 34px; font-weight: 800; letter-spacing: -.02em; line-height: 1.1; margin: 0 0 14px; }
+.cms-preview .meta { font-size: 13px; color: #78716c; margin-bottom: 28px; }
+.cms-preview .tldr { background: rgba(51,99,255,.06); border: 1px solid rgba(51,99,255,.2); border-radius: 16px; padding: 18px 20px; margin: 0 0 28px; font-size: 15px; line-height: 1.7; }
+.cms-preview .tldr b { color: #3363ff; text-transform: uppercase; font-size: 11px; letter-spacing: .14em; display: block; margin-bottom: 6px; }
+.cms-preview .cover { width: 100%; border-radius: 16px; margin: 0 0 24px; }
+.cms-preview .body { font-size: 16px; line-height: 1.8; color: #3f424b; }
+.cms-preview .body h2 { font-size: 24px; font-weight: 700; color: #18191b; margin: 36px 0 12px; letter-spacing: -.02em; }
+.cms-preview .body h3 { font-size: 19px; font-weight: 700; color: #18191b; margin: 28px 0 10px; }
+.cms-preview .body a { color: #3363ff; font-weight: 600; }
+.cms-preview .body img { border-radius: 12px; max-width: 100%; }
+.cms-preview .body blockquote { border-left: 3px solid #3363ff; padding-left: 16px; color: #57534e; font-style: italic; }
+.cms-preview .faq { margin-top: 36px; border-top: 1px solid #e7e5e4; padding-top: 24px; }
+.cms-preview .faq h2 { font-size: 22px; font-weight: 700; margin-bottom: 14px; }
+.cms-preview .faq .q { font-weight: 600; margin-top: 14px; }
+.cms-preview .faq .a { color: #57534e; }

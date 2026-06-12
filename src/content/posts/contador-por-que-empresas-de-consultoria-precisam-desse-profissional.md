@@ -94,7 +94,7 @@ Com um profissional tão importante ajudando sua empresa a manter a legitimidade
 <div class="img-with-aniamtion-wrap center" data-max-width="100%" data-max-width-mobile="default" data-shadow="none" data-animation="none">
 <div class="inner">
 <div class="hover-wrap">
-<div class="hover-wrap-inner"><a class="center" href="https://4835301274e2609ad925a.admin.hardypress.com/download-diagnostico?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_Cobrar_Meio" target="_blank" rel="noopener"><img class="img-with-animation skip-lazy alignnone" src="https://evolutto.com" sizes="(max-width: 1300px) 100vw, 1300px" srcset="https://evolutto.com 1300w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2020/03/diagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min-300x145.jpg 300w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2020/03/diagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min-1024x495.jpg 1024w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2020/03/diagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min-768x371.jpg 768w" alt="diagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto" width="1300" height="628" data-delay="0" data-animation="none" /></a></div>
+<div class="hover-wrap-inner"></div>
 </div>
 </div>
 </div>
@@ -162,7 +162,7 @@ Se a empresa não tiver um controle de custos efetivo e houver muito menos infor
 
 Os contadores são profissionais e poderão apontar essas informações estratégicas por meio de demonstrações de resultados e relatórios gerenciais, complementando assim um dos principais motivos pelo qual as empresas de consultoria precisam de um contador, essencialmente no momento de abertura de empresa.
 
-<span style="font-weight: 400;">Quer escalar a sua empresa, prosperando com lucro e liberedade? <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/">Fale com a gente!</a></span>
+<span style="font-weight: 400;">Quer escalar a sua empresa, prosperando com lucro e liberedade? <a href="https://www.evolutto.com/#cta">Fale com a gente!</a></span>
 
 </div>
 </div>
@@ -184,7 +184,7 @@ Os contadores são profissionais e poderão apontar essas informações estraté
 <div class="img-with-aniamtion-wrap center" data-max-width="100%" data-max-width-mobile="default" data-shadow="none" data-animation="none">
 <div class="inner">
 <div class="hover-wrap">
-<div class="hover-wrap-inner"><a class="center" href="https://4835301274e2609ad925a.admin.hardypress.com/download-diagnostico?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_Cobrar_Meio" target="_blank" rel="noopener"><img class="img-with-animation skip-lazy alignnone" src="https://evolutto.com" sizes="(max-width: 1300px) 100vw, 1300px" srcset="https://evolutto.com 1300w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2020/03/diagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min-300x145.jpg 300w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2020/03/diagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min-1024x495.jpg 1024w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2020/03/diagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min-768x371.jpg 768w" alt="diagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto" width="1300" height="628" data-delay="0" data-animation="none" /></a></div>
+<div class="hover-wrap-inner"></div>
 </div>
 </div>
 </div>

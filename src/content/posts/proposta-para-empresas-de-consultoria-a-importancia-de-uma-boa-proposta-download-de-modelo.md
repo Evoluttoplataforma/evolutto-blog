@@ -22,7 +22,7 @@ Nesta seção descreva de forma objetiva o que está propondo, seja o mais didá
 <h3><b>4º Benefícios / Diferenciais de uma proposta para empresas de consultoria</b></h3>
 Este é o espaço reservado para mostrar o porquê sua consultoria é a melhor opção. Evite os jargões de mercado, evite destacar aquilo que todo mundo destaca, isso não é diferencial. Se concentre naquilo que você faz melhor do que ninguém. É nesta parte da proposta que você dá argumento ao comprador para que ele possa questionar seus concorrentes.
 
-<b>Exemplo: </b>Consultores que <a href="https://4835301274e2609ad925a.admin.hardypress.com.br/" target="_blank" rel="noopener">utilizam o evolutto</a> sempre podem destacar:
+<b>Exemplo: </b>Consultores que <a href="https://www.evolutto.com" target="_blank" rel="noopener">utilizam o evolutto</a> sempre podem destacar:
 <ul>
  	<li><b>Plataforma de consultoria disponível 24h por dia;</b></li>
  	<li><b>Disponibilidade de atendimento das 8h00 às 18h:00;</b></li>

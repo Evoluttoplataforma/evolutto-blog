@@ -21,4 +21,4 @@ No entanto, Maria Fernanda percebeu que a solução para seus problemas pode est
 
 Agora, essa história da Maria Fernanda se repete todos os dias aqui na nossa operação, e o que <strong>+2.325 consultores</strong> dizem é que para que sua empresa de consultoria possa competir no mercado com mais eficiência e alcançar um crescimento mais sustentável a adoção de tecnologias como essa é fundamental!
 
-<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente">Entre em contato com um de nossos especialistas e conheça o Evolutto.</a>
+<a href="https://www.evolutto.com/#cta">Entre em contato com um de nossos especialistas e conheça o Evolutto.</a>

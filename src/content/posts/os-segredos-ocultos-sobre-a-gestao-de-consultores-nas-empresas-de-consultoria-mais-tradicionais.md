@@ -26,4 +26,4 @@ Através de uma análise que fiz das minhas anotações em mais de duzentas reun
 </ul>
 Em conclusão, as empresas de consultoria que operam no modelo tradicional precisam enfrentar esses desafios para se manterem competitivas no mercado, e para isso é fundamental que invistam mais dinheiro e tempo nas tecnologias e metodologias adequadas que enderecem esses desafios e as lideranças trabalhem juntos para superá-los. Somente assim será possível garantir a qualidade no serviço prestado para se manterem no topo do mercado.
 
-<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente">Entre em contato com um de nossos especialistas do Evolutto e saiba mais sobre a consultoria digital.</a>
+<a href="https://www.evolutto.com/#cta">Entre em contato com um de nossos especialistas do Evolutto e saiba mais sobre a consultoria digital.</a>

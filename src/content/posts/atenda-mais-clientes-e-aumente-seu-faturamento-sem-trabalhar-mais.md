@@ -78,4 +78,4 @@ Se você quer saber como aplicar essa mudança na sua consultoria, o <b>Evolutto
 
 Chegou a hora de parar de vender tempo e começar a vender transformação.
 
-<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/" target="_blank" rel="noopener noreferrer"><b>Clique aqui</b></a> e fale com um dos nossos especialistas para descobrir como levar sua consultoria para o próximo nível.
+<a href="https://www.evolutto.com/#cta" target="_blank" rel="noopener noreferrer"><b>Clique aqui</b></a> e fale com um dos nossos especialistas para descobrir como levar sua consultoria para o próximo nível.

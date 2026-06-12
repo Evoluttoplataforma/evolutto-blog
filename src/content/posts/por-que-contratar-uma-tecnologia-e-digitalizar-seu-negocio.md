@@ -168,7 +168,7 @@ Para algumas pessoas o relacionamento online ainda pode ser estranho, talvez fri
 
 Todo o conhecimento está dentro de você, e em sua metodologia – você só precisa adaptá-la. E fique tranquilo, você não está sozinho.
 
-Com a contratação do Evolutto, você conta com nossa <a href="https://4835301274e2609ad925a.admin.hardypress.com/blog/consultoria-digital-por-que-investir-na-assessoria-de-implantacao-do-evolutto/">equipe de consultores especializados</a> que lhe mostram como criar essa aproximação, pois, assim como você fará/faz, eles já ministram treinamentos e mantêm relacionamentos online diariamente, ajudando seus clientes a alcançar a transformação tão desejada.
+Com a contratação do Evolutto, você conta com nossa <a href="/consultoria-digital-por-que-investir-na-assessoria-de-implantacao-do-evolutto">equipe de consultores especializados</a> que lhe mostram como criar essa aproximação, pois, assim como você fará/faz, eles já ministram treinamentos e mantêm relacionamentos online diariamente, ajudando seus clientes a alcançar a transformação tão desejada.
 <h3>8. Facilidade na Gestão de Entregas e Admissão de Consultores</h3>
 Como todos os seus produtos no Evolutto, fica muito mais fácil você controlar quem e quando as pessoas estão tendo acesso a seus produtos, dado que na plataforma é possível controlar quem edita e acessa o gestor de produtos, por exemplo.
 
@@ -245,4 +245,4 @@ Com o controle e acompanhamento, você tem dados e informações mais assertivos
 </ol>
 Grandes empresas, conseguem entregar os resultados prometidos, de forma disponível, escalável, e ainda com qualidade.
 
-Agora que você já conhece as principais vantagens da plataforma Evolutto, que tal falar com algum de nossos consultores? <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente">Entre em contato</a> e comece a transformação digital da sua consultoria o quanto antes.
+Agora que você já conhece as principais vantagens da plataforma Evolutto, que tal falar com algum de nossos consultores? <a href="https://www.evolutto.com/#cta">Entre em contato</a> e comece a transformação digital da sua consultoria o quanto antes.

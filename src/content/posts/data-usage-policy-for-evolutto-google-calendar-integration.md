@@ -98,7 +98,7 @@ Manutenções preventivas que ocasionam indisponibilidade ou instabilidade da pl
 O suporte é acessado por meio dos seguintes recursos:
 
 - Abertura de ticket de chamado dentro da plataforma;
-- E-mail <strong>suporte@4835301274e2609ad925a.admin.hardypress.com.b</strong>r ou chat na plataforma;
+- E-mail privacidade@evolutto.com ou chat na plataforma;
 - Outros canais de serviços disponibilizados a critério do EVOLUTTO.
 
 O atendimento para Suporte será disponibilizado em dias úteis no horário comercial das 8:00 às 17:30 - de segunda a sexta, com resposta em tempo compatível com a complexidade do questionamento.
@@ -133,7 +133,7 @@ A identificação de incidente é realizada por qualquer usuário, cliente, forn
 <strong>10. Contatos</strong>
 
 - Telefone: (19) 99735-1091
-- E-mail: dpo@4835301274e2609ad925a.admin.hardypress.com.br
+- E-mail: https://www.evolutto.com
 
 <strong>11. Alterações na Política de Privacidade</strong>
 
@@ -156,7 +156,7 @@ Para exercer qualquer desses direitos, entre em contato conosco através dos can
 
 Ao utilizar nossos serviços, você concorda com os termos desta Política de Privacidade. Se você não concordar com esta política, por favor, não utilize nossos serviços.
 
-Para mais informações sobre como gerimos seus dados pessoais ou para exercer seus direitos de privacidade, entre em contato conosco através do e-mail: <strong>suporte@4835301274e2609ad925a.admin.hardypress.com.br</strong>
+Para mais informações sobre como gerimos seus dados pessoais ou para exercer seus direitos de privacidade, entre em contato conosco através do e-mail: privacidade@evolutto.com
 
 &nbsp;
 

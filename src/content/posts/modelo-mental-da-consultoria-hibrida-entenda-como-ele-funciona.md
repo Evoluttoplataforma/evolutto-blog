@@ -7,7 +7,7 @@ author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2023/06/x04_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.rMwMyelDTe.webp"
 ---
 
-<p class="push--ends">A <a href="https://4835301274e2609ad925a.admin.hardypress.com/blog/consultoria-online-por-onde-comecar/">consultoria digital</a> é aquela que consegue proporcionar uma experiência de transformação sem a necessidade de contato presencial. No entanto, para isso é preciso ajustar seu modelo mental modificando crenças.</p>
+<p class="push--ends">A <a href="/consultoria-online-por-onde-comecar">consultoria digital</a> é aquela que consegue proporcionar uma experiência de transformação sem a necessidade de contato presencial. No entanto, para isso é preciso ajustar seu modelo mental modificando crenças.</p>
 
 <h2>Ajustando o modelo mental</h2>
 <section class="push--ends">

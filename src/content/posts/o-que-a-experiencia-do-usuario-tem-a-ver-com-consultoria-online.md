@@ -78,8 +78,6 @@ A experiência do usuário não está só nos produtos digitais, ela está em tu
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
 
-<a href="https://blog.evolutto.com"><img class="alignnone size-large wp-image-118037" src="/wp-content/uploads/2023/06/xkit-produtizacao-servico-evolutto-min.jpg.pagespeed.ic_.bOLRtw7oeo-1024x495.jpg" alt="" width="840" height="406" /></a>
-
 Pensa comigo, todo pacote de bolacha (ou biscoito) tem aquela fitinha vermelha, certo?
 
 Alguns pacotes são mais difíceis que os outros, a experiência que a gente tem na interação com esse produto também muda.
@@ -145,7 +143,7 @@ Agora você deve estar pensando: ok, entendi.
 
 Mas enquanto consultor, como posso aplicar isso no meu produto?
 <h2><strong>A consultoria online e a experiência do usuário</strong></h2>
-Não podemos pensar em consultoria online sem falar em <a href="https://4835301274e2609ad925a.admin.hardypress.com/digitalizacao/como-produtizar-consultoria/" target="_blank" rel="noopener">produtiza</a><a href="https://4835301274e2609ad925a.admin.hardypress.com/digitalizacao/como-produtizar-consultoria/" target="_blank" rel="noopener">r o serviço</a>.
+Não podemos pensar em consultoria online sem falar em <a href="/como-produtizar-consultoria" target="_blank" rel="noopener">produtiza</a><a href="/como-produtizar-consultoria" target="_blank" rel="noopener">r o serviço</a>.
 
 Para você ter sucesso nesse modelo de consultoria, você precisa entender o conceito de produtização.
 

@@ -67,4 +67,4 @@ Por‌ ‌isso‌ ‌é‌ ‌fundamental‌ ‌que‌ ‌você‌ ‌inclua‌ 
 
 Um‌ ‌check‌list‌ ‌que‌ ‌possa‌ ‌passar‌ ‌a‌ ‌ideia‌ ‌“chegamos‌ ‌ao‌ ‌final‌ ‌dessa‌ ‌fase‌ ‌e‌ ‌precisamos‌ averiguar‌ ‌como‌ ‌todo‌ ‌o‌ ‌processo‌ ‌da‌ ‌execução‌ ‌das‌ ‌atividades‌ ‌aconteceu‌ ‌para‌ ‌assim‌ prosseguir.”‌ ‌
 <div> ‌</div>
-‌Dá uma olhada em <a href="https://4835301274e2609ad925a.admin.hardypress.com/digitalizacao/como-produtizar-consultoria/" target="_blank" rel="noopener">como produtizar sua consultoria</a> na prática!
+‌Dá uma olhada em <a href="/como-produtizar-consultoria" target="_blank" rel="noopener">como produtizar sua consultoria</a> na prática!

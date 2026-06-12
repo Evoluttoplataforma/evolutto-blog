@@ -35,8 +35,7 @@ https://www.youtube.com/watch?v=-E3-3MQAiBA&t=1s
 
 <span style="font-weight: 400;">A transformação digital em consultorias é mais do que uma tendência; é uma necessidade. Sendo assim, as tendências tecnológicas para este ano pretendem otimizar operações, conectar setores e garantir o sucesso e a segurança empresarial, focando em resultados tangíveis para os clientes.</span>
 
-<span style="font-weight: 400;">Se você está querendo fazer de 2024 o melhor ano da sua vida, </span><a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/"><span style="font-weight: 400;">clique aqui</span></a><span style="font-weight: 400;"> e entre em contato com nosso time de especialistas - queremos ajudar você a realizar o seu sonho de Prosperidade, Lucro e Liberdade!</span>
+<span style="font-weight: 400;">Se você está querendo fazer de 2024 o melhor ano da sua vida, </span><a href="https://www.evolutto.com/#cta"><span style="font-weight: 400;">clique aqui</span></a><span style="font-weight: 400;"> e entre em contato com nosso time de especialistas - queremos ajudar você a realizar o seu sonho de Prosperidade, Lucro e Liberdade!</span>
 
 &nbsp;
 
-<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/"><img class="wp-image-132818 aligncenter" src="/wp-content/uploads/2024/02/Quer-escalar-a-sua-Consultoria-300x47.png" alt="" width="601" height="94" /></a>

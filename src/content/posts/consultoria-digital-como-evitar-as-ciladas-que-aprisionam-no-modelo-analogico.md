@@ -13,7 +13,7 @@ Entretanto, mesmo com este cenário atual mais tecnológico, a grande maioria da
 
 E aí, como está sua situação? Já implementou a consultoria digital ou ainda está preso no formato de 137 anos atrás?
 
-Igor Furniel, fundador da <a href="https://templum.com.br/">Templum</a> e da <a href="https://4835301274e2609ad925a.admin.hardypress.com/">Evolutto</a>, realizou uma live ao vivo com seus mentorados para compartilhar dicas e sua própria experiência sobre o assunto. Durante o bate-papo, ele ensina como conseguir o retorno do investimento realizado no processo de digitalização o mais rápido possível e como não cometer os principais erros que aprisionam no estilo antigo.
+Igor Furniel, fundador da <a href="https://templum.com.br/">Templum</a> e da <a href="https://www.evolutto.com">Evolutto</a>, realizou uma live ao vivo com seus mentorados para compartilhar dicas e sua própria experiência sobre o assunto. Durante o bate-papo, ele ensina como conseguir o retorno do investimento realizado no processo de digitalização o mais rápido possível e como não cometer os principais erros que aprisionam no estilo antigo.
 
 Continue a leitura e veja como entregar imediato aos clientes de sua consultoria, maximizar seu ROI e evitar as ciladas típicas do modelo analógico!
 <h2><b>Cenário Analógico versus Cenário Digital</b></h2>
@@ -86,4 +86,4 @@ Portanto, te convidamos a assistir na íntegra a <a href="https://www.youtube.c
 
 Afinal, todas estratégias compartilhadas já foram validadas e servirão para evitar que você caia nos mesmos buracos e trilhe um caminho próspero.
 
-<span style="font-weight: 400;">Quer escalar a sua empresa, prosperando com lucro e liberedade? <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/">Fale com a gente!</a></span>
+<span style="font-weight: 400;">Quer escalar a sua empresa, prosperando com lucro e liberedade? <a href="https://www.evolutto.com/#cta">Fale com a gente!</a></span>

@@ -65,4 +65,4 @@ O mercado está lotado de consultores genéricos vendendo horas. Se você quer s
 </ul>
 Os consultores que dominam esses elementos não vendem tempo – vendem transformação. Está pronto para mudar o jogo e multiplicar seus resultados?
 
-Este artigo foi baseado na <b>Masterclass de Vendas do Evolutto</b>, onde especialistas compartilharam os segredos de um modelo comercial que já converteu mais de mil clientes. Quer levar sua consultoria ao próximo nível? <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/" target="_blank" rel="noopener noreferrer"><b>Clique aqui</b></a> e descubra como aplicar essas estratégias agora mesmo.
+Este artigo foi baseado na <b>Masterclass de Vendas do Evolutto</b>, onde especialistas compartilharam os segredos de um modelo comercial que já converteu mais de mil clientes. Quer levar sua consultoria ao próximo nível? <a href="https://www.evolutto.com/#cta" target="_blank" rel="noopener noreferrer"><b>Clique aqui</b></a> e descubra como aplicar essas estratégias agora mesmo.

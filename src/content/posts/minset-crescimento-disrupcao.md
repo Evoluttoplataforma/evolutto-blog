@@ -36,7 +36,7 @@ cover: "https://evolutto.com"
 
 Século XX: demos as boas-vindas à internet e ao “novo mundo”.
 
-Pode entrar: <a title="Nova Economia" href="https://4835301274e2609ad925a.admin.hardypress.com/disrupcao/o-que-e-a-nova-economia/" target="_blank" rel="noopener">nova economia</a>.
+Pode entrar: <a title="Nova Economia" href="/o-que-e-a-nova-economia" target="_blank" rel="noopener">nova economia</a>.
 
 Esse mundo é volátil e muitos, hoje em dia, gostam de chamá-lo de líquido.
 
@@ -76,7 +76,7 @@ Faz sentido, né? Por isso, eu separei alguns mercados que, além de abraçar a 
 <div class="img-with-aniamtion-wrap center" data-max-width="100%" data-max-width-mobile="default" data-shadow="none" data-animation="none">
 <div class="inner">
 <div class="hover-wrap">
-<div class="hover-wrap-inner"><a class="center" href="https://4835301274e2609ad925a.admin.hardypress.com/ebook-6ds-crescimento-exponencial/?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Nova_economia_topo" target="_self" rel="noopener"><img class="img-with-animation skip-lazy " src="https://evolutto.com" sizes="(max-width: 1300px) 100vw, 1300px" srcset="https://evolutto.com 1300w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2020/02/caracteristicas-servicos-exponenciais-ebook-min-300x145.jpg 300w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2020/02/caracteristicas-servicos-exponenciais-ebook-min-1024x495.jpg 1024w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2020/02/caracteristicas-servicos-exponenciais-ebook-min-768x371.jpg 768w" alt="caracteristicas-servicos-exponenciais-ebook" width="1300" height="628" data-delay="0" data-animation="none" /></a></div>
+<div class="hover-wrap-inner"></div>
 </div>
 </div>
 </div>
@@ -187,7 +187,7 @@ Tecnologia é conveniência.
 
 Disrupção é mindset.
 
-E se ficou com alguma dúvida, converse com um dos nossos<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Nova_economia_topo"> especialistas Evolutto</a>, eles estão prontos para te ajudar nessa jornada em direção ao novo, disruptivo e ultra lucrativo!
+E se ficou com alguma dúvida, converse com um dos nossos<a href="https://www.evolutto.com/#cta"> especialistas Evolutto</a>, eles estão prontos para te ajudar nessa jornada em direção ao novo, disruptivo e ultra lucrativo!
 
 </div>
 </div>
@@ -209,7 +209,7 @@ E se ficou com alguma dúvida, converse com um dos nossos<a href="https://483530
 <div class="img-with-aniamtion-wrap center" data-max-width="100%" data-max-width-mobile="default" data-shadow="none" data-animation="none">
 <div class="inner">
 <div class="hover-wrap">
-<div class="hover-wrap-inner"><a class="center" href="https://4835301274e2609ad925a.admin.hardypress.com/ebook-6ds-crescimento-exponencial/?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Nova_economia_topo"><img class="img-with-animation skip-lazy alignnone" src="https://evolutto.com" sizes="(max-width: 1300px) 100vw, 1300px" srcset="https://evolutto.com 1300w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2020/02/caracteristicas-servicos-exponenciais-ebook-min-300x145.jpg 300w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2020/02/caracteristicas-servicos-exponenciais-ebook-min-1024x495.jpg 1024w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2020/02/caracteristicas-servicos-exponenciais-ebook-min-768x371.jpg 768w" alt="caracteristicas-servicos-exponenciais-ebook" width="1300" height="628" data-delay="0" data-animation="none" /></a></div>
+<div class="hover-wrap-inner"></div>
 </div>
 </div>
 </div>

@@ -24,7 +24,7 @@ Entre dezenas de benefícios afasta o medo que muitos empresários têm das fatu
 <h2>#3º Paradigma: Deixe sempre um monte de lição de casa para preencher os 7 ou 15 dias de intervalo até a próxima visita.</h2>
 Não tem coisa mais chata para o cliente do que terminar um dia de consultoria com uma lista interminável de tarefas.
 
-Decidi que minha consultoria só delegaria para o cliente aquilo que não podíamos fazer por ele e isso não tem nada haver com o intervalo de dias entre uma visita e outra (PS. no modelo que criamos a necessidade de visitas diminuiu dramaticamente – a <a href="https://4835301274e2609ad925a.admin.hardypress.com/digitalizacao/consultoria-hibrida-entenda-como-funciona-esse-servico/" target="_blank" rel="noopener">consultoria híbrida</a>).
+Decidi que minha consultoria só delegaria para o cliente aquilo que não podíamos fazer por ele e isso não tem nada haver com o intervalo de dias entre uma visita e outra (PS. no modelo que criamos a necessidade de visitas diminuiu dramaticamente – a <a href="/consultoria-hibrida-entenda-como-funciona-esse-servico" target="_blank" rel="noopener">consultoria híbrida</a>).
 
 No mundo moderno a consultoria não precisa encher linguiça. Consultor faz dinheiro porque é bom, tem muito cliente ativo e consegue escalar mantendo a sanidade e a qualidade de vida.
 
@@ -32,4 +32,4 @@ Se você é um <strong>consultor e deseja escalar sua consultoria</strong> ref
 
 Deixe seu comentário aí e conte comigo para escalar sua consultoria também!
 
-Se ficou com alguma dúvida, converse com um dos nossos <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Nova_economia_topo">especialistas Evolutto</a>, eles estão prontos para te ajudar nessa jornada em direção ao novo!
+Se ficou com alguma dúvida, converse com um dos nossos <a href="https://www.evolutto.com/#cta">especialistas Evolutto</a>, eles estão prontos para te ajudar nessa jornada em direção ao novo!

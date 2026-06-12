@@ -23,4 +23,4 @@ Consuma nosso conteúdo!
 
 &nbsp;
 
-Cansou de se limitar no modelo analógico e quer digitalizar a sua consultoria, está no processo de transformação do seu método consultivo ou apenas tem interesse nos assuntos que envolvem o mundo da consultoria? Então não deixe de acompanhar nosso <a href="https://4835301274e2609ad925a.admin.hardypress.com/blog/">blog</a> para consumir conteúdos exclusivos para você que quer se atualizar e busca a digitalização!
+Cansou de se limitar no modelo analógico e quer digitalizar a sua consultoria, está no processo de transformação do seu método consultivo ou apenas tem interesse nos assuntos que envolvem o mundo da consultoria? Então não deixe de acompanhar nosso <a href="/artigos">blog</a> para consumir conteúdos exclusivos para você que quer se atualizar e busca a digitalização!

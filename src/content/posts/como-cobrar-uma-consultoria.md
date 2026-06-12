@@ -40,7 +40,7 @@ cover: "/wp-content/uploads/2023/06/xBAIXAR-E-BOOK-3-min.png.pagespeed.ic_.vK2Ic
 <div class="wpb_wrapper">
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
-<h2><a href="https://blog.evolutto.com"><img class="alignnone size-full wp-image-118066" src="/wp-content/uploads/2023/06/xBAIXAR-E-BOOK-3-min.png.pagespeed.ic_.vK2IcYGSgR.png" alt="" width="728" height="90" /></a></h2>
+<h2></h2>
 <h2>Quais os tipos de precificação para cobrar uma consultoria?</h2>
 Boa parte das consultorias ainda escolhem o preço da hora com base na média de mercado acreditando que isso é o mais óbvio ou o mais correto.
 
@@ -407,7 +407,7 @@ Vamos para o bloco 2 de como cobrar uma consultoria.
 <div class="row_col_wrap_12 col span_12 dark left">
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
-<div class="wpb_wrapper"><a href="https://4835301274e2609ad925a.admin.hardypress.com/download-diagnostico/?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_Cobrar_Meio"><img class="alignnone size-large wp-image-118057" src="/wp-content/uploads/2023/06/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min.jpg.pagespeed.ic_.kbcn74CPyR-1024x495.jpeg" alt="" width="840" height="406" /></a></div>
+<div class="wpb_wrapper"></div>
 </div>
 </div>
 <div class="vc_col-sm-8 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
@@ -482,7 +482,7 @@ Nesse caso não estou me referindo a ferramentas que você recomenda para seu cl
 
 As mais comumente encontradas em consultorias são às de gestão de projetos como Asana, Trello, Monday, etc.
 
-Acima de tudo, listo o <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/" target="_blank" rel="noopener">Evolutto</a> como a maior e melhor referência de solução completa e criada especialmente para ajudar consultorias a escalarem seus negócios através do atendimento, controle e gestão de múltiplos contratos simultaneamente.
+Acima de tudo, listo o <a href="https://www.evolutto.com/#cta" target="_blank" rel="noopener">Evolutto</a> como a maior e melhor referência de solução completa e criada especialmente para ajudar consultorias a escalarem seus negócios através do atendimento, controle e gestão de múltiplos contratos simultaneamente.
 
 No caso do valor listado é uma licença equivalente a mais de 300 clientes ativos, um custo médio de R$ 40 por cliente ativo, o que é irrisório para qualquer modelo de qualquer tipo de consultoria prestada
 <h3>2.3 – Métricas:</h3>
@@ -759,7 +759,7 @@ Esta taxa vai medir a % de contratos que são cancelados antes de atingirem o pr
 
 O Churn é um problema. Deve ser administrado e os valores não podem ser muito altos.
 
-Felizmente se você ler e aplicar os ensinamentos contidos nos artigos “<a href="https://4835301274e2609ad925a.admin.hardypress.com/escala/retencao-de-clientes-por-que-devemos-trabalhar-com-isso/">Retenção de Clientes: por que devemos trabalhar com isso?</a>” e “<a href="https://4835301274e2609ad925a.admin.hardypress.com/blog/marketing-de-indicacao-para-negocios-digitais/">Marketing de indicação para negócios digitais</a>“, você conseguirá ter uma taxa de churn bem próxima de zero.
+Felizmente se você ler e aplicar os ensinamentos contidos nos artigos “<a href="/retencao-de-clientes-por-que-devemos-trabalhar-com-isso">Retenção de Clientes: por que devemos trabalhar com isso?</a>” e “<a href="/marketing-de-indicacao-para-negocios-digitais">Marketing de indicação para negócios digitais</a>“, você conseguirá ter uma taxa de churn bem próxima de zero.
 
 <strong>Comissões:</strong>
 Todos que participam da venda devem ser comissionados. Por experiência própria, costumo remunerar o time de marketing (0,5% a 1%), de vendas (4% a 8%) e os gestores comerciais (2% a 3%).
@@ -884,7 +884,7 @@ Fiz um webinar falando sobre este assunto, se quiser assistir para ver <a href=
 
 Espero que refine seus números, ajuste seus preços, afie o facão e faça excelentes negócios.
 
-E se ficou com alguma dúvida, converse com um dos nossos <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Nova_economia_topo">especialistas Evolutto</a>, eles estão prontos para te ajudar nessa jornada em direção ao novo, disrruptivo e ultra lucrativo!
+E se ficou com alguma dúvida, converse com um dos nossos <a href="https://www.evolutto.com/#cta">especialistas Evolutto</a>, eles estão prontos para te ajudar nessa jornada em direção ao novo, disrruptivo e ultra lucrativo!
 
 </div>
 </div>
@@ -893,7 +893,7 @@ E se ficou com alguma dúvida, converse com um dos nossos <a href="https://4835
 </div>
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
-<div class="wpb_wrapper"><a href="https://4835301274e2609ad925a.admin.hardypress.com/download-diagnostico/?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_Cobrar_Meio"><img class="alignnone size-large wp-image-118057" src="/wp-content/uploads/2023/06/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min.jpg.pagespeed.ic_.kbcn74CPyR-1024x495.jpeg" alt="" width="840" height="406" /></a></div>
+<div class="wpb_wrapper"></div>
 </div>
 </div>
 </div>

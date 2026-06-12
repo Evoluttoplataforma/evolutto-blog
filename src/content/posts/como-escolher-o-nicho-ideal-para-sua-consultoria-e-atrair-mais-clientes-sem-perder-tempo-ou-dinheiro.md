@@ -86,7 +86,7 @@ Escolher o nicho certo e validar a demanda do mercado são passos essenciais par
 
 Lembre-se: o nicho ideal é aquele que combina sua expertise com as necessidades do mercado. Teste, ajuste e refine sua oferta constantemente para maximizar seu impacto.
 
-Dê o próximo passo com o <strong>Evolutto</strong>, ajudamos consultores a transformar seus negócios em modelos escaláveis e altamente rentáveis. <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/">Entre em contato</a> para saber mais sobre nossas soluções!
+Dê o próximo passo com o <strong>Evolutto</strong>, ajudamos consultores a transformar seus negócios em modelos escaláveis e altamente rentáveis. <a href="https://www.evolutto.com/#cta">Entre em contato</a> para saber mais sobre nossas soluções!
 <h2>Perguntas Frequentes sobre Nicho e Demanda de Mercado</h2>
 <ol>
  	<li><strong>Como saber se meu nicho tem demanda suficiente?</strong>

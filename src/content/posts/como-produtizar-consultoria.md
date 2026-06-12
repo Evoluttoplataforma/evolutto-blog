@@ -15,7 +15,7 @@ cover: "/wp-content/uploads/2023/06/xkit-produtizacao-servico-evolutto-min.jpg.p
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
 
-Em tempos frenéticos de <a href="https://4835301274e2609ad925a.admin.hardypress.com/disrupcao/o-que-e-a-nova-economia/" target="_blank" rel="noopener">nova economia</a>, crescimento exponencial, morte e nascimento de cargos e funções, chegou a vez do bom e velho método de consultoria passar pela disrupção.  Atualmente, o que mais se discute sobre o assunto não é a forma de atender os clientes, mas como produtizar os serviços, como produtizar consultoria, levando em consideração que sempre há uma boa dose de personalização em cada consultoria.
+Em tempos frenéticos de <a href="/o-que-e-a-nova-economia" target="_blank" rel="noopener">nova economia</a>, crescimento exponencial, morte e nascimento de cargos e funções, chegou a vez do bom e velho método de consultoria passar pela disrupção.  Atualmente, o que mais se discute sobre o assunto não é a forma de atender os clientes, mas como produtizar os serviços, como produtizar consultoria, levando em consideração que sempre há uma boa dose de personalização em cada consultoria.
 
 Empurradas, principalmente pelos consumidores deste tipo de serviço, as consultorias estão remodelando seus negócios para permitir que seus clientes consigam ter mais controle, profundidade nos trabalhos e menos intempéries causadas pelos gargalos do modelo tradicional.
 
@@ -54,7 +54,7 @@ O ponto é que os testes nunca irão performar com os piores produtos. Para come
 
 Fiz uma planilha onde sugiro um cálculo simples para descobrir qual produto deve ter atenção primeiro, para acessar é só clicar na imagem abaixo.
 
-<span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;"><a href="https://blog.evolutto.com?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_produtizar_consultoria"><img class="alignnone size-large wp-image-118037" src="/wp-content/uploads/2023/06/xkit-produtizacao-servico-evolutto-min.jpg.pagespeed.ic_.bOLRtw7oeo-1024x495.jpg" alt="" width="840" height="406" /></a></span>
+<span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;"></span>
 
 <span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;">Outra coisa muito importante é: na hora de produtizar o serviço escolhido é essencial já ter definido de forma clara o método que você usa para conduzir os seus clientes para a transformação prometida.</span>
 
@@ -198,7 +198,7 @@ A estrutura final de seu produto será composta por Fases, Etapas, Atividades e 
 </div>
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
-<div class="wpb_wrapper"><a href="https://blog.evolutto.com?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Como_produtizar_consultoria"><img class="alignnone size-large wp-image-118037" src="/wp-content/uploads/2023/06/xkit-produtizacao-servico-evolutto-min.jpg.pagespeed.ic_.bOLRtw7oeo-1024x495.jpg" alt="" width="840" height="406" /></a></div>
+<div class="wpb_wrapper"></div>
 </div>
 </div>
 </div>

@@ -12,7 +12,7 @@ cover: "/wp-content/uploads/2023/06/x06_imagem-consultoria_Prancheta-1.jpg.pages
 
 Conforme vamos adquirindo experiência, podemos enxergar armadilhas mentais que antes não enxergávamos. Armadilhas que limitam o crescimento e consequentemente qualquer negócio.
 
-Vamos te mostrar os principais argumentos, ou melhor, crenças errôneas que podem aparecer na cabeça de um consultor quando ele pensa em experimentar outros modelos de negócio, como a <a href="https://4835301274e2609ad925a.admin.hardypress.com/digitalizacao/quais-as-vantagens-da-consultoria-online/" target="_blank" rel="noopener">consultoria online</a> ou <a href="https://4835301274e2609ad925a.admin.hardypress.com/blog/consultoria-hibrida/" target="_blank" rel="noopener">consultoria híbrida</a>.
+Vamos te mostrar os principais argumentos, ou melhor, crenças errôneas que podem aparecer na cabeça de um consultor quando ele pensa em experimentar outros modelos de negócio, como a <a href="/quais-as-vantagens-da-consultoria-online" target="_blank" rel="noopener">consultoria online</a> ou <a href="/consultoria-hibrida-case-implantta-consultoria" target="_blank" rel="noopener">consultoria híbrida</a>.
 <h2>Conheça 4 armadilhas mentais</h2>
 <h3><strong>1. “A minha consultoria é diferente da sua. A minha é altamente customizada, o meu cliente não consegue seguir um roteiro.”</strong></h3>
 Toda consultoria <strong>deve</strong> ser customizada, afinal toda consultoria começa com um diagnóstico, não é mesmo? Toda vez que você tiver qualquer tipo de dúvida, crença que limite a sua atitude para permitir ou agir para que seu negócio escale, se faça essas perguntas:
@@ -27,7 +27,7 @@ Até 10 anos atrás a idade era um fator crítico, hoje já não é mais! Seu c
 <h4>Perguntas para afastar as armadilhas mentais</h4>
 </section><section class="push--ends">
 <div class="formatted_content">
-<h3><strong><a href="https://www.youtube.com/watch?v=trR8sQiL898"><img class="aligncenter size-full wp-image-118113" src="/wp-content/uploads/2023/06/x06_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.5vXmXzODBY.webp" alt="" width="601" height="310" /></a>2. Vender por pacote de horas ou de dias</strong></h3>
+<h3><strong>2. Vender por pacote de horas ou de dias</strong></h3>
 Pense: quantos clientes cada consultor seu atende? Em geral, o consultor atende presencialmente de 3 a 5 clientes no máximo. Com certeza seu negócio tem muitas fragilidades, pois depende <strong>muito</strong> de <strong>poucos clientes</strong>!
 
 No entanto, se você nos acompanha, já sabe que a consultoria boa é aquela que está disponível quando o cliente precisa. Nós te garantimos que utilizando a tecnologia, um consultor consegue vender a consultoria com um preço fixo!
@@ -36,7 +36,7 @@ Você sente medo de perder o cliente, pois pensa que ele conseguirá seguir sozi
 <h3><strong>4. Deixar listas intermináveis de tarefas para o cliente</strong></h3>
 Pense em seu cliente ao fim de um dia de consultoria com uma lista imensa de tarefas. Desanimador, não é? O melhor é delegar para o cliente <strong>somente</strong> o que não podemos fazer por ele.
 <h2>Como eliminar as armadilhas mentais</h2>
-Um consultor tem total capacidade de <a href="https://4835301274e2609ad925a.admin.hardypress.com/blog/#escala" target="_blank" rel="noopener">escalar sua consultoria</a>. Reflita sobre essas armadilhas mentais e elimine elas da sua mente!
+Um consultor tem total capacidade de <a href="/artigos" target="_blank" rel="noopener">escalar sua consultoria</a>. Reflita sobre essas armadilhas mentais e elimine elas da sua mente!
 <h3>Dicas para eliminar as armadilhas mentais:</h3>
 <strong>1. Perceba que o medo e a ansiedade são emoções bastante comuns e legítimas neste contexto:</strong> ou seja, o mundo está enfrentando um perigo invisível, mas real. Às vezes fatais. Temer esse perigo mostra que você está ampliando a realidade do problema e os riscos existentes.
 
@@ -48,7 +48,7 @@ Um consultor tem total capacidade de <a href="https://4835301274e2609ad925a.adm
 
 <strong>5. Dê Significado à Dificuldade:</strong> Encontrar significado em situações desafiadoras faz com que as pessoas apreciem mais o presente e a vida. Por outro lado, não prestar a devida atenção ao que está acontecendo hoje muitas vezes gera sofrimento psicológico.
 <h3>Conte com o apoio de especialistas</h3>
-Ainda não sabe como? <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/">Fale com um especialista</a> para entender como escalar a sua consultoria de acordo com base na sua situação e estrutura atual!
+Ainda não sabe como? <a href="https://www.evolutto.com/#cta">Fale com um especialista</a> para entender como escalar a sua consultoria de acordo com base na sua situação e estrutura atual!
 
 </div>
 </section>

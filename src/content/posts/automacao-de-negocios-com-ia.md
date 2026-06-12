@@ -82,6 +82,6 @@ E tudo isso é ancorado em tecnologia de ponta:
  	<li>Produtos com ticket 3x maior após digitalização</li>
 </ul>
 <h3><strong>A Hora de Acelerar é Agora</strong></h3>
-O futuro da consultoria é digital, escalável, lucrativo e inteligente. Com o Motor 2 do Evolutto, você não apenas cresce: você <strong>lidera a nova era</strong> da automação de negócios com IA. <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/">Descubra mais aqui!</a>
+O futuro da consultoria é digital, escalável, lucrativo e inteligente. Com o Motor 2 do Evolutto, você não apenas cresce: você <strong>lidera a nova era</strong> da automação de negócios com IA. <a href="https://www.evolutto.com/#cta">Descubra mais aqui!</a>
 
 <strong>Seja protagonista da revolução. Seja Evolutto.</strong>

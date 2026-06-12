@@ -16,7 +16,7 @@ Consultores de alta performance entenderam que estar ocupado não significa ser 
  	<li>Substituir presença física por <strong>disponibilidade estratégica</strong>.</li>
  	<li>Compreender que produtividade é resultado, e não presença.</li>
 </ul>
-Essa mudança de mentalidade é o primeiro passo para deixar de gerenciar tarefas e passar a gerenciar resultados. O consultor deixa de ser o executor principal e se torna o mentor da jornada. Leia mais sobre este modelo <a href="https://4835301274e2609ad925a.admin.hardypress.com/escala/consultoria-escalavel-guia-para-um-crescimento-sustentavel/">aqui</a>.
+Essa mudança de mentalidade é o primeiro passo para deixar de gerenciar tarefas e passar a gerenciar resultados. O consultor deixa de ser o executor principal e se torna o mentor da jornada. Leia mais sobre este modelo <a href="/consultoria-escalavel-guia-para-um-crescimento-sustentavel">aqui</a>.
 <div></div>
 <h3><strong>Da Execução Operacional à Digitalização Estratégica</strong></h3>
 A digitalização é o alicerce da consultoria moderna. Quando processos são estruturados digitalmente, cria-se um sistema de gestão replicável e escalável. Algumas práticas eficazes incluem:
@@ -45,7 +45,7 @@ Consultorias que se libertam das tarefas operacionais precisam de novos instrume
  	<li>OKRs que apontam a direção da transformação esperada</li>
  	<li>KPIs que revelam o impacto gerado e o valor entregue</li>
 </ul>
-Esses elementos garantem alinhamento com o cliente e eliminam microgestão. Descubra <a href="https://4835301274e2609ad925a.admin.hardypress.com/gestao/troque-5-ferramentas-pelo-evolutto-mais-eficiencia-para-consultorias-em-uma-unica-plataforma/">aqui</a> como centralizar essas informações em um só lugar.
+Esses elementos garantem alinhamento com o cliente e eliminam microgestão. Descubra <a href="/troque-5-ferramentas-pelo-evolutto-mais-eficiencia-para-consultorias-em-uma-unica-plataforma">aqui</a> como centralizar essas informações em um só lugar.
 
 &nbsp;
 <h3><strong>Resultado de uma Consultoria Escalável: Prosperidade, Lucro e Liberdade</strong></h3>

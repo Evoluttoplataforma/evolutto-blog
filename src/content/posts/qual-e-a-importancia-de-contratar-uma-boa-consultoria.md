@@ -20,4 +20,4 @@ Em resumo, as consultorias que possuem sua própria plataforma são as melhores 
 
 &nbsp;
 
-Para saber mais sobre a plataforma do Evolutto, <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente">entre em contato com a gente</a>.
+Para saber mais sobre a plataforma do Evolutto, <a href="https://www.evolutto.com/#cta">entre em contato com a gente</a>.

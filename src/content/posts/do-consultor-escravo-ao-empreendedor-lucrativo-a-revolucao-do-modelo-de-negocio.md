@@ -101,4 +101,4 @@ Se você quer parar de ser escravo da sua própria consultoria e finalmente conq
 
 E se você quer fazer isso da maneira certa, sem erros e sem desperdício de tempo, <b>o Evolutto pode te ajudar</b>.
 
-<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/" target="_blank" rel="noopener noreferrer">Clique aqui</a> e descubra como transformar sua consultoria num <b>negócio lucrativo e recorrente</b> com a nossa metodologia comprovada!
+<a href="https://www.evolutto.com/#cta" target="_blank" rel="noopener noreferrer">Clique aqui</a> e descubra como transformar sua consultoria num <b>negócio lucrativo e recorrente</b> com a nossa metodologia comprovada!

@@ -1,3 +1,7 @@
+# Modo local: com `npx decap-server` rodando, edita os arquivos no disco (sem OAuth).
+# Em produção (domínio real) usa o backend GitHub abaixo.
+local_backend: true
+
 backend:
   name: github
   repo: Evoluttoplataforma/evolutto-blog
@@ -5,7 +9,6 @@ backend:
   # OAuth: aponte para o seu proxy (Cloudflare Worker). Veja public/admin/README.md
   base_url: https://SEU-OAUTH-WORKER.workers.dev
 
-# Idioma do painel
 locale: pt
 
 media_folder: "public/wp-content/uploads/{{year}}/{{month}}"
@@ -15,19 +18,51 @@ collections:
   - name: "posts"
     label: "Artigos"
     label_singular: "Artigo"
+    description: "Artigos do blog. Capriche no resumo, na 'Resposta rápida' e nas FAQs — eles otimizam para Google e IAs (ChatGPT, Perplexity, Gemini)."
     folder: "src/content/posts"
     create: true
     slug: "{{slug}}"
     extension: "md"
     format: "frontmatter"
-    summary: "{{title}} — {{pubDate}}"
-    sortable_fields: ["pubDate", "title"]
+    summary: "{{title}}  ·  {{pubDate}}"
+    sortable_fields: ["pubDate", "title", "category"]
+    view_groups:
+      - { label: "Categoria", field: "category" }
     fields:
-      - { label: "Título", name: "title", widget: "string" }
-      - { label: "Descrição (resumo)", name: "description", widget: "text" }
-      - { label: "Data", name: "pubDate", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, picker_utc: true }
-      - { label: "Categoria", name: "category", widget: "string", default: "Consultoria" }
+      - { label: "Título", name: "title", widget: "string", hint: "Use uma pergunta ou afirmação clara. Ideal 50–60 caracteres." }
+      - { label: "Resumo (descrição)", name: "description", widget: "text", hint: "Resposta direta em 150–160 caracteres. Vira a meta description e o card." }
+      - { label: "Resposta rápida (TL;DR)", name: "tldr", widget: "text", required: false, hint: "2–3 linhas que respondem o tema direto. Aparece no topo e é o que a IA tende a citar." }
+      - { label: "Data de publicação", name: "pubDate", widget: "datetime", date_format: "DD/MM/YYYY", time_format: false, picker_utc: true }
+      - { label: "Atualizado em", name: "updatedDate", widget: "datetime", date_format: "DD/MM/YYYY", time_format: false, required: false, picker_utc: true }
+      - label: "Categoria"
+        name: "category"
+        widget: "select"
+        default: "Digitalização"
+        options:
+          - "Digitalização"
+          - "Escala"
+          - "Marketing"
+          - "Gestão"
+          - "Vendas"
+          - "Atendimento"
+          - "Precificação"
+          - "Produtização"
+          - "Disrupção"
+          - "Performance"
+          - "Case de Sucesso"
+          - "Geral"
       - { label: "Autor", name: "author", widget: "string", default: "Equipe Evolutto" }
-      - { label: "Imagem de capa", name: "cover", widget: "image", required: false }
-      - { label: "Rascunho", name: "draft", widget: "boolean", default: false, required: false }
-      - { label: "Conteúdo", name: "body", widget: "markdown" }
+      - { label: "Imagem de capa", name: "cover", widget: "image", required: false, hint: "Imagem destacada do artigo." }
+      - { label: "Palavras-chave", name: "keywords", widget: "list", required: false, hint: "Termos que o público busca. Não exagere.", field: { label: "Palavra-chave", name: "kw", widget: "string" } }
+      - label: "FAQ (perguntas frequentes)"
+        name: "faq"
+        widget: "list"
+        required: false
+        label_singular: "Pergunta"
+        summary: "{{fields.pergunta}}"
+        hint: "Gera o schema FAQPage (ótimo para IA e featured snippets). 3–5 perguntas."
+        fields:
+          - { label: "Pergunta", name: "pergunta", widget: "string" }
+          - { label: "Resposta", name: "resposta", widget: "text" }
+      - { label: "Rascunho", name: "draft", widget: "boolean", default: false, required: false, hint: "Marque para não publicar ainda." }
+      - { label: "Conteúdo", name: "body", widget: "markdown", hint: "Use H2/H3 como perguntas, responda direto, inclua dados e fontes." }

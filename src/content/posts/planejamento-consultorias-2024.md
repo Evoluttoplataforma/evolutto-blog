@@ -26,7 +26,7 @@ https://www.youtube.com/watch?v=cqtYEogaw8E
 
 <b>Consultorias Individuais:</b><span style="font-weight: 400;"> Inicie a jornada com estratégias escaláveis e sustentáveis.</span>
 <h3><span style="font-weight: 400;">Ativando o Segundo Motor</span></h3>
-<span style="font-weight: 400;"><a href="https://4835301274e2609ad925a.admin.hardypress.com/digitalizacao/como-produtizar-consultoria/">Para ativar o seu Segundo Motor</a>, pense o seguinte, o primeiro motor representa o que você já possui e o que te trouxe até aqui. Já o segundo motor, simboliza um crescimento sustentável a partir de novas estratégias, inovações e abordagens que impulsionarão a sua empresa daqui para frente, ou seja, as abordagens que devem ser levadas em consideração para o planejamento estratégico de 2024, sendo elas:</span>
+<span style="font-weight: 400;"><a href="/como-produtizar-consultoria">Para ativar o seu Segundo Motor</a>, pense o seguinte, o primeiro motor representa o que você já possui e o que te trouxe até aqui. Já o segundo motor, simboliza um crescimento sustentável a partir de novas estratégias, inovações e abordagens que impulsionarão a sua empresa daqui para frente, ou seja, as abordagens que devem ser levadas em consideração para o planejamento estratégico de 2024, sendo elas:</span>
 
 <b>Equilíbrio entre Velho e Novo:</b><span style="font-weight: 400;"> Combine estratégias tradicionais com inovações para um crescimento equilibrado.</span>
 
@@ -36,6 +36,5 @@ https://www.youtube.com/watch?v=cqtYEogaw8E
 
 <span style="font-weight: 400;">Hoje em dia, as empresas que se adaptarem rapidamente, aprendendo com suas experiências e integrando novas tecnologias e processos, estarão bem posicionadas para aproveitar as oportunidades que este ano oferece. É essencial manter um olhar atento sobre as tendências emergentes, estar pronto para a inovação e, mais importante, entender profundamente onde sua empresa se encaixa no espectro de crescimento.</span>
 
-<span style="font-weight: 400;">Este é um ano não apenas para a adaptação, mas para a redefinição e liderança das consultorias. Com o planejamento estratégico certo, você pode não só se adaptar a este novo cenário, mas também prosperar e alcançar novos patamares de sucesso. Quer escalar a sua consultoria? <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/">Fale com a gente!</a></span>
+<span style="font-weight: 400;">Este é um ano não apenas para a adaptação, mas para a redefinição e liderança das consultorias. Com o planejamento estratégico certo, você pode não só se adaptar a este novo cenário, mas também prosperar e alcançar novos patamares de sucesso. Quer escalar a sua consultoria? <a href="https://www.evolutto.com/#cta">Fale com a gente!</a></span>
 
-<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/"><img class="wp-image-132713 aligncenter" src="/wp-content/uploads/2024/01/Quer-escalar-a-sua-Consultoria-1-300x47.png" alt="" width="600" height="94" /></a>

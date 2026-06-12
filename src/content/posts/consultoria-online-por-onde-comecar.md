@@ -41,8 +41,6 @@ cover: "/wp-content/uploads/2023/06/xebook-escalar-consultoria-evolutto-min.jpg.
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
 
-<a href="https://materiais.evolutto.com/https://evolutto.com?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Por_Onde_Comecar_Topo"><img class="alignnone size-large wp-image-118027" src="/wp-content/uploads/2023/06/xebook-escalar-consultoria-evolutto-min.jpg.pagespeed.ic_.XAZNQo77tB-1024x495.webp" alt="" width="840" height="406" /></a>
-
 Você gostaria de escalar e expandir sua empresa de consultoria?
 
 Se sua resposta foi sim, então você deve se preparar com o equipamento adequado.
@@ -65,7 +63,7 @@ Uma plataforma de consultoria online com todas aquelas ferramentas citadas ali e
 
 Ou seja, uma única ferramenta para gerenciar projetos, compromissos, comunicar com seus clientes, transferir conhecimento e receber pagamentos.
 
-Você consegue entregar consultoria para seus clientes em qualquer parte do mundo de forma online ou apostar na <a href="https://4835301274e2609ad925a.admin.hardypress.com/digitalizacao/consultoria-online-e-hibrida-quais-as-diferencas/" target="_blank" rel="noopener">consultoria híbrida</a>.
+Você consegue entregar consultoria para seus clientes em qualquer parte do mundo de forma online ou apostar na <a href="/consultoria-online-e-hibrida-quais-as-diferencas" target="_blank" rel="noopener">consultoria híbrida</a>.
 
 E é por isso que escrevo esse artigo. Para te dar uma visão mais detalhada de como devem ser essas plataformas de consultoria online all in one.
 
@@ -255,7 +253,7 @@ Responda o diagnóstico abaixo para que um especialista te retorne.
 </div>
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
-<div class="wpb_wrapper"><a href="https://materiais.evolutto.com/diagnostico?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Por_Onde_Comecar_Topo"><img class="alignnone size-large wp-image-118057" src="/wp-content/uploads/2023/06/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min.jpg.pagespeed.ic_.kbcn74CPyR-1024x495.jpeg" alt="" width="840" height="406" /></a></div>
+<div class="wpb_wrapper"></div>
 </div>
 </div>
 </div>

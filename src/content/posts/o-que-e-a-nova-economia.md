@@ -88,7 +88,7 @@ Sob esse mesmo ponto de vista, posso falar? Tudo isso é muito pouco perto do qu
 <div class="img-with-aniamtion-wrap center" data-max-width="100%" data-max-width-mobile="default" data-shadow="none" data-animation="none">
 <div class="inner">
 <div class="hover-wrap">
-<div class="hover-wrap-inner"><a class="center" href="https://4835301274e2609ad925a.admin.hardypress.com/ebook-6ds-crescimento-exponencial/?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Nova_Economia_Topo" target="_self" rel="noopener"><img class="img-with-animation skip-lazy " src="https://evolutto.com" sizes="(max-width: 1300px) 100vw, 1300px" srcset="https://evolutto.com 1300w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2020/02/xcaracteristicas-servicos-exponenciais-ebook-min-300x145.jpg.pagespeed.ic.vS_0hCMI7a.webp 300w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2020/02/xcaracteristicas-servicos-exponenciais-ebook-min-1024x495.jpg.pagespeed.ic.TY4zzBfWMg.webp 1024w, https://4835301274e2609ad925a.admin.hardypress.com/wp-content/uploads/2020/02/xcaracteristicas-servicos-exponenciais-ebook-min-768x371.jpg.pagespeed.ic.Hda_W-FUWS.webp 768w" alt="caracteristicas-servicos-exponenciais-ebook" width="1300" height="628" data-delay="0" data-animation="none" data-pagespeed-url-hash="1696200802" /></a></div>
+<div class="hover-wrap-inner"></div>
 </div>
 </div>
 </div>
@@ -142,7 +142,7 @@ Dá uma olhada nesse post sobre <a href="http://www.ideafixa.com/oldbutgold/gra
 <div class="wpb_wrapper">
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
-<h3><strong><a href="https://4835301274e2609ad925a.admin.hardypress.com/ebook-6ds-crescimento-exponencial/?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Nova_Economia_Topo"><img class="alignnone size-large wp-image-118027" src="/wp-content/uploads/2023/06/xebook-escalar-consultoria-evolutto-min.jpg.pagespeed.ic_.XAZNQo77tB-1024x495.webp" alt="" width="840" height="406" /></a></strong></h3>
+<h3><strong></strong></h3>
 <h3><strong>Negócio social</strong></h3>
 Os negócios sociais também podem ser conhecidos como negócios de impacto.
 
@@ -162,7 +162,7 @@ Pensando assim, aqui se encontra a sua consultoria.
 
 Se ela ainda está no modelo tradicional, faça a reflexão: será que estou extraindo o máximo do meu serviço?
 
-Se a resposta para essa pergunta foi não, sugiro que você leia sobre o <a href="https://4835301274e2609ad925a.admin.hardypress.com/escala/como-escalar-sua-empresa-de-consultoria/">passo a passo para escalar uma empresa de consultoria</a>
+Se a resposta para essa pergunta foi não, sugiro que você leia sobre o <a href="/como-escalar-sua-empresa-de-consultoria">passo a passo para escalar uma empresa de consultoria</a>
 <h3><strong>Negócio inovador</strong></h3>
 Os negócios inovadores são corporativos. O que quer dizer?
 
@@ -198,7 +198,7 @@ E sabe como é o novo?
 
 Se você duvida que a sua consultoria consegue ser tecnológica, flexível e prática, sugiro que você pense de novo, e de novo, e de novo em como você pode estar presente e acessível na nova economia.
 
-Se ficou com alguma dúvida, converse com um dos nossos <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente?utm_source=Blog&amp;utm_medium=Banner&amp;utm_campaign=Nova_economia_topo">especialistas Evolutto</a>, eles estão prontos para te ajudar nessa jornada em direção ao novo!
+Se ficou com alguma dúvida, converse com um dos nossos <a href="https://www.evolutto.com/#cta">especialistas Evolutto</a>, eles estão prontos para te ajudar nessa jornada em direção ao novo!
 
 </div>
 </div>

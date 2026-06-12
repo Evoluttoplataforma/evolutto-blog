@@ -49,7 +49,7 @@ author: "Equipe Evolutto"
 <ul>
  	<li style="font-weight: 400;" aria-level="1"><a href="https://lovable.dev/"><b>Lovable.dev</b></a><span style="font-weight: 400;"> – Criação de aplicações por comando de texto</span>&nbsp;</li>
  	<li style="font-weight: 400;" aria-level="1"><a href="https://miniorbit.templum.com.br/"><b>MiniOrbit</b></a><span style="font-weight: 400;"> – Aplicativo de planejamento estratégico com IA</span>&nbsp;</li>
- 	<li style="font-weight: 400;" aria-level="1"><a href="https://4835301274e2609ad925a.admin.hardypress.com/"><b>Evolutto</b></a><span style="font-weight: 400;"> – Plataforma para estruturar jornadas de consultoria digital</span>&nbsp;</li>
+ 	<li style="font-weight: 400;" aria-level="1"><a href="https://www.evolutto.com"><b>Evolutto</b></a><span style="font-weight: 400;"> – Plataforma para estruturar jornadas de consultoria digital</span>&nbsp;</li>
 </ul>
 <span style="font-weight: 400;">Essas soluções permitem que o consultor transforme </span><b>sua expertise em produto digital</b><span style="font-weight: 400;">, com pouco ou nenhum código, mantendo o conhecimento sob controle.</span>
 <h3><b>IA como aliada, não ameaça</b></h3>

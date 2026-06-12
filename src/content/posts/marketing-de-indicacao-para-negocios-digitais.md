@@ -75,7 +75,7 @@ Se você olhar esse funil aqui em cima, que é chamado de funil pirata, dá para
 
 Além de trazer pessoas novas para o funil dos vendedores, o marketing de indicação pode caminhar de mãos dadas com o marketing de relacionamento.
 
-Afinal, pode ser uma etapa das suas ações de <a href="https://4835301274e2609ad925a.admin.hardypress.com/escala/retencao-de-clientes-por-que-devemos-trabalhar-com-isso/" target="_blank" rel="noopener">retenção de clientes</a>.
+Afinal, pode ser uma etapa das suas ações de <a href="/retencao-de-clientes-por-que-devemos-trabalhar-com-isso" target="_blank" rel="noopener">retenção de clientes</a>.
 
 Como assim?
 
@@ -119,7 +119,7 @@ Outra forma é a criação de um programa de indicação.
 
 Além de você trabalhar a fidelização e a satisfação dos seus clientes, eles também indicam outras pessoas para fazerem parte da comunidade.
 
-Aqui no Evolutto a gente tem o “<a href="https://4835301274e2609ad925a.admin.hardypress.com/indicacao" target="_blank" rel="noopener">Evolutto Digital Partners</a>”, onde nossos clientes vão ganhando benefícios a cada nível conquistado.
+Aqui no Evolutto a gente tem o “<a href="https://www.evolutto.com/indicacao" target="_blank" rel="noopener">Evolutto Digital Partners</a>”, onde nossos clientes vão ganhando benefícios a cada nível conquistado.
 <h2>Quais os benefícios do marketing de indicação?</h2>
 <h3>Aumento das vendas</h3>
 O primeiro que vamos citar é o mais óbvio: o aumento das vendas.
@@ -140,7 +140,7 @@ Tanto sob o viés de retenção dos clientes que estão participando, uma vez qu
 
 Quando você foca em trazer pessoas novas para sua base de contatos, você tem um custo de aquisição para esse eventual cliente. Quando você recebe uma indicação esse custo é bem menor.
 
-Inclusive, fiz um texto outro dia sobre <a href="https://4835301274e2609ad925a.admin.hardypress.com/gestao/diminuir-os-custos-de-consultoria-confira-os-4-primeiros-passos/" target="_blank" rel="noopener">reduzir os custos da sua consultoria</a>. Dá uma olhada.
+Inclusive, fiz um texto outro dia sobre <a href="/diminuir-os-custos-de-consultoria-confira-os-4-primeiros-passos" target="_blank" rel="noopener">reduzir os custos da sua consultoria</a>. Dá uma olhada.
 
 Legal, né?
 
@@ -167,7 +167,7 @@ A empresa inteira precisar estar em sintonia nessas ações.
 <div class="row_col_wrap_12 col span_12 dark left">
 <div class="vc_col-sm-2 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone " data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0">
 <div class="vc_column-inner">
-<div class="wpb_wrapper"><img class="alignnone size-large wp-image-118060" src="/wp-content/uploads/2023/06/xcaracteristicas-servicos-exponenciais-ebook-min.jpg.pagespeed.ic_.wELOwTN2I0-1024x495.webp" alt="" width="840" height="406" /></div>
+<div class="wpb_wrapper"></div>
 </div>
 </div>
 </div>

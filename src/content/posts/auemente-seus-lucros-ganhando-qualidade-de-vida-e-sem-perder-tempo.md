@@ -70,4 +70,4 @@ Adotar uma estratégia de precificação baseada em transformação e investir e
 
 Ao abandonar o modelo de venda de horas e explorar o potencial da tecnologia, você estará preparado para enfrentar os desafios e aproveitar as oportunidades do mercado de consultoria do futuro.
 
-Quer saber como transformar sua consultoria em uma máquina de resultados? Conheça o Evolutto e descubra como escalar seu negócio sem perder qualidade ou tempo. <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente">Clique aqui</a> para começar!
+Quer saber como transformar sua consultoria em uma máquina de resultados? Conheça o Evolutto e descubra como escalar seu negócio sem perder qualidade ou tempo. <a href="https://www.evolutto.com/#cta">Clique aqui</a> para começar!

@@ -21,4 +21,4 @@ Porém, com avanço da tecnologia surgiram novas formas de se aplicar as mesmas 
 
 Em termos de modelo de negócio, somente assim a consultoria tradicional poderá iniciar sua jornada de digitalização para enfrentar os desafios atuais, mantendo a mesma estrutura de pessoas e aumentando seus resultados com muito mais eficiência!
 
-<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente">Entre em contato com um de nossos especialistas do Evolutto</a>.
+<a href="https://www.evolutto.com/#cta">Entre em contato com um de nossos especialistas do Evolutto</a>.

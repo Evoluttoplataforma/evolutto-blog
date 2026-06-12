@@ -85,4 +85,4 @@ Temos um gráfico onde colocamos os prazos de implantação da nossa ferramenta:
 
 Se você possui um gestor de projetos que possa se dedicar integralmente para a implantação do Evolutto, o prazo pode ser reduzido consideravelmente – temos clientes que implantaram em 2 meses.
 
-Quer saber mais sobre como escalar e <a href="https://4835301274e2609ad925a.admin.hardypress.com/digitalizacao/como-a-weagle-consultoria-superou-em-mais-de-1000-seu-faturamento-utilizando-a-solucao-do-evolutto/">aumentar o seu faturamento</a>? <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente">Clique aqui</a> para falar com nossos especialistas.
+Quer saber mais sobre como escalar e <a href="/como-a-weagle-consultoria-superou-em-mais-de-1000-seu-faturamento-utilizando-a-solucao-do-evolutto">aumentar o seu faturamento</a>? <a href="https://www.evolutto.com/#cta">Clique aqui</a> para falar com nossos especialistas.

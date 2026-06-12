@@ -99,4 +99,4 @@ O posicionamento estratégico não é uma ação pontual, mas um processo contí
 
 No Evolutto, acreditamos que o futuro pertence às marcas que dominam o modelo de consultoria do amanhã, oferecendo mais do que serviços: vendendo transformação. Está pronto para começar sua jornada?
 
-<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente">Clique aqui</a> e descubra como o Evolutto pode ajudar sua empresa a criar um posicionamento estratégico poderoso e escalável.
+<a href="https://www.evolutto.com/#cta">Clique aqui</a> e descubra como o Evolutto pode ajudar sua empresa a criar um posicionamento estratégico poderoso e escalável.

@@ -48,4 +48,4 @@ author: "Equipe Evolutto"
 <h3><b>Conclusão</b></h3>
 <span style="font-weight: 400;">A inteligência artificial está ao alcance de qualquer consultor que queira escalar, inovar e lucrar mais. O Evolutto está preparado para apoiar quem quer dar esse próximo passo.</span>
 
-<span style="font-weight: 400;">Se você ainda está preso a planilhas e entrega manual, agora é o momento de virar a chave. <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/?utm_source=instagram&amp;utm_medium=linkbio&amp;fbclid=PAZXh0bgNhZW0CMTEAAack0MRnXCHPUpabt7tPbbiLJpnSW-kuaOez4nf3zX3Nit_ou80UDfXKOCOvFA_aem_uityeHSfEw96fyoB9SOQ0A">Busque apoio especializado e comece a usar IA de forma estratégica na sua consultoria.</a></span>
+<span style="font-weight: 400;">Se você ainda está preso a planilhas e entrega manual, agora é o momento de virar a chave. <a href="https://www.evolutto.com/#cta">Busque apoio especializado e comece a usar IA de forma estratégica na sua consultoria.</a></span>

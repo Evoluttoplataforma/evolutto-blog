@@ -8,7 +8,7 @@ author: "Equipe Evolutto"
 
 <span style="font-weight: 400;">Você, consultor, já se sentiu travado na hora de prospectar, com medo de parecer forçado ou invasivo? Em um mercado onde o conhecimento se tornou commodity, a luta para se diferenciar e atrair os clientes certos é real e desgastante. Muitos consultores brilhantes falham não por falta de competência, mas por não dominarem a arte da aquisição.</span>
 
-<span style="font-weight: 400;">A boa notícia é que existe um caminho. Neste guia completo, vamos desvendar os segredos por trás da </span><a href="https://4835301274e2609ad925a.admin.hardypress.com/marketing/aquisicao-de-clientes-na-consultoria/"><b>aquisição de clientes para consultoria</b></a><span style="font-weight: 400;"> em escala, mostrando como gerar milhões em faturamento de forma consistente e autêntica.</span>
+<span style="font-weight: 400;">A boa notícia é que existe um caminho. Neste guia completo, vamos desvendar os segredos por trás da </span><a href="/aquisicao-de-clientes-na-consultoria"><b>aquisição de clientes para consultoria</b></a><span style="font-weight: 400;"> em escala, mostrando como gerar milhões em faturamento de forma consistente e autêntica.</span>
 <h2><span style="font-weight: 400;">1. Prospecção Natural: Como Vender sem Parecer que Está Vendendo?</span></h2>
 <span style="font-weight: 400;">A pergunta de ouro de muitos consultores é: "Como posso prospectar sem ser chato ou parecer desesperado?". A resposta é mais simples do que parece: </span><b>a sua intenção deve ser ajudar, não vender</b><span style="font-weight: 400;">.</span>
 
@@ -24,7 +24,7 @@ author: "Equipe Evolutto"
  	<li style="font-weight: 400;" aria-level="1"><b>Inbound Marketing:</b><span style="font-weight: 400;"> Focado em atrair clientes através de conteúdo de valor. Geralmente, o ciclo de vendas é um pouco mais longo (em nossa experiência, cerca de 30-35 dias), pois o lead precisa ser nutrido. No entanto, permite gerar um volume maior de oportunidades quando bem executado.</span></li>
  	<li style="font-weight: 400;" aria-level="1"><b>Outbound Marketing (Prospecção Ativa):</b><span style="font-weight: 400;"> Focado na "caça" estratégica de clientes ideais. Quando feito com base em relacionamentos e indicações, pode ter um ciclo de vendas muito mais curto (entre 4 a 17 dias). É uma estratégia de alta precisão.</span></li>
 </ul>
-<a href="https://4835301274e2609ad925a.admin.hardypress.com/vendas/marketing-e-vendas-para-consultoria/"><b>O ideal é combinar as duas estratégias.</b></a><span style="font-weight: 400;"> Comece dominando aquela que melhor se alinha ao seu perfil e, gradualmente, construa o segundo motor para não depender de uma única fonte de clientes.</span>
+<a href="/marketing-e-vendas-para-consultoria"><b>O ideal é combinar as duas estratégias.</b></a><span style="font-weight: 400;"> Comece dominando aquela que melhor se alinha ao seu perfil e, gradualmente, construa o segundo motor para não depender de uma única fonte de clientes.</span>
 <h2><span style="font-weight: 400;">3. O Segredo para Vender em um Mercado Competitivo: Autoridade</span></h2>
 <span style="font-weight: 400;">Se o conhecimento é commodity, o que realmente vende consultoria? A resposta é uma combinação de duas palavras: </span><b>autoridade e confiança</b><span style="font-weight: 400;">.</span>
 
@@ -47,7 +47,7 @@ author: "Equipe Evolutto"
  	<li style="font-weight: 400;" aria-level="1"><b>Domínio de Técnicas Comportamentais:</b><span style="font-weight: 400;"> Entenda de pessoas. Aprenda sobre rapport, PNL e leitura de perfis comportamentais para criar conexões mais profundas.</span></li>
 </ol>
 <h2><span style="font-weight: 400;">5. A Cova dos Consultores Analógicos e Como Desviar Dela</span></h2>
-<span style="font-weight: 400;">A verdade é dura, mas precisa ser dita: </span><b>a cova dos consultores analógicos já foi cavada pela <a href="https://4835301274e2609ad925a.admin.hardypress.com/geral/a-inteligencia-artificial-como-chave-para-a-produtividade-na-consultoria/">Inteligência Artificial</a></b><span style="font-weight: 400;">. Aqueles que insistem em vender apenas horas e não conseguem escalar sua aquisição e entrega estão com os dias contados.</span>
+<span style="font-weight: 400;">A verdade é dura, mas precisa ser dita: </span><b>a cova dos consultores analógicos já foi cavada pela <a href="/a-inteligencia-artificial-como-chave-para-a-produtividade-na-consultoria">Inteligência Artificial</a></b><span style="font-weight: 400;">. Aqueles que insistem em vender apenas horas e não conseguem escalar sua aquisição e entrega estão com os dias contados.</span>
 
 <span style="font-weight: 400;">A boa notícia é que você tem uma escolha. Ao aplicar essas estratégias, você não apenas desvia dessa cova, mas se posiciona na vanguarda do mercado, construindo um negócio de consultoria verdadeiramente próspero, lucrativo e que te proporciona liberdade.</span>
 <h2><span style="font-weight: 400;">Próximo Passo para Escalar sua Consultoria</span></h2>

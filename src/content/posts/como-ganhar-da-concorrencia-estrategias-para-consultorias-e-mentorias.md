@@ -11,7 +11,7 @@ cover: "/wp-content/uploads/2024/06/Descubra-Quanto-Cobrar-Por-Sua-Consultoria-3
 <h2><b>Compreendendo a Concorrência no Mercado de Consultoria</b></h2>
 <span style="font-weight: 400;">Atualmente, o mercado de consultoria está mais competitivo do que nunca. Com a digitalização e a globalização, os clientes têm acesso a uma infinidade de opções e, para se destacar, é necessário oferecer algo realmente diferenciado. A questão é: como fazer isso?</span>
 
-<span style="font-weight: 400;">Muitos consultores ainda seguem paradigmas ultrapassados que acabam limitando seu crescimento. Vamos começar identificando e quebrando alguns desses <a href="https://4835301274e2609ad925a.admin.hardypress.com/disrupcao/os-3-paradigmas-que-impedem-o-consultor-de-crescer-exponencialmente/">paradigmas:</a></span>
+<span style="font-weight: 400;">Muitos consultores ainda seguem paradigmas ultrapassados que acabam limitando seu crescimento. Vamos começar identificando e quebrando alguns desses <a href="/os-3-paradigmas-que-impedem-o-consultor-de-crescer-exponencialmente">paradigmas:</a></span>
 <ol>
  	<li style="font-weight: 400;" aria-level="1"><b>Proteger o Conhecimento:</b><span style="font-weight: 400;"> Compartilhar conhecimento pode parecer contraintuitivo, mas é exatamente o que cria autoridade e atrai mais clientes. Lembre-se quanto mais conhecimento você mostrar aos seus clientes e para o mercado, mais autoridade você conquista. Ou seja, quanto mais reconhecido por determinado assunto você for, mais procurado você será e, consequentemente, mais negócios você vai conseguir fechar​​.</span></li>
  	<li style="font-weight: 400;" aria-level="1"><b>Vender por Pacote de Horas: </b><span style="font-weight: 400;">Este modelo limita seu potencial de escala. Em vez disso, considere a consultoria por projeto ou resultado, onde o foco está na transformação e não no tempo. Utilizando a tecnologia como aliada é possível vender consultoria com preço fechado. Isso mesmo, preço fixo, dando acesso ilimitado ao meu time de consultores​​.</span></li>
@@ -25,11 +25,11 @@ cover: "/wp-content/uploads/2024/06/Descubra-Quanto-Cobrar-Por-Sua-Consultoria-3
 <span style="font-weight: 400;">Independente de qual seja a sua escolha, diferencie-se destacando o que você faz melhor do que ninguém, o cliente quer é o seu conhecimento. Evite jargões de mercado e foque nos resultados tangíveis que você pode entregar. Ou seja, utilize modelos de propostas que sejam claros e objetivos, destacando os benefícios específicos para cada cliente. Lembre-se uma proposta mal feita pode inviabilizar a contratação de um bom consultor. </span>
 
 <span style="font-weight: 400;">As pessoas estão mais suscetíveis a comprar ao ter provas sociais de que o produto realmente funciona, então não tenha medo de incluir depoimentos de clientes satisfeitos e cases de sucesso para reforçar sua credibilidade. </span>
-<h2><a href="https://4835301274e2609ad925a.admin.hardypress.com/precificacao/estrategias-precificacao-lucratividade-consultoria/"><b>Precificação Inteligente</b></a></h2>
+<h2><a href="/estrategias-precificacao-lucratividade-consultoria"><b>Precificação Inteligente</b></a></h2>
 <span style="font-weight: 400;">Adotar um modelo de precificação adequado é crucial para o sucesso. Em vez de cobrar por hora, considere precificar por projeto ou resultado.</span><span style="font-weight: 400;">
 </span>
 
-<a href="https://transformacao.evolutto.com/precificacao?utm_source=academy&amp;utm_medium=organico&amp;utm_campaign=blog&amp;utm_term=cta&amp;utm_content=trilhaprecificacao"><span style="font-weight: 400;"><img class="wp-image-133289 aligncenter" src="/wp-content/uploads/2024/06/Descubra-Quanto-Cobrar-Por-Sua-Consultoria-300x47.png" alt="" width="600" height="94" /></span></a>
+<a href="https://transformacao.evolutto.com/precificacao?utm_source=academy&amp;utm_medium=organico&amp;utm_campaign=blog&amp;utm_term=cta&amp;utm_content=trilhaprecificacao"><span style="font-weight: 400;"></span></a>
 
 <span style="font-weight: 400;">Para isso, defina um escopo claro e um preço fixo. Isso proporciona segurança para o cliente e previsibilidade para você. Nesse método você disponibiliza o cronograma da jornada com prazo e escopo bem definidos, não importa o tempo​​. Ou então, alinhe sua remuneração aos resultados alcançados. Isso motiva ambas as partes a trabalhar em direção ao sucesso. Cobrar por resultado é a grande sacada de consultorias de sucesso que estão conseguindo escalar mês após mês​​.</span>
 
@@ -53,6 +53,5 @@ https://www.youtube.com/watch?v=GYuAMNVozew&list=PL2gdBmkNMImc_FS0KpeJuoBsAHJZfm
 
 <span style="font-weight: 400;">O Evolutto está aqui para apoiá-lo nessa jornada, oferecendo as ferramentas e recursos necessários para transformar seu negócio de consultoria. Junte-se a nós e faça parte dessa revolução.</span>
 
-<span style="font-weight: 400;">Se ficou com alguma dúvida ou deseja explorar mais sobre como o Evolutto pode transformar sua consultoria, <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/">fale com um de nossos especialistas</a> e prospere com Lucro e Liberdade!</span>
+<span style="font-weight: 400;">Se ficou com alguma dúvida ou deseja explorar mais sobre como o Evolutto pode transformar sua consultoria, <a href="https://www.evolutto.com/#cta">fale com um de nossos especialistas</a> e prospere com Lucro e Liberdade!</span>
 
-<a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/"><img class="wp-image-133259 aligncenter" src="/wp-content/uploads/2024/05/1-300x47.png" alt="" width="600" height="94" /></a>

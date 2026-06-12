@@ -65,4 +65,4 @@ Pedro finaliza contando o que falaria para as pessoas que ainda tem alguma dúvi
 
 Por último, o CEO da Weagle deixa um conselho para quem deseja ingressar no mundo digital. <strong>“Se você seguir o processo, executar a produtização, vender corretinho e ser um bom consultor dedicado com um produto ok, não tem como dar errado.”</strong>
 
-<span style="font-weight: 400;">Quer escalar a sua empresa, prosperando com lucro e liberedade? <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente/">Fale com a gente!</a></span>
+<span style="font-weight: 400;">Quer escalar a sua empresa, prosperando com lucro e liberedade? <a href="https://www.evolutto.com/#cta">Fale com a gente!</a></span>

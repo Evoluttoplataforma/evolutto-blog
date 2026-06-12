@@ -100,4 +100,4 @@ E mais importante: <b>antecipe objeções antes que elas apareçam</b>.
 
 Agora que você sabe exatamente como criar propostas que vendem, é hora de colocar isso em prática.
 
-Quer automatizar suas propostas e aumentar suas vendas? <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente?utm_source=blog" target="_blank" rel="noopener noreferrer">Clique aqui</a> e conheça o ecossistema do Evolutto e transforme sua consultoria agora.
+Quer automatizar suas propostas e aumentar suas vendas? <a href="https://www.evolutto.com/#cta" target="_blank" rel="noopener noreferrer">Clique aqui</a> e conheça o ecossistema do Evolutto e transforme sua consultoria agora.

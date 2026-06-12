@@ -9,7 +9,7 @@ author: "Equipe Evolutto"
 Nos últimos meses falamos muito sobre a consultoria híbrida. Abordamos o conceito, detalhamos a metodologia e, principalmente discorremos sobre os principais benefícios.
 
 Entretanto, é normal que ao ler sobre todos estes pontos surja um certo interesse em conhecer cases reais de quem aderiu ao método.
-<blockquote><strong>Dica de leitura:</strong> <a href="https://4835301274e2609ad925a.admin.hardypress.com.br/https://evolutto.com">E-book – Preparado para escalar consultoria </a></blockquote>
+<blockquote><strong>Dica de leitura:</strong> <a href="https://www.evolutto.com">E-book – Preparado para escalar consultoria </a></blockquote>
 Por isso, com o intuito de esclarecer as dúvidas e fornecer cases reais de quem aderiu à consultoria híbrida, gravamos um Webinar com quem vem escalando sua empresa de consultoria.
 <h2>Consultoria híbrida: Bate-papo com a consultora Aparecida da Implantta</h2>
 Tive o prazer de conversar com a consultora Aparecida da Implantta Consultoria.

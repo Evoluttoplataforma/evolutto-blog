@@ -119,6 +119,6 @@ O mercado de consultoria tem espaço para você. Basta estruturar corretamente s
 
 <strong>Pare de vender seu tempo. Comece a vender transformação.</strong>
 
-Se você sente que está pronto para dar o próximo passo, aja agora. <a href="https://4835301274e2609ad925a.admin.hardypress.com/falar-com-a-gente">Clique aqui</a> e fale com um de nossos especialistas, o futuro da sua consultoria depende do que você faz hoje.
+Se você sente que está pronto para dar o próximo passo, aja agora. <a href="https://www.evolutto.com/#cta">Clique aqui</a> e fale com um de nossos especialistas, o futuro da sua consultoria depende do que você faz hoje.
 
 <strong>E então, vamos transformar o seu negócio?</strong>

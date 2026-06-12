@@ -10,7 +10,7 @@ author: "Equipe Evolutto"
 
 Você acredita que já estamos em agosto? Caramba, como o tempo passou rápido!
 
-Falando nisso, nesses últimos tempos tivemos muitas novidades na nossa <a href="https://4835301274e2609ad925a.admin.hardypress.com/features">plataforma</a>. Dá uma olhada nas melhorias das funcionalidades que tivemos!
+Falando nisso, nesses últimos tempos tivemos muitas novidades na nossa <a href="https://www.evolutto.com">plataforma</a>. Dá uma olhada nas melhorias das funcionalidades que tivemos!
 <h2>News Evolutto</h2>
 <h3>1. Comentários</h3>
 Agora os seus clientes podem comentar nos seus produtos de forma personalizada para que você tenha Feedbacks e interações com e ENTRE seus clientes de forma mais direta! Fique de olho em nossas redes – nos próximos dias comunicaremos o lançamento oficial!
@@ -32,4 +32,4 @@ Demais né?! E como você sabe, estamos sempre aperfeiçoando nossos serviços e
 
 Em breve voltamos com mais News Evolutto 😉
 <h2>Consuma nosso conteúdo!</h2>
-Cansou de se limitar no modelo analógico e quer digitalizar a sua consultoria, está no processo de transformação do seu método consultivo ou apenas tem interesse nos assuntos que envolvem o mundo da consultoria? Então não deixe de acompanhar <a href="https://4835301274e2609ad925a.admin.hardypress.com/#blog">nosso blog</a> para consumir conteúdos exclusivos para você que quer se atualizar e busca a digitalização!
+Cansou de se limitar no modelo analógico e quer digitalizar a sua consultoria, está no processo de transformação do seu método consultivo ou apenas tem interesse nos assuntos que envolvem o mundo da consultoria? Então não deixe de acompanhar <a href="/artigos">nosso blog</a> para consumir conteúdos exclusivos para você que quer se atualizar e busca a digitalização!

@@ -15,8 +15,6 @@ A transformação digital não é tendência, é realidade. E, nesse novo contex
 
 Neste artigo, você vai descobrir em profundidade – com exemplos detalhados, casos práticos e dicas que já transformaram consultorias de todos os portes – como funciona uma gestão de consultoria digital eficiente. Prepare-se para aprender todos os elementos críticos da digitalização, do onboarding à gestão em escala, e como a inteligência artificial e plataformas especializadas podem revolucionar o seu negócio. Não se esqueça: todas as lições deste artigo são baseadas em experiências reais, compartilhadas por quem está há mais de 15 anos digitalizando e multiplicando resultados no universo da consultoria. Assista também ao vídeo de referência deste conteúdo: <a href="https://youtube.com/live/tOj_A2Vvn8g?feature=share" target="_blank" rel="noopener noreferrer">Assista ao vídeo completo</a>.
 
-<a href="http://evolutto-plataforma.rds.land/gestao-de-consultoria-digital"><img class="alignnone  wp-image-134664" src="/wp-content/uploads/2025/11/Banner-Blog-5-1-300x103.png" alt="" width="364" height="125" /></a>
-
 Por Que a Gestão de Consultoria Digital Mudou o Jogo?
 
 A revolução começa quando você percebe que vender hora (consultoria tradicional) é vender seu próprio tempo – e isso limita drasticamente o crescimento. O modelo tradicional te prende a um "emprego bem pago": você, dono da consultoria, faz tudo. Agenda reuniões, faz visitas, monta relatórios, resolve dúvidas, acompanha projetos e... vai dormir com a sensação de que nunca avançou o suficiente.
@@ -76,8 +74,6 @@ Nem tudo acontece automaticamente. Por isso, o consultor é orientado a registra
 Na gestão moderna, todo evento relevante (onboarding, treinamento, reunião de aprovação, feedback estratégico) é registrado na plataforma e associado ao projeto do cliente. Isso permite que qualquer especialista (e o gestor) acesse o histórico completo, podendo intervir com contexto e precisão sempre que necessário.
 
 Exemplo prático: Um consultor agenda e realiza onboarding com o novo cliente. Além de checar o engajamento inicial via painel, ele registra na plataforma um resumo da reunião e a ata, tornando a experiência documentada e estruturada para todo o time.
-
-<a href="http://evolutto-plataforma.rds.land/gestao-de-consultoria-digital"><img class="alignnone  wp-image-134664" src="/wp-content/uploads/2025/11/Banner-Blog-5-1-300x103.png" alt="" width="364" height="125" /></a>
 
 Como Funciona, Na Prática, a Gestão de Consultoria Digital Escalável
 
@@ -233,4 +229,3 @@ A gestão de consultoria digital é um divisor de águas para quem deseja escala
 
 ▶️ Confira o vídeo completo deste tema <a href="https://youtube.com/live/tOj_A2Vvn8g?feature=share" target="_blank" rel="noopener noreferrer">clicando aqui</a> e aprofunde sua visão estratégica.
 
-<a href="http://evolutto-plataforma.rds.land/gestao-de-consultoria-digital"><img class="alignnone  wp-image-134664" src="/wp-content/uploads/2025/11/Banner-Blog-5-1-300x103.png" alt="" width="364" height="125" /></a>

@@ -15,7 +15,7 @@ cover: "/wp-content/uploads/2023/06/xkit-produtizacao-servico-evolutto-min.jpg.p
 <div class="wpb_text_column wpb_content_element ">
 <div class="wpb_wrapper">
 
-Nós já tratamos aqui no Blog sobre o conceito do modelo de <a href="https://4835301274e2609ad925a.admin.hardypress.com/digitalizacao/consultoria-online-e-hibrida-quais-as-diferencas/">consultoria híbrida</a> e sabemos que ela está apoiada em 3 pilares bem sólidos: Transferência de conhecimento, método e tecnologia. Nesse post, vou abordar especificamente a <strong>transferência de conhecimento</strong> e para explicar melhor esse tema nos baseamos muito na <strong>Andragogia</strong> consultoria online.
+Nós já tratamos aqui no Blog sobre o conceito do modelo de <a href="/consultoria-online-e-hibrida-quais-as-diferencas">consultoria híbrida</a> e sabemos que ela está apoiada em 3 pilares bem sólidos: Transferência de conhecimento, método e tecnologia. Nesse post, vou abordar especificamente a <strong>transferência de conhecimento</strong> e para explicar melhor esse tema nos baseamos muito na <strong>Andragogia</strong> consultoria online.
 
 Calma lá!
 <h2><strong>O que é Andragogia?</strong></h2>
@@ -39,9 +39,9 @@ Você é um consultor e precisa que seu cliente atinja de forma efetiva (com rap
 
 E não é que funciona! Consultores e empresas de consultorias utilizam a nossa plataforma seguindo exatamente esse conceito para realizar a transferência de conhecimento aos seus clientes e assim concretizar as transformações necessárias.
 
-Inclusive, temos um post sobre <a href="https://4835301274e2609ad925a.admin.hardypress.com/digitalizacao/como-produtizar-consultoria/" target="_blank" rel="noopener">como produtizar a sua consultoria</a> que fala um pouco sobre isso. Afinal, quando você transformar um dos seus serviços em produtos escaláveis (produtizar) você precisará fundamentar o roadmap desse produto na andragogia.
+Inclusive, temos um post sobre <a href="/como-produtizar-consultoria" target="_blank" rel="noopener">como produtizar a sua consultoria</a> que fala um pouco sobre isso. Afinal, quando você transformar um dos seus serviços em produtos escaláveis (produtizar) você precisará fundamentar o roadmap desse produto na andragogia.
 
-<span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;"><a href="https://blog.evolutto.com"><img class="alignnone size-large wp-image-118037" src="/wp-content/uploads/2023/06/xkit-produtizacao-servico-evolutto-min.jpg.pagespeed.ic_.bOLRtw7oeo-1024x495.jpg" alt="" width="840" height="406" /></a></span>
+<span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;"></span>
 
 <span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;">Independentemente da área de negócios, quando o consultor fragmenta o conteúdo da sua consultoria, divide em processos e etapas claras, estabelece um ponto de partida com uma rota de chegada a um objetivo fim e delega as tarefas aos seus clientes: eles realizam as etapas com maestria!</span>
 

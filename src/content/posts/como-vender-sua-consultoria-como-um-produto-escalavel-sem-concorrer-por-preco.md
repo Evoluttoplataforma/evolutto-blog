@@ -4,6 +4,21 @@ description: "Transforme seu conhecimento em um negócio altamente lucrativo sem
 pubDate: 2025-02-14
 category: "Vendas"
 author: "Equipe Evolutto"
+seoDescription: "Como vender sua consultoria como um produto escalável sem concorrer por preço: pare de trocar horas por dinheiro, venda transformação (não método) e saia da guerra de preços."
+tldr: "Trocar horas por dinheiro prende a consultoria num modelo que limita o crescimento. Transformá-la em um produto escalável — com oferta sólida, vendendo transformação (não o seu framework) e sem depender de reuniões — é como os consultores de sucesso param de competir por preço."
+keywords:
+  - "vender consultoria"
+  - "produto escalável"
+  - "não concorrer por preço"
+  - "vender transformação"
+  - "oferta sólida"
+faq:
+  - pergunta: "Por que minha consultoria não cresce?"
+    resposta: "Por marketing genérico, por vender método (e não transformação) e por depender de reuniões e horas faturadas — não por falta de competência técnica."
+  - pergunta: "Como parar de concorrer por preço?"
+    resposta: "Transformando a consultoria em um produto escalável com oferta sólida e comunicando a transformação que o cliente quer, em vez do seu framework."
+  - pergunta: "O cliente quer saber do meu método de 7 passos?"
+    resposta: "Não. Ele quer um resultado claro (a transformação). Vender o passo a passo em vez do resultado afasta a conversão."
 ---
 
 Se você ainda está trocando horas por dinheiro na sua consultoria, tenho uma péssima notícia: você está preso em um modelo que limita seu crescimento. E se acha que a solução é trabalhar mais, aumentar a equipe ou investir em tráfego pago sem uma oferta sólida, sinto lhe informar – você está cavando um buraco ainda maior.

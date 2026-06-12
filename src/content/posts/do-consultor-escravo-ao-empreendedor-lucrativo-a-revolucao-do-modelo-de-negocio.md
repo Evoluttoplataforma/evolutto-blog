@@ -4,6 +4,21 @@ description: "Se você ainda vende sua consultoria por hora, está perdendo dinh
 pubDate: 2025-01-30
 category: "Escala"
 author: "Equipe Evolutto"
+seoDescription: "Do consultor escravo ao empreendedor lucrativo: por que vender por hora tem teto e como transformar a consultoria num negócio lucrativo, previsível e recorrente."
+tldr: "Vender consultoria por hora prende o consultor num ciclo de esforço sem escala e coloca um teto no faturamento. A virada é parar de vender tempo e passar a vender valor — transformando a consultoria num negócio lucrativo, previsível e recorrente, que não depende da sua presença constante."
+keywords:
+  - "vender por hora"
+  - "modelo de negócio consultoria"
+  - "empreendedor lucrativo"
+  - "vender valor"
+  - "recorrência"
+faq:
+  - pergunta: "Por que vender consultoria por hora limita o crescimento?"
+    resposta: "Porque o faturamento fica preso ao número de horas que você pode trabalhar — um teto claro, com esforço sem escalabilidade."
+  - pergunta: "Como parar de vender tempo e vender valor?"
+    resposta: "Transformando a entrega num modelo previsível e recorrente, cobrando pela transformação entregue e não pelas horas."
+  - pergunta: "Dá para ter consultoria recorrente e previsível?"
+    resposta: "Sim. Com um modelo escalável e digital, o faturamento se torna previsível e recorrente, sem depender da presença constante do consultor."
 ---
 
 Se você ainda vende sua consultoria por hora, está perdendo dinheiro e limitando o crescimento do seu negócio. O modelo tradicional de consultoria — baseado em tempo dedicado — te prende num ciclo infinito de esforço sem escalabilidade.

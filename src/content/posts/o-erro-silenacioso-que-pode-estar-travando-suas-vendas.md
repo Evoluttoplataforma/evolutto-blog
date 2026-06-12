@@ -4,6 +4,21 @@ description: "O marketing tem um papel estratégico na geração de demanda, mas
 pubDate: 2025-02-21
 category: "Marketing"
 author: "Equipe Evolutto"
+seoDescription: "O erro silencioso que trava suas vendas: confundir interação com intenção na qualificação de MQLs. Veja como qualificar leads de verdade e encurtar o ciclo de vendas."
+tldr: "Interação não é intenção. O erro silencioso que trava vendas é tratar qualquer clique como MQL, enchendo o funil de leads sem intenção real de compra — o que alonga o ciclo de vendas e desalinha marketing e vendas. Qualificar pela intenção real é o que destrava resultados."
+keywords:
+  - "MQL"
+  - "qualificação de leads"
+  - "funil de vendas"
+  - "intenção de compra"
+  - "marketing e vendas"
+faq:
+  - pergunta: "O que é um MQL (Marketing Qualified Lead)?"
+    resposta: "É um lead com real potencial de conversão, qualificado pelo marketing antes de ir para vendas — não qualquer interação."
+  - pergunta: "Por que interação não é intenção de compra?"
+    resposta: "Porque considerar qualquer clique como intenção gera um pipeline cheio de leads falsos, sem oportunidades reais."
+  - pergunta: "Qual o impacto de leads não qualificados?"
+    resposta: "Alongam o ciclo de vendas, geram desalinhamento entre marketing e vendas e minam a confiança na estratégia."
 ---
 
 Se você trabalha com marketing e vendas, já deve ter ouvido falar em <strong>MQL (Marketing Qualified Lead)</strong>. Esse conceito é fundamental para garantir que o time de vendas receba leads com real potencial de conversão, mas muitas vezes ele é mal compreendido e mal aplicado.

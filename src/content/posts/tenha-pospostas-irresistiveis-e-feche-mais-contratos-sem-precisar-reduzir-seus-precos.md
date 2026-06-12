@@ -4,6 +4,21 @@ description: "Se você já enviou uma proposta para um cliente e ficou esperando
 pubDate: 2025-01-30
 category: "Marketing"
 author: "Equipe Evolutto"
+seoDescription: "Propostas irresistíveis: feche mais contratos sem baixar preços. Elimine objeções antes que apareçam e transforme a proposta numa ferramenta de fechamento de vendas."
+tldr: "Propostas longas, confusas e genéricas fazem você perder negócios. Uma proposta irresistível é clara, elimina objeções antes que apareçam e deixa o cliente pronto para dizer sim — transformando o documento numa ferramenta de fechamento, sem precisar reduzir preços."
+keywords:
+  - "propostas comerciais"
+  - "proposta irresistível"
+  - "fechar contratos"
+  - "eliminar objeções"
+  - "aumentar conversão"
+faq:
+  - pergunta: "Por que minhas propostas não convertem?"
+    resposta: "Geralmente por serem genéricas, longas e confusas — não geram impacto nem eliminam as objeções do cliente."
+  - pergunta: "Como criar uma proposta irresistível?"
+    resposta: "Tornando-a clara e específica, antecipando e eliminando objeções e focando no resultado, para o cliente dizer sim na hora."
+  - pergunta: "Preciso baixar o preço para fechar mais?"
+    resposta: "Não. Uma proposta bem construída fecha mais contratos pelo valor, sem precisar reduzir preços."
 ---
 
 Se você já enviou uma proposta para um cliente e ficou esperando uma resposta que nunca veio, este artigo é para você.

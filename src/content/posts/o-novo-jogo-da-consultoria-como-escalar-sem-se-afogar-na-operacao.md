@@ -4,6 +4,21 @@ description: "Se você é consultor ou dono de consultoria, já deve ter passado
 pubDate: 2025-03-07
 category: "Escala"
 author: "Equipe Evolutto"
+seoDescription: "O novo jogo da consultoria: escale sem se afogar na operação. Saia do ciclo da exaustão (propostas e reuniões infinitas) projetando um modelo que cresce sem aumentar a carga."
+tldr: "Propostas personalizadas, reuniões intermináveis e urgências prendem o consultor no ciclo da exaustão: quanto mais trabalha, mais limitado fica. O novo jogo é projetar a consultoria para escalar — aumentar a receita sem aumentar a carga de trabalho — e virar empresário, não operador."
+keywords:
+  - "escalar consultoria"
+  - "ciclo da exaustão"
+  - "modelo escalável"
+  - "de consultor a empresário"
+  - "operação de consultoria"
+faq:
+  - pergunta: "O que é o ciclo da exaustão na consultoria?"
+    resposta: "É o modelo em que quanto mais o consultor trabalha, mais limitado fica: propostas customizadas, reuniões e urgências consomem o tempo, que vira o maior gargalo."
+  - pergunta: "Dá para crescer a receita sem aumentar a carga de trabalho?"
+    resposta: "Sim, transformando o modelo de consultoria para escalar, com processos e tecnologia, em vez de depender do tempo do consultor."
+  - pergunta: "Como sair de consultor para empreendedor?"
+    resposta: "Mudando a mentalidade: deixar de ser o especialista que executa tudo e projetar um negócio com processos que crescem sem depender da sua presença."
 ---
 
 Se você é consultor ou dono de consultoria, já deve ter passado por isso. O telefone toca, os clientes chegam, e a sensação de estar no controle é boa. Mas, aos poucos, a rotina se torna uma corrida interminável:

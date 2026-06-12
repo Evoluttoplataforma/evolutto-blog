@@ -4,6 +4,21 @@ description: "Descubra como transformar sua consultoria em uma máquina de venda
 pubDate: 2025-02-06
 category: "Vendas"
 author: "Equipe Evolutto"
+seoDescription: "Multiplique suas vendas consultivas sem reuniões improdutivas: processos eficientes, Inside Sales, demonstrações que convertem e qualificação correta para dobrar a conversão."
+tldr: "Vender consultoria não é trocar horas por dinheiro. Quem domina o jogo usa processos eficientes, estratégia comercial e tecnologia: Inside Sales, demonstrações que convertem e qualificação correta — que pode dobrar ou triplicar a taxa de conversão, sem perder tempo em reuniões improdutivas."
+keywords:
+  - "vendas consultivas"
+  - "inside sales"
+  - "qualificação de leads"
+  - "taxa de conversão"
+  - "máquina de vendas"
+faq:
+  - pergunta: "Como multiplicar vendas consultivas sem mais reuniões?"
+    resposta: "Com processos comerciais eficientes, Inside Sales, demonstrações que convertem e qualificação correta dos leads, focando em impacto e não em horas."
+  - pergunta: "O que é Inside Sales na consultoria?"
+    resposta: "Um modelo de vendas remoto e estruturado, que reduz reuniões improdutivas e aumenta a eficiência comercial."
+  - pergunta: "A qualificação de leads aumenta a conversão?"
+    resposta: "Sim. Qualificar corretamente pode dobrar ou triplicar a taxa de conversão, evitando esforço com leads sem intenção real."
 ---
 
 Se você ainda acha que vender consultoria significa trocar horas por dinheiro, sinto muito, mas você parou no tempo. O mundo mudou, os clientes mudaram e, se você não adaptar sua abordagem comercial, vai ficar preso no modelo ultrapassado de sempre.

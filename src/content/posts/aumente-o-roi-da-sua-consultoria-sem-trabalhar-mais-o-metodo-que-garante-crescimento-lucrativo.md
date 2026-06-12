@@ -4,6 +4,21 @@ description: "Você entenderá como o Evolutto melhora o ROI das consultorias, e
 pubDate: 2025-02-21
 category: "Escala"
 author: "Equipe Evolutto"
+seoDescription: "Aumente o ROI da sua consultoria sem trabalhar mais: por que o modelo de horas dá ROI baixo e como um modelo de entrega replicável multiplica o retorno. ROI = (Receita–Custo)/Custo×100."
+tldr: "O ROI da consultoria tradicional é baixo porque depende da venda de horas: faturar mais exige esforço proporcional. Estruturar um modelo de entrega replicável aumenta o retorno sem aumentar o trabalho. ROI = (Receita – Custo) ÷ Custo × 100."
+keywords:
+  - "ROI da consultoria"
+  - "crescimento lucrativo"
+  - "modelo replicável"
+  - "venda de horas"
+  - "escalar consultoria"
+faq:
+  - pergunta: "Por que o ROI das consultorias tradicionais é baixo?"
+    resposta: "Porque dependem da venda de horas: o tempo é finito e faturar mais exige esforço proporcional, limitando o retorno."
+  - pergunta: "Como calcular o ROI da consultoria?"
+    resposta: "ROI = (Receita – Custo) ÷ Custo × 100 — o percentual de retorno em relação ao que foi investido."
+  - pergunta: "Como aumentar o ROI sem trabalhar mais?"
+    resposta: "Estruturando um modelo de entrega replicável e escalável, que cresce o faturamento sem aumentar proporcionalmente o esforço."
 ---
 
 <h2><b>Por que o ROI das Consultorias Tradicionais é Baixo?</b></h2>

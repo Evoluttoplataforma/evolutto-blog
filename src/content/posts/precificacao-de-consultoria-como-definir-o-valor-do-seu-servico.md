@@ -4,6 +4,21 @@ description: "A precificação de consultoria é uma das maiores dúvidas enfren
 pubDate: 2025-03-10
 category: "Precificação"
 author: "Equipe Evolutto"
+seoDescription: "Precificação de consultoria: como definir o valor do seu serviço com um método objetivo. Em modelos escaláveis, o custo do especialista deve ficar em torno de 6% (não 20–30%)."
+tldr: "Para precificar consultoria de forma escalável, comece pelo modelo de negócio: o custo com especialistas não deve passar de cerca de 6% dos custos totais (contra 20–30% no tradicional). Use a fórmula: Preço Mínimo = (Remuneração do especialista ÷ nº de clientes atendidos) ÷ 0,06."
+keywords:
+  - "precificação de consultoria"
+  - "como precificar consultoria"
+  - "valor do serviço"
+  - "preço de consultoria"
+  - "consultoria escalável"
+faq:
+  - pergunta: "Como calcular o preço de uma consultoria escalável?"
+    resposta: "Use: Preço Mínimo = (Remuneração do especialista ÷ nº de clientes atendidos) ÷ 0,06, mantendo o custo com especialistas em torno de 6% dos custos totais."
+  - pergunta: "Qual deve ser o custo com especialistas numa consultoria escalável?"
+    resposta: "No máximo cerca de 6% dos custos totais — bem diferente do modelo tradicional, onde fica entre 20% e 30%."
+  - pergunta: "Por onde começar a precificar consultoria?"
+    resposta: "Pela compreensão clara do seu modelo de negócio e dos custos, para então aplicar a fórmula e definir um preço justo, competitivo e escalável."
 ---
 
 <p id="ember2702" class="ember-view reader-text-block__paragraph">A <strong>precificação de consultoria</strong> é uma das maiores dúvidas enfrentadas por consultores que buscam escalar seus negócios. Afinal, estabelecer um valor justo e competitivo é crucial para garantir a sustentabilidade financeira do negócio e atrair clientes satisfeitos.</p>

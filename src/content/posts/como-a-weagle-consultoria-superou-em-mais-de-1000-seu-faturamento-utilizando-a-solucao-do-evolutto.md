@@ -5,6 +5,21 @@ pubDate: 2023-12-14
 category: "Digitalização"
 author: "Equipe Evolutto"
 cover: "https://lh3.googleusercontent.com/p/AF1QipOJLX5zOxvSED9-qYKrnaCTMzgf_vs5VxeriZi-=s1360-w1360-h1020"
+seoDescription: "Case Weagle Consultoria: como superou em mais de 1000% o faturamento com o Evolutto. Especializada em governança, M&A e valuation, com mais de 200 empresas atendidas em 3 países."
+tldr: "A Weagle Consultoria (governança, gestão ágil por indicadores, M&A e valuation) superou em mais de 1000% seu faturamento usando o Evolutto. Com mais de 8 anos, mais de 50 mil horas de projetos e 200 empresas atendidas em 3 países, Pedro Muschitz provou que dá para ter consultoria com escala — ao contrário do que diziam."
+keywords:
+  - "case Weagle"
+  - "Evolutto"
+  - "escalar consultoria"
+  - "aumento de faturamento"
+  - "Pedro Muschitz"
+faq:
+  - pergunta: "Quanto a Weagle Consultoria cresceu com o Evolutto?"
+    resposta: "Superou em mais de 1000% o seu faturamento utilizando a solução do Evolutto."
+  - pergunta: "Quem é a Weagle Consultoria?"
+    resposta: "Uma consultoria com mais de 8 anos, especializada em governança, gestão ágil por indicadores, M&A e valuation, com 200 empresas atendidas em 3 países."
+  - pergunta: "É possível ter consultoria com escala?"
+    resposta: "Sim. A Weagle provou que dá — ao contrário da crença de que consultoria não escala além de poucas pessoas."
 ---
 
 Fundada há mais de 08 anos, a Weagle Consultoria é uma <a href="https://weagle.com.br/">consultoria especializada nos serviços de Governança</a> e Gestão Ágil por Indicadores, M&amp;A e Valuation de Negócios, contendo uma experiência de mercado de não somente prestar os serviços, mas também de aplicar na 4 empresas já fundadas no Grupo.

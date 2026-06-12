@@ -4,6 +4,21 @@ description: "Este post explora como o Evolutto, nossa plataforma, alcança uma 
 pubDate: 2023-12-14
 category: "Geral"
 author: "Equipe Evolutto"
+seoDescription: "Sincronização automática entre Evolutto e Google Agenda: como webhooks e filas garantem que toda criação, atualização ou exclusão de eventos seja refletida em tempo real."
+tldr: "O Evolutto sincroniza automaticamente com a Google Agenda combinando webhooks e filas: ao criar, atualizar ou excluir um evento, o webhook captura a mudança e a coloca numa fila, garantindo que os dados fiquem consistentes e atualizados de forma confiável."
+keywords:
+  - "sincronização Google Agenda"
+  - "integração Evolutto"
+  - "webhooks"
+  - "filas"
+  - "sincronização de eventos"
+faq:
+  - pergunta: "Como funciona a sincronização entre Evolutto e Google Agenda?"
+    resposta: "Por meio de webhooks que monitoram mudanças nos eventos e filas que processam essas mudanças, refletindo-as automaticamente na Google Agenda."
+  - pergunta: "Por que usar filas na integração?"
+    resposta: "Para processar as mudanças de forma confiável e ordenada, em vez de enviar tudo diretamente, garantindo consistência dos dados."
+  - pergunta: "A sincronização cobre exclusão de eventos?"
+    resposta: "Sim. Criação, atualização e exclusão de eventos no Evolutto são refletidas automaticamente na Google Agenda."
 ---
 
 Este post explora como o Evolutto, nossa plataforma, alcança uma sincronização automática e confiável com a Google Agenda, combinando estrategicamente webhooks e filas. Essa integração robusta garante que qualquer mudança – criação, atualização ou exclusão de eventos – no Evolutto seja imediatamente refletida na Google Agenda, mantendo dados consistentes e atualizados.

@@ -4,6 +4,8 @@ description: "A Evolutto valoriza a privacidade de seus usuários e criou esta P
 pubDate: 2023-12-14
 category: "Geral"
 author: "Equipe Evolutto"
+seoDescription: "Política de Privacidade e Segurança da Informação da Evolutto: como a empresa coleta, trata e armazena dados pessoais em conformidade com a LGPD."
+tldr: "Esta é a Política de Privacidade da Evolutto: descreve como a empresa coleta, trata e armazena dados pessoais, em conformidade com a Lei Geral de Proteção de Dados (LGPD), reforçando o compromisso com a privacidade e a segurança da informação dos usuários."
 ---
 
 A Evolutto valoriza a privacidade de seus usuários e criou esta Política de Privacidade para demonstrar seu compromisso em proteger a sua privacidade e seus dados pessoais, nos termos da Lei Geral de Proteção de Dados (LGPD) e demais leis sobre o tema. Este documento descreve como sua privacidade é protegida pela Evolutto ao coletar, tratar e armazenar suas informações pessoais.

@@ -4,6 +4,21 @@ description: "Conheça a metodologia que pode lhe ajudar a trazer eficiência, e
 pubDate: 2023-12-14
 category: "Digitalização"
 author: "Equipe Evolutto"
+seoDescription: "Assessoria de implantação do Evolutto: metodologia que traz eficiência, escalabilidade e redução de custos com Gestão e Rastreabilidade dos contratos de consultoria."
+tldr: "A assessoria de implantação do Evolutto ajuda a consultoria a extrair o máximo da plataforma, trazendo eficiência, escalabilidade e redução de custos. O Evolutto entrega Gestão (dashboard dos contratos e performance dos consultores) e Rastreabilidade (acompanhar avanço, acessos e tarefas de cada cliente)."
+keywords:
+  - "assessoria de implantação"
+  - "Evolutto"
+  - "consultoria digital"
+  - "gestão de contratos"
+  - "rastreabilidade"
+faq:
+  - pergunta: "O que é a assessoria de implantação do Evolutto?"
+    resposta: "Um acompanhamento metodológico para implantar a plataforma com eficiência, escalabilidade e redução de custos na consultoria."
+  - pergunta: "O que o Evolutto entrega à consultoria?"
+    resposta: "Gestão (dashboard de contratos e performance dos consultores) e rastreabilidade total do que acontece com cada cliente."
+  - pergunta: "Por que investir na assessoria de implantação?"
+    resposta: "Para garantir que a consultoria aproveite todo o potencial da plataforma, reduzindo desperdícios e ganhando escala."
 ---
 
 <strong>Conheça a metodologia que pode lhe ajudar a trazer eficiência, escalabilidade, redução de custos e desperdícios nos processos da sua consultoria digital.</strong>

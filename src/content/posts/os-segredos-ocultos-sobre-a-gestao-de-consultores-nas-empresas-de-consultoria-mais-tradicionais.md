@@ -4,6 +4,21 @@ description: "Os segredos ocultos sobre a gestão de consultores nas empresas de
 pubDate: 2023-12-14
 category: "Digitalização"
 author: "Equipe Evolutto"
+seoDescription: "Os segredos ocultos da gestão de consultores nas consultorias tradicionais: os problemas comuns mapeados em mais de 200 reuniões — e como afetam a qualidade do serviço."
+tldr: "As consultorias tradicionais ainda enfrentam desafios na própria gestão de consultores, o que afeta a qualidade do serviço e a satisfação do cliente. A partir de mais de 200 reuniões em cinco anos, foram mapeados os principais problemas comuns dessa gestão — e como resolvê-los."
+keywords:
+  - "gestão de consultores"
+  - "consultoria tradicional"
+  - "problemas de gestão"
+  - "qualidade do serviço"
+  - "produtividade"
+faq:
+  - pergunta: "Quais os principais problemas na gestão de consultores?"
+    resposta: "Falhas na gestão interna das consultorias tradicionais, que afetam a qualidade dos serviços e a satisfação do cliente — mapeados em mais de 200 reuniões."
+  - pergunta: "Por que a gestão de consultores afeta o cliente?"
+    resposta: "Porque uma gestão interna falha compromete a qualidade e a consistência da entrega percebida pelo cliente."
+  - pergunta: "Como melhorar a gestão de consultores?"
+    resposta: "Identificando os problemas comuns (presença, padronização, acompanhamento) e estruturando processos e tecnologia para resolvê-los."
 ---
 
 <h1>Os segredos ocultos sobre a gestão de consultores nas empresas de Consultoria mais Tradicionais</h1>

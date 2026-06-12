@@ -4,6 +4,21 @@ description: "Se você não sabe como digitalizar seu negócio, esse texto é pa
 pubDate: 2023-12-14
 category: "Digitalização"
 author: "Equipe Evolutto"
+seoDescription: "Por que digitalizar seu negócio de consultoria: a tecnologia é a base da gestão — traz escalabilidade, redução de custos e eficiência, transformando o tradicional em digital."
+tldr: "A tecnologia é a base da gestão de uma consultoria moderna: digitalizar transforma a consultoria tradicional em digital, trazendo escalabilidade, redução de custos e eficiência. A pandemia (declarada pela OMS em março de 2020) acelerou em massa essa transformação no Brasil e no mundo."
+keywords:
+  - "digitalizar negócio"
+  - "tecnologia para consultoria"
+  - "escalabilidade"
+  - "redução de custos"
+  - "transformação digital"
+faq:
+  - pergunta: "Por que digitalizar a consultoria?"
+    resposta: "Porque a tecnologia traz escalabilidade, redução de custos e eficiência, transformando o modelo tradicional em digital."
+  - pergunta: "A pandemia acelerou a digitalização?"
+    resposta: "Sim. A pandemia de COVID-19, declarada pela OMS em março de 2020, intensificou em massa a transformação tecnológica no Brasil e no mundo."
+  - pergunta: "Tecnologia é mesmo a base da gestão da consultoria?"
+    resposta: "Sim. É ela que sustenta a escalabilidade e a eficiência necessárias para a consultoria crescer."
 ---
 
 Se você não sabe como digitalizar seu negócio, esse texto é para você!

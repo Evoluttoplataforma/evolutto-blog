@@ -4,6 +4,21 @@ description: "Consultoria Digital : como evitar as ciladas que aprisionam no mod
 pubDate: 2023-12-14
 category: "Digitalização"
 author: "Equipe Evolutto"
+seoDescription: "Consultoria digital: como evitar as ciladas do modelo analógico. Apesar de 45,7% das empresas (MIT) já digitalizarem, muitas seguem o formato de consultoria de 1886."
+tldr: "Segundo o MIT Technology Review (2021), 45,7% das empresas brasileiras já implementam a transformação digital — mas a maioria ainda faz consultoria de forma analógica, num formato criado em 1886 por Arthur D. Little. Evitar as ciladas do modelo analógico é essencial para não ficar preso a mais de 130 anos atrás."
+keywords:
+  - "consultoria digital"
+  - "modelo analógico"
+  - "transformação digital"
+  - "MIT"
+  - "Arthur D. Little"
+faq:
+  - pergunta: "Quantas empresas já estão na transformação digital?"
+    resposta: "Segundo o MIT Technology Review (2021), 45,7% das empresas brasileiras já implementam formalmente e apenas 1,9% não têm plano para a mudança."
+  - pergunta: "Por que a consultoria tradicional é analógica?"
+    resposta: "Porque muitas seguem o formato criado em 1886 por Arthur D. Little, sem incorporar tecnologia e digitalização ao modelo de entrega."
+  - pergunta: "Como evitar as ciladas do modelo analógico?"
+    resposta: "Digitalizando a consultoria — estruturando entrega, processos e tecnologia em vez de operar num formato de mais de 130 anos atrás."
 ---
 
 <h1><b>Consultoria Digital</b><b>: como evitar as ciladas que aprisionam no modelo analógico?</b></h1>

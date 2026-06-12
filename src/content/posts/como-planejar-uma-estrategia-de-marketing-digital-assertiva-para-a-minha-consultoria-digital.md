@@ -4,6 +4,21 @@ description: "É impossível pensar em consultoria online sem reconhecer a impor
 pubDate: 2023-12-14
 category: "Marketing"
 author: "Equipe Evolutto"
+seoDescription: "Como planejar uma estratégia de marketing digital assertiva para sua consultoria: do ICP ao funil e ao Google Ads, para construir autoridade e impulsionar vendas."
+tldr: "O cliente atual pesquisa referências online e só procura o vendedor após decidir comprar — por isso o marketing digital é essencial para a consultoria. Uma estratégia assertiva começa por validar o ICP, entender o comportamento de busca, mapear o funil de marketing e anunciar no Google Ads alinhado à página e à intenção de compra."
+keywords:
+  - "marketing digital consultoria"
+  - "estratégia de marketing"
+  - "funil de marketing"
+  - "Google Ads"
+  - "ICP"
+faq:
+  - pergunta: "Por que a consultoria precisa de marketing digital?"
+    resposta: "Porque o cliente pesquisa referências online e só procura o vendedor depois de decidir comprar — estar presente no digital é essencial."
+  - pergunta: "Como planejar uma estratégia de marketing digital?"
+    resposta: "Validando o cliente ideal (ICP), entendendo o comportamento de busca, estruturando o funil de marketing e anunciando no Google Ads alinhado à intenção de compra."
+  - pergunta: "Google Ads funciona para consultoria?"
+    resposta: "Sim, quando o anúncio está atrelado a uma boa página e ao comportamento de compra do cliente."
 ---
 
 <span style="font-weight: 400;">É impossível pensar em consultoria online sem reconhecer a importância de uma estratégia de marketing digital para construir autoridade, promover sua marca e produtos e impulsionar suas vendas - afinal, o comportamento do consumidor atual é de procurar e consultar referências na internet e, na maior parte das vezes, só procurar por um vendedor quando tiver tomado a decisão de compra.</span>

@@ -5,6 +5,21 @@ pubDate: 2023-12-14
 category: "Digitalização"
 author: "Equipe Evolutto"
 cover: "https://evolutto.com"
+seoDescription: "Contador para empresas de consultoria: por que é essencial na abertura da empresa, nas obrigações fiscais e na gestão de tributos para pagar menos impostos legalmente."
+tldr: "Toda empresa de consultoria precisa de um contador especializado: ele cuida da abertura da empresa, das obrigações fiscais e da gestão de tributos (para pagar menos impostos legalmente) e ajuda a visualizar receitas e despesas para saber se o negócio é realmente lucrativo."
+keywords:
+  - "contador consultoria"
+  - "abrir empresa de consultoria"
+  - "obrigações fiscais"
+  - "gestão de tributos"
+  - "contabilidade"
+faq:
+  - pergunta: "Por que uma consultoria precisa de contador?"
+    resposta: "Porque ele cuida da abertura da empresa, das obrigações fiscais e da gestão de tributos, ajudando a pagar menos impostos e a entender a lucratividade."
+  - pergunta: "O que faz um contador para a consultoria?"
+    resposta: "Declarações de renda, cálculo de impostos, avaliação de receitas e despesas e gestão fiscal e patrimonial."
+  - pergunta: "Contador ajuda a saber se a consultoria é lucrativa?"
+    resposta: "Sim. Ele permite visualizar receitas e despesas e avaliar se o negócio é, de fato, lucrativo."
 ---
 
 <article id="post-19738" class="post-19738 post type-post status-publish format-standard has-post-thumbnail category-gestao">

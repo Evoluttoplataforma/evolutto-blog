@@ -5,6 +5,8 @@ pubDate: 2023-05-14
 category: "Geral"
 author: "Equipe Evolutto"
 cover: "https://www.evolutto.com"
+seoDescription: "News Evolutto Maio/2023: padronização de senha no login, lista de empresas em ordem alfabética, ajustes de performance nos chamados e mais registros no histórico."
+tldr: "As novidades de maio/2023 do Evolutto trazem padronização do formato de senha no login, lista de empresas em ordem alfabética, ajustes de performance no filtro de chamados e mais ações registradas no histórico do projeto."
 ---
 
 <h3><i>Foi aqui que pediram mais News Evolutto?</i></h3>

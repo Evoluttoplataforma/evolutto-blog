@@ -5,6 +5,21 @@ pubDate: 2023-12-12
 category: "Disrupção"
 author: "Equipe Evolutto"
 cover: "https://evolutto.com"
+seoDescription: "Mindset de crescimento e disrupção: ser disruptivo é romper padrões e inovar para atender, na nova economia, um mercado que muda de forma acelerada e exige soluções diferentes."
+tldr: "Ter um mindset de crescimento é ser disruptivo: romper padrões, inovar e se adaptar. Na nova economia — volátil e líquida —, a demanda surge nos consumidores e as empresas correm para atendê-la mais rápido; ser disruptivo é conseguir responder a essa necessidade de forma diferente."
+keywords:
+  - "mindset de crescimento"
+  - "disrupção"
+  - "inovação"
+  - "nova economia"
+  - "adaptação"
+faq:
+  - pergunta: "O que significa ser disruptivo?"
+    resposta: "É romper padrões já conhecidos do mercado — ser inovador, moderno e adaptável para atender um público pronto para consumir algo diferente."
+  - pergunta: "O que é a nova economia?"
+    resposta: "Um mundo volátil e acelerado (chamado de líquido), em que a demanda surge nos consumidores e as empresas competem para atendê-la mais rápido."
+  - pergunta: "Por que o mindset de crescimento importa?"
+    resposta: "Porque num mercado de transformações aceleradas, romper padrões e inovar é o que mantém o negócio relevante e competitivo."
 ---
 
 <article id="post-12056" class="post-12056 post type-post status-publish format-standard has-post-thumbnail category-disrupcao category-produtizacao">

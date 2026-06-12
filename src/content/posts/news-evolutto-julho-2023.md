@@ -5,6 +5,8 @@ pubDate: 2023-07-14
 category: "Geral"
 author: "Equipe Evolutto"
 cover: "https://evolutto.com"
+seoDescription: "News Evolutto Julho/2023: tela de descadastro de notificações, regras de liberação com resposta padrão e a nova Agenda — melhorias para a gestão da consultoria."
+tldr: "As novidades de julho/2023 do Evolutto trazem a tela de descadastro de notificações, ajustes na regra de liberação (resposta padrão no produto) e a nova Agenda — melhorias que dão mais controle ao consultor."
 ---
 
 <h3><i>Foi aqui que pediram mais News Evolutto?</i></h3>

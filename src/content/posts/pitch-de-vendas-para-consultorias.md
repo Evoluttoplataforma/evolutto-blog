@@ -5,6 +5,21 @@ pubDate: 2023-12-12
 category: "Atendimento"
 author: "Equipe Evolutto"
 cover: "https://evolutto.com"
+seoDescription: "Pitch de vendas para consultoria híbrida: como construir um discurso persuasivo que gera valor, atrai o lead e melhora os resultados em todas as etapas do processo comercial."
+tldr: "Vender consultoria exige mais que sorte e experiência: um pitch de vendas forte e persuasivo gera valor e atrai o interesse do lead. Um bom pitch melhora os resultados em todas as etapas — do primeiro contato ao fechamento — especialmente na consultoria híbrida."
+keywords:
+  - "pitch de vendas"
+  - "consultoria híbrida"
+  - "discurso de vendas"
+  - "persuasão"
+  - "fechar vendas"
+faq:
+  - pergunta: "O que é um pitch de vendas para consultoria?"
+    resposta: "É um discurso estruturado e persuasivo que evidencia o valor do seu serviço e atrai o interesse do lead, do primeiro contato ao fechamento."
+  - pergunta: "Como fazer um pitch de vendas persuasivo?"
+    resposta: "Construindo um discurso forte que gere valor e destaque os pontos fortes da sua consultoria, focando na transformação para o cliente."
+  - pergunta: "O pitch ajuda em todas as etapas da venda?"
+    resposta: "Sim. Um bom pitch melhora desde o primeiro contato e o relacionamento com o lead até o fechamento do negócio."
 ---
 
 <div id="fws_65789336bf1f6" class="wpb_row vc_row-fluid vc_row" data-column-margin="default" data-midnight="dark">

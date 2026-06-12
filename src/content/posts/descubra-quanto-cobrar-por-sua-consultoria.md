@@ -5,6 +5,21 @@ pubDate: 2020-12-03
 category: "Gestão"
 author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2023/06/xBAIXAR-E-BOOK-3-min.png.pagespeed.ic_.vK2IcYGSgR.png"
+seoDescription: "Descubra quanto cobrar pela sua consultoria: as 3 formas de precificar — por tempo, por projeto e por resultado — e por que quem escala abandona a cobrança por tempo."
+tldr: "Existem 3 formas de precificar consultoria: por tempo (hora, dia, mês), por projeto (prazo e escopo definidos) e por resultado. A cobrança por tempo é a mais comum, mas é justamente a que os consultores que escalam buscam eliminar — porque limita o crescimento."
+keywords:
+  - "quanto cobrar consultoria"
+  - "precificação"
+  - "cobrar por valor"
+  - "cobrar por projeto"
+  - "cobrar por resultado"
+faq:
+  - pergunta: "Quais as formas de precificar uma consultoria?"
+    resposta: "Três: por tempo (hora, dia, semana, mês), por projeto (prazo e escopo definidos) e por resultado."
+  - pergunta: "Por que evitar cobrar por tempo?"
+    resposta: "Porque atrela o preço a uma variável finita (o tempo) e limita o crescimento — por isso os consultores que escalam buscam eliminá-la."
+  - pergunta: "Qual a melhor forma de cobrar consultoria?"
+    resposta: "Cobrar por projeto ou por resultado tende a valorizar mais a entrega e a permitir escala, ao contrário da cobrança por tempo."
 ---
 
 <article id="post-18594" class="post-18594 post type-post status-publish format-standard has-post-thumbnail category-gestao category-precificacao">

@@ -5,6 +5,8 @@ pubDate: 2023-01-14
 category: "Geral"
 author: "Equipe Evolutto"
 cover: "https://evolutto.com"
+seoDescription: "News Evolutto Janeiro/2023: modernizações de infraestrutura para mais escalabilidade, segurança e performance, além da nova ferramenta de Evidências."
+tldr: "As novidades de janeiro/2023 do Evolutto focaram em modernizações de infraestrutura — mais escalabilidade, segurança e performance — além do lançamento da ferramenta de Evidências."
 ---
 
 <h3><i>Foi aqui que pediram News Evolutto?</i></h3>

@@ -5,6 +5,8 @@ pubDate: 2023-11-14
 category: "Geral"
 author: "Equipe Evolutto"
 cover: "https://evolutto.com"
+seoDescription: "News Evolutto Novembro/2023: novas melhorias da plataforma — filtros no Dashboard (projetos sem especialista e concluídos) e exportação de informações vinculadas."
+tldr: "As novidades de novembro/2023 do Evolutto incluem novos filtros no Dashboard (projetos sem especialista e projetos concluídos) e a exportação de informações vinculadas — melhorias para uma gestão mais rastreável e flexível."
 ---
 
 <h3><i>Foi aqui que pediram mais <strong>News Evolutto</strong>?</i></h3>

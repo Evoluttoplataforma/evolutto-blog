@@ -5,6 +5,8 @@ pubDate: 2023-02-14
 category: "Geral"
 author: "Equipe Evolutto"
 cover: "https://evolutto.com"
+seoDescription: "News Evolutto Fevereiro/2023: chamados em massa, a ferramenta de Evidências (agora um Portfólio) e o Survey Analytics com gráficos das respostas dos clientes."
+tldr: "As novidades de fevereiro/2023 do Evolutto incluem chamados em massa, a evolução da ferramenta de Evidências (que virou um Portfólio) e o Survey Analytics, que gera gráficos a partir das respostas dos clientes."
 ---
 
 <h3><i>Foi aqui que pediram mais News Evolutto?</i></h3>

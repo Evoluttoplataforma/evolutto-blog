@@ -5,6 +5,21 @@ pubDate: 2020-11-27
 category: "Gestão"
 author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2023/06/xdiagnostico-gratis-digitalizacao-empresa-de-consultoria-evolutto-min.jpg.pagespeed.ic_.kbcn74CPyR.jpeg"
+seoDescription: "Modelo de consultoria: afinal, qual o melhor? Entenda o conceito (consultoria é um processo de transformação, do ponto A ao B) e qual modelo é ideal para o seu negócio."
+tldr: "Consultoria é um processo de transformação: conduzir alguém do ponto A ao ponto B com base no seu conhecimento e experiência — ninguém contrata para ficar como estava. Entender esse conceito é o ponto de partida para escolher o modelo de consultoria ideal para o seu negócio."
+keywords:
+  - "modelo de consultoria"
+  - "o que é consultoria"
+  - "tipos de consultoria"
+  - "processo de transformação"
+  - "escolher modelo"
+faq:
+  - pergunta: "O que é consultoria?"
+    resposta: "É um processo de transformação — conduzir alguém do ponto A ao ponto B com base no conhecimento e experiência do consultor."
+  - pergunta: "Qual o melhor modelo de consultoria?"
+    resposta: "Depende do negócio; o ponto de partida é entender o conceito de transformação e então escolher o modelo (tradicional, digital ou híbrido) que melhor atende seus clientes."
+  - pergunta: "Por que clientes contratam consultoria?"
+    resposta: "Para mudar de situação — sair de um ponto A para um ponto B. Ninguém contrata consultoria para continuar como estava."
 ---
 
 <article id="post-18552" class="post-18552 post type-post status-publish format-standard has-post-thumbnail category-gestao tag-modelo-de-consultoria">

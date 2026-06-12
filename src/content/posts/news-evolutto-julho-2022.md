@@ -4,6 +4,8 @@ description: "Foi aqui que pediram News Evolutto? Você acredita que já estamos
 pubDate: 2023-07-14
 category: "Geral"
 author: "Equipe Evolutto"
+seoDescription: "News Evolutto Julho/2022: comentários personalizados dos clientes nos produtos, melhorias no Survey e em uploads, e filtro do Dashboard por empresa."
+tldr: "As novidades de julho/2022 do Evolutto incluem comentários personalizados dos clientes nos produtos, melhorias no Survey e no sistema de uploads e importação, e filtro do Dashboard por empresa."
 ---
 
 <strong><em>Foi aqui que pediram News Evolutto?</em></strong>

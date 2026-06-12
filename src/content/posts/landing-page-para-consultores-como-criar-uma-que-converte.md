@@ -4,6 +4,21 @@ description: "Se você é consultor, mentor ou presta qualquer tipo de serviço 
 pubDate: 2025-08-05
 category: "Marketing"
 author: "Equipe Evolutto"
+seoDescription: "Landing page para consultores: como criar uma que converte — promessa clara, dor e desejo do cliente e CTA na primeira dobra, responsável por mais de 80% das conversões."
+tldr: "Para consultores, a landing page é o coração da estratégia digital e precisa ter um único objetivo: converter o visitante em lead. A primeira dobra (sem rolagem) responde por mais de 80% das conversões e deve conter promessa clara, dor e desejo do cliente e uma chamada para ação."
+keywords:
+  - "landing page para consultores"
+  - "página de conversão"
+  - "alta conversão"
+  - "primeira dobra"
+  - "gerar leads consultoria"
+faq:
+  - pergunta: "Qual o objetivo de uma landing page de consultoria?"
+    resposta: "Um único: converter o visitante em lead, tirando-o do anonimato e levando-o à próxima etapa do funil (formulário, agendamento, etc.)."
+  - pergunta: "O que não pode faltar na primeira dobra?"
+    resposta: "Promessa clara, a dor e o desejo do cliente e uma chamada para ação. A primeira dobra responde por mais de 80% das conversões."
+  - pergunta: "Por que muitas estratégias de atração falham?"
+    resposta: "Porque terminam em uma página genérica, sem método, sem clareza e sem CTA — desperdiçando tráfego e leads."
 ---
 
 <span style="font-weight: 400;">Se você é consultor, mentor ou presta qualquer tipo de serviço consultivo, criar uma </span><b>landing page</b><span style="font-weight: 400;"> eficiente não é apenas uma sugestão — é uma necessidade. Sem ela, você perde leads valiosos, desperdiça investimentos em tráfego e deixa dinheiro na mesa.</span>

@@ -4,6 +4,21 @@ description: "Você, consultor, já se sentiu travado na hora de prospectar, com
 pubDate: 2025-08-08
 category: "Vendas"
 author: "Equipe Evolutto"
+seoDescription: "Venda mais consultoria: 5 segredos de aquisição de clientes — prospecção natural (ajudar, não vender), abordagem pessoal e autêntica para gerar resultados com consistência."
+tldr: "Vender mais consultoria começa por mudar a intenção: ajudar, em vez de vender. Com prospecção natural, abordagem pessoal e pesquisada (sem automações genéricas) e paixão por resolver o problema do cliente, a aquisição vira consistente e autêntica — sem parecer forçado."
+keywords:
+  - "como vender consultoria"
+  - "aquisição de clientes consultoria"
+  - "prospecção de clientes"
+  - "vender mais consultoria"
+  - "prospecção natural"
+faq:
+  - pergunta: "Como prospectar sem parecer chato ou invasivo?"
+    resposta: "Mude a intenção de 'preciso fechar' para 'como posso ajudar essa pessoa?'. Uma abordagem pessoal e pesquisada, mostrando que fez o dever de casa sobre o cliente, gera conexão imediata."
+  - pergunta: "Automação de mensagens funciona para vender consultoria?"
+    resposta: "No início, evite robôs com mensagens padronizadas (ex.: no LinkedIn). A abordagem genérica afasta; a personalizada converte."
+  - pergunta: "Por que consultores competentes falham em vendas?"
+    resposta: "Não por falta de competência técnica, mas por não dominarem a arte da aquisição — prospecção, posicionamento e abordagem."
 ---
 
 <span style="font-weight: 400;">Você, consultor, já se sentiu travado na hora de prospectar, com medo de parecer forçado ou invasivo? Em um mercado onde o conhecimento se tornou commodity, a luta para se diferenciar e atrair os clientes certos é real e desgastante. Muitos consultores brilhantes falham não por falta de competência, mas por não dominarem a arte da aquisição.</span>

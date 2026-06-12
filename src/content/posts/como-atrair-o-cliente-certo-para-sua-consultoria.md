@@ -4,6 +4,21 @@ description: "Como atrair o cliente certo para sua consultoria Atrair o cliente 
 pubDate: 2025-08-04
 category: "Marketing"
 author: "Equipe Evolutto"
+seoDescription: "Como atrair o cliente certo para sua consultoria: posicionamento claro, segmentação e a fórmula do 1% para identificar o cliente ideal e escalar de verdade."
+tldr: "Atrair o cliente certo exige posicionamento claro e segmentação — não apenas atender por Zoom ou WhatsApp (isso é migrar o presencial, não digitalizar). Use a fórmula do 1%: faturamento mínimo do cliente = seu preço ÷ 0,01 (um serviço de R$40 mil pede um cliente que fature ao menos R$4 milhões por ano)."
+keywords:
+  - "atrair clientes consultoria"
+  - "cliente ideal"
+  - "posicionamento de consultoria"
+  - "fórmula do 1%"
+  - "segmentação de clientes"
+faq:
+  - pergunta: "Atender por Zoom e WhatsApp é digitalizar a consultoria?"
+    resposta: "Não. Isso é só migrar do presencial para o online. Digitalizar é criar um sistema que funcione mesmo sem a sua presença em todas as etapas."
+  - pergunta: "Como identificar o cliente ideal da consultoria?"
+    resposta: "Use a fórmula do 1%: faturamento mínimo do cliente = seu preço ÷ 0,01. Se o serviço custa R$40 mil, o cliente ideal precisa faturar ao menos R$4 milhões por ano."
+  - pergunta: "Por que segmentar é essencial para atrair clientes?"
+    resposta: "Porque um posicionamento claro e nichado facilita atrair e converter o cliente certo, em vez de tentar vender para todos."
 ---
 
 <h3><b>Como atrair o cliente certo para sua consultoria</b></h3>

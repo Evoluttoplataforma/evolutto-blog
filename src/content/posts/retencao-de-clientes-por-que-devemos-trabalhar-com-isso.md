@@ -5,6 +5,21 @@ pubDate: 2020-02-17
 category: "Atendimento"
 author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2023/06/funil-retencao-min-1024x576.png"
+seoDescription: "Retenção de clientes na consultoria: por que reter é vital — e como o modelo online, que não depende de tempo e espaço, facilita entregar valor contínuo e fidelizar."
+tldr: "No modelo 100% físico, o volume de negócios é menor e perder um cliente dói mais — por isso a retenção é vital. Já no modelo online, a capacidade de atendimento não depende de tempo nem de espaço, o que facilita entregar valor contínuo e manter o cliente comprando de novo."
+keywords:
+  - "retenção de clientes"
+  - "fidelização"
+  - "consultoria online"
+  - "entregar valor"
+  - "recorrência"
+faq:
+  - pergunta: "Por que a retenção de clientes é importante?"
+    resposta: "Porque manter um cliente é mais eficiente que conquistar um novo; no modelo físico, perder um cliente dói ainda mais pelo volume menor de negócios."
+  - pergunta: "Como o modelo online ajuda na retenção?"
+    resposta: "Porque a capacidade de atendimento não depende de tempo nem espaço físico, permitindo entregar valor contínuo e manter o cliente engajado."
+  - pergunta: "Retenção é melhor que aquisição?"
+    resposta: "Reter custa menos e sustenta o crescimento; o ideal é entregar valor continuamente para que cada cliente siga comprando."
 ---
 
 <div id="fws_64922184bbb8b" class="wpb_row vc_row-fluid vc_row" data-column-margin="default" data-midnight="dark">

@@ -5,6 +5,21 @@ pubDate: 2019-07-25
 category: "Gestão"
 author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2023/06/planilha-precificacao-evolutto-min-1024x495.jpg"
+seoDescription: "Diminuir os custos da consultoria: os 4 primeiros passos começam pelo diagnóstico financeiro mensal — saiba para onde vai o dinheiro antes de cortar custos."
+tldr: "Toda consultoria precisa controlar custos para ser sustentável e lucrativa — e muitos consultores organizam as finanças dos clientes, mas não as próprias. O primeiro passo para reduzir custos é ter um diagnóstico financeiro mensal: reunir os gastos num documento revela para onde o dinheiro realmente vai."
+keywords:
+  - "reduzir custos consultoria"
+  - "diagnóstico financeiro"
+  - "gestão de custos"
+  - "lucratividade"
+  - "sustentabilidade"
+faq:
+  - pergunta: "Por onde começar a reduzir custos na consultoria?"
+    resposta: "Pelo diagnóstico financeiro mensal — reunir todos os gastos num documento para enxergar para onde o dinheiro está indo."
+  - pergunta: "Por que controlar custos é essencial?"
+    resposta: "Porque todo negócio precisa de custos controlados para ser sustentável e lucrativo, inclusive a própria consultoria."
+  - pergunta: "Consultores costumam controlar os próprios custos?"
+    resposta: "Muitas vezes não — ajudam outras empresas a se organizarem, mas negligenciam a redução de custos da própria consultoria."
 ---
 
 <div id="fws_6492214c25dd9" class="wpb_row vc_row-fluid vc_row" data-column-margin="default" data-midnight="dark">

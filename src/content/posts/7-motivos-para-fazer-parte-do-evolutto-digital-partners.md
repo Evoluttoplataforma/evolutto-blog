@@ -5,6 +5,21 @@ pubDate: 2020-03-03
 category: "Escala"
 author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2023/06/xevolutto-digital-partners-1-min.jpg.pagespeed.ic_.VZZIX7lG3o.jpeg"
+seoDescription: "7 motivos para fazer parte do Evolutto Digital Partners: indique consultores e ganhe selos exclusivos (Partner Beginner, Specialist, Digital, Super Digital) e vantagens."
+tldr: "O Evolutto Digital Partners é o programa de indicação para consultores recomendarem o Evolutto de forma fácil e vantajosa. Entre os 7 motivos: selos exclusivos de parceiro (do Partner Beginner ao Super Digital) conforme você indica outros consultores."
+keywords:
+  - "Evolutto Digital Partners"
+  - "programa de indicação"
+  - "indicar consultores"
+  - "selo de parceiro"
+  - "Evolutto"
+faq:
+  - pergunta: "O que é o Evolutto Digital Partners?"
+    resposta: "Um programa que permite a consultores recomendarem o Evolutto para outros consultores de forma fácil e vantajosa."
+  - pergunta: "Quais selos o programa oferece?"
+    resposta: "Selos de parceiro que evoluem conforme as indicações: Partner Beginner, Specialist, Digital e Super Digital."
+  - pergunta: "Por que participar do Digital Partners?"
+    resposta: "Para compartilhar a experiência da plataforma com outros consultores e ganhar reconhecimento e vantagens exclusivas."
 ---
 
 <div id="fws_6492220ce7dea" class="wpb_row vc_row-fluid vc_row" data-column-margin="default" data-midnight="dark">

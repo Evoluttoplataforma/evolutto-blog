@@ -5,6 +5,21 @@ pubDate: 2019-09-05
 category: "Precificação"
 author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2023/06/xBAIXAR-E-BOOK-3-min.png.pagespeed.ic_.vK2IcYGSgR.png"
+seoDescription: "Como cobrar uma consultoria com cálculos justos: por que o preço de hora pela média de mercado faz você perder dinheiro e os 3 modelos — tempo, projeto e resultado."
+tldr: "Cobrar a hora com base na média de mercado é o caminho mais fácil, não o melhor — e provavelmente faz você perder dinheiro sem saber o quanto lucra. Para precificar de forma justa e sustentável, conheça os 3 modelos (por tempo, por projeto e por resultado) e cobre com base no valor entregue."
+keywords:
+  - "como cobrar consultoria"
+  - "precificação justa"
+  - "preço de consultoria"
+  - "cobrar por valor"
+  - "lucratividade"
+faq:
+  - pergunta: "Por que não cobrar pela média de mercado da hora?"
+    resposta: "Porque é o caminho fácil, não o melhor — quem faz isso provavelmente perde dinheiro ou não sabe o quanto está lucrando."
+  - pergunta: "Quais os modelos de precificação de consultoria?"
+    resposta: "Três principais: por tempo, por projeto e por resultado — cada um com implicações diferentes na escala e na lucratividade."
+  - pergunta: "Como cobrar um preço justo pela consultoria?"
+    resposta: "Calculando com base nos custos e no valor entregue (e não só na média de mercado), garantindo lucro e sustentabilidade a longo prazo."
 ---
 
 <article id="post-12728" class="post-12728 post type-post status-publish format-standard has-post-thumbnail category-gestao category-precificacao">

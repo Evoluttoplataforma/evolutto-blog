@@ -5,6 +5,21 @@ pubDate: 2020-02-26
 category: "Escala"
 author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2023/06/marketing-indicacao-negocios-digitais-min.png"
+seoDescription: "Marketing de indicação (referral marketing) para negócios digitais: 83% dos consumidores indicam, mas só 29% o fazem espontaneamente. Veja como estruturar indicações."
+tldr: "O marketing de indicação (referral marketing) transforma seus clientes em promotores da marca. Cerca de 83% dos consumidores se dispõem a recomendar o que confiam, mas só 29% o fazem espontaneamente — por isso é preciso estruturar um programa de indicação para destravar esse potencial."
+keywords:
+  - "marketing de indicação"
+  - "referral marketing"
+  - "indicação de clientes"
+  - "negócios digitais"
+  - "Rodrigo Noll"
+faq:
+  - pergunta: "O que é marketing de indicação?"
+    resposta: "Também chamado de referral marketing, é a estratégia de transformar clientes atuais em promotores da marca para atrair novos clientes."
+  - pergunta: "Quantos clientes realmente indicam?"
+    resposta: "Cerca de 83% dos consumidores se dispõem a recomendar, mas apenas 29% efetivamente indicam de forma espontânea."
+  - pergunta: "Como aumentar as indicações?"
+    resposta: "Estruturando um programa de indicação intencional, em vez de depender só da indicação espontânea, que é minoria."
 ---
 
 <article id="post-14748" class="post-14748 post type-post status-publish format-standard has-post-thumbnail category-escala category-marketing">

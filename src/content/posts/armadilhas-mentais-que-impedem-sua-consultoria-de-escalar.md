@@ -5,6 +5,21 @@ pubDate: 2020-09-29
 category: "Escala"
 author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2023/06/x06_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.5vXmXzODBY.webp"
+seoDescription: "4 armadilhas mentais que impedem sua consultoria de escalar: crenças como 'minha consultoria é diferente, muito customizada' que travam o crescimento — e como superá-las."
+tldr: "Crenças errôneas travam o crescimento da consultoria. A principal armadilha mental é 'a minha consultoria é diferente, muito customizada, meu cliente não segue roteiro' — mas toda consultoria começa com um diagnóstico e pode ser estruturada. Superar essas 4 armadilhas é o que destrava a escala."
+keywords:
+  - "armadilhas mentais"
+  - "escalar consultoria"
+  - "crenças limitantes"
+  - "consultoria online"
+  - "consultoria híbrida"
+faq:
+  - pergunta: "Minha consultoria é customizada demais para escalar?"
+    resposta: "Não necessariamente. Toda consultoria começa com um diagnóstico e pode ser estruturada em método — essa crença é uma armadilha mental que limita a escala."
+  - pergunta: "O que são armadilhas mentais na consultoria?"
+    resposta: "Crenças errôneas que aparecem quando o consultor pensa em mudar de modelo (online ou híbrido) e que limitam o crescimento do negócio."
+  - pergunta: "Como superar as crenças que travam a escala?"
+    resposta: "Questionando cada dúvida que limita a ação e percebendo que método e tecnologia permitem escalar sem perder personalização."
 ---
 
 <section class="push--ends">

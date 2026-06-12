@@ -4,6 +4,21 @@ description: "Recentemente um amigo palestrante de sucesso me procurou feliz e i
 pubDate: 2020-02-06
 category: "Gestão"
 author: "Equipe Evolutto"
+seoDescription: "O que o bom humor tem a ver com negócios e saúde: como leveza e humor melhoram apresentações, relações e resultados — sem perder a credibilidade do conteúdo."
+tldr: "Bom humor não é o oposto de profissionalismo: leveza melhora apresentações, conexões e resultados. Conhecimento valioso entregue de forma formal demais cansa o público — equilibrar autoridade com humor torna a comunicação mais envolvente e saudável para os negócios."
+keywords:
+  - "bom humor nos negócios"
+  - "comunicação"
+  - "apresentações"
+  - "saúde"
+  - "leveza no trabalho"
+faq:
+  - pergunta: "O bom humor ajuda nos negócios?"
+    resposta: "Sim. Leveza e humor tornam apresentações e relações mais envolventes, melhorando conexão e resultados sem perder a credibilidade."
+  - pergunta: "Ser sério demais prejudica a comunicação?"
+    resposta: "Pode. Formalidade exagerada cansa o público e reduz o impacto, mesmo com conteúdo valioso."
+  - pergunta: "Como usar o humor profissionalmente?"
+    resposta: "Equilibrando autoridade e leveza — quebrando a tensão no momento certo para tornar a mensagem mais memorável."
 ---
 
 Recentemente um amigo palestrante de sucesso me procurou feliz e insatisfeito. Feliz pelo sucesso é fácil de entender, mas insatisfeito? Como assim? Disse-me que suas apresentações eram sérias, chatas, que sentia necessidade de apresentar-se com bom humor.

@@ -5,6 +5,21 @@ pubDate: 2020-10-03
 category: "Atendimento"
 author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2023/06/x07_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.Ixw3MzrYJi.webp"
+seoDescription: "Mentorship: dicas para conduzir mentorias curtas — defina o público-alvo, divulgue com antecedência, capture e nutra leads e garanta a transformação do mentorado."
+tldr: "Mentorship é o relacionamento em que alguém mais experiente ajuda quem tem menos conhecimento — e bem conduzido gera autoridade. Para conduzir mentorias curtas: defina com clareza o público-alvo, divulgue com antecedência, capture e nutra leads e garanta que o cliente saia transformado."
+keywords:
+  - "mentorship"
+  - "como fazer mentoria"
+  - "mentorias curtas"
+  - "autoridade"
+  - "captação de leads"
+faq:
+  - pergunta: "O que é mentorship?"
+    resposta: "É o relacionamento em que uma pessoa mais experiente ajuda outra com menos conhecimento sobre um assunto, garantindo uma experiência transformadora."
+  - pergunta: "Como conduzir uma mentoria curta?"
+    resposta: "Definindo com clareza o público-alvo, divulgando com antecedência, capturando e nutrindo leads e garantindo a transformação do mentorado."
+  - pergunta: "Mentoria ajuda a construir autoridade?"
+    resposta: "Sim. Ao transformar quem te conhece, você se torna relevante e referência no seu mercado."
 ---
 
 O conceito de Mentorship é essencial para fazer com que o público que não te conhece passe a conhecer e dessa forma, você conquiste autoridade se tornando relevante e referência no mercado no qual você atua.

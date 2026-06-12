@@ -4,6 +4,21 @@ description: "Antes de entrar no assunto desse artigo, é essencial equalizarmos
 pubDate: 2019-10-10
 category: "Gestão"
 author: "Equipe Evolutto"
+seoDescription: "CTPS Digital: veja o que mudou com a Carteira de Trabalho digital, integrada ao eSocial — vínculos, contribuições, FGTS e mais comunicados de forma unificada."
+tldr: "A CTPS Digital é o novo formato da Carteira de Trabalho e Previdência Social, disponível online pelo aplicativo. Com a adesão ao eSocial, informações dos trabalhadores (vínculos, contribuições, folha, FGTS, aviso prévio) passam a ser comunicadas ao governo de forma unificada — aposentando a antiga carteira de papel."
+keywords:
+  - "CTPS Digital"
+  - "carteira de trabalho digital"
+  - "eSocial"
+  - "obrigações trabalhistas"
+  - "FGTS"
+faq:
+  - pergunta: "O que é a CTPS Digital?"
+    resposta: "É o novo formato da Carteira de Trabalho e Previdência Social, disponível online pelo aplicativo da Secretaria de Previdência e Trabalho."
+  - pergunta: "O que mudou com a CTPS Digital?"
+    resposta: "Com o eSocial, dados como vínculos, contribuições, folha, FGTS e aviso prévio são comunicados ao governo de forma unificada, e a carteira de papel foi aposentada."
+  - pergunta: "A carteira de trabalho de papel ainda vale?"
+    resposta: "O formato físico foi substituído pelo digital, que passa a ser o padrão para o registro das informações trabalhistas."
 ---
 
 Antes de entrar no assunto desse artigo, é essencial equalizarmos o nosso referencial a respeito do que é CTPS Digital.

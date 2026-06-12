@@ -5,6 +5,21 @@ pubDate: 2020-09-15
 category: "Digitalização"
 author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2023/06/x04_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.rMwMyelDTe.webp"
+seoDescription: "Modelo mental da consultoria híbrida: disponibilidade vale mais que presença física, o foco é o resultado (não a hora) e quanto menos o cliente depende de você, mais você escala."
+tldr: "A consultoria híbrida exige ajustar o modelo mental: disponibilidade vale mais que presença física, o foco é o resultado do projeto (não a hora de consultoria) e quanto menos o cliente depende de você, mais você escala — porque dependência é o oposto de escalar."
+keywords:
+  - "consultoria híbrida"
+  - "modelo mental"
+  - "disponibilidade"
+  - "escalar consultoria"
+  - "foco no resultado"
+faq:
+  - pergunta: "O que muda no modelo mental da consultoria híbrida?"
+    resposta: "A disponibilidade passa a valer mais que a presença física e o foco vai para o resultado do projeto, não para a hora de consultoria."
+  - pergunta: "Por que reduzir a dependência do consultor?"
+    resposta: "Porque quanto maior a dependência, menos você escala — a dependência é o oposto de escalar."
+  - pergunta: "O que o cliente realmente quer da consultoria?"
+    resposta: "O necessário para promover a transformação — o resultado — e não a sua presença física constante."
 ---
 
 <p class="push--ends">A <a href="/consultoria-online-por-onde-comecar">consultoria digital</a> é aquela que consegue proporcionar uma experiência de transformação sem a necessidade de contato presencial. No entanto, para isso é preciso ajustar seu modelo mental modificando crenças.</p>

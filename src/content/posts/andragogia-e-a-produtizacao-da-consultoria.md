@@ -5,6 +5,21 @@ pubDate: 2020-09-23
 category: "Produtização"
 author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2023/06/x05_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.5NbrWrlovS.webp"
+seoDescription: "Andragogia e a produtização da consultoria: use as bases da educação de adultos para transformar seu serviço em produtos e escalar com qualidade e método."
+tldr: "O mercado é infinitamente maior que a sua capacidade de atender no modelo manual. Para escalar com qualidade, é preciso produtizar o serviço — transformar a consultoria em produtos — e fundamentar essa transformação na andragogia (a ciência de como adultos aprendem), apoiada por método e tecnologia."
+keywords:
+  - "andragogia"
+  - "produtização de consultoria"
+  - "escalar consultoria"
+  - "educação de adultos"
+  - "consultoria híbrida"
+faq:
+  - pergunta: "O que a andragogia tem a ver com a consultoria?"
+    resposta: "A andragogia (como adultos aprendem) é a base para produtizar a consultoria, estruturando a transferência de conhecimento para o cliente aprender e se transformar sem a presença constante do consultor."
+  - pergunta: "Por que produtizar a consultoria?"
+    resposta: "Porque o mercado é maior que a sua capacidade de atender manualmente — produtizar permite escalar com qualidade e mais disponibilidade ao cliente."
+  - pergunta: "Quais os pilares da consultoria híbrida?"
+    resposta: "Transferência de conhecimento, método e tecnologia — que juntos permitem escalar com qualidade."
 ---
 
 Primeiro de tudo é ‌preciso‌ ‌entender‌ ‌a relação do conceito da andragogia com a produtização para consequentemente escalar sua consultoria.

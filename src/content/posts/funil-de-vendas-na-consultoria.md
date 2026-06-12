@@ -5,6 +5,21 @@ pubDate: 2020-09-15
 category: "Marketing"
 author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2023/06/x03_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.xcvw8DoVo5.webp"
+seoDescription: "Funil de vendas na consultoria: domine as taxas de conversão de cada etapa — atrair, gerar leads e gerir — para escalar com segurança e previsibilidade."
+tldr: "Escalar a consultoria com segurança exige dominar o funil de vendas e as taxas de conversão de cada etapa. O fluxo: atrair visitantes (com o cliente ideal definido e campanhas no Google, Facebook e LinkedIn), gerar leads (com uma landing page que converte) e gerir o funil com software."
+keywords:
+  - "funil de vendas"
+  - "consultoria"
+  - "taxa de conversão"
+  - "gerar leads"
+  - "previsibilidade"
+faq:
+  - pergunta: "O que é o funil de vendas na consultoria?"
+    resposta: "É o caminho do cliente da atração à conversão — atrair visitantes, gerá-los como leads e geri-los até a venda, monitorando a conversão de cada etapa."
+  - pergunta: "Qual a primeira pergunta no funil de vendas?"
+    resposta: "Qual é a taxa média de conversão do seu vendedor — dominar as taxas de cada etapa é a base para escalar com previsibilidade."
+  - pergunta: "Como atrair clientes no topo do funil?"
+    resposta: "Definindo o perfil de cliente ideal e criando campanhas no Google, Facebook e LinkedIn para atrair a atenção dele."
 ---
 
 <p class="push--ends">Todo raciocínio de marketing está em masterizar e compreender o nível de vendas e taxas de conversão em todas as etapas do funil de vendas.</p>

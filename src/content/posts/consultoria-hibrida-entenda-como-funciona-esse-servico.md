@@ -5,6 +5,21 @@ pubDate: 2020-09-10
 category: "Digitalização"
 author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2023/06/x02_imagem-consultoria_Prancheta-1.jpg.pagespeed.ic_.lvfHIa3-zR.webp"
+seoDescription: "Consultoria híbrida: entenda como funciona e compare com os modelos tradicional, compartilhado e faça-você-mesmo — mais atenção ao cliente com menos viagens e horários."
+tldr: "A consultoria híbrida combina o melhor dos modelos: entrega valor por uma plataforma customizada, com menos viagens e preocupação com horários e mais atenção ao cliente. Conheça os modelos (tradicional, compartilhado, faça-você-mesmo e híbrido) e veja qual mais vale a pena."
+keywords:
+  - "consultoria híbrida"
+  - "modelos de consultoria"
+  - "consultoria digital"
+  - "escalar consultoria"
+  - "plataforma"
+faq:
+  - pergunta: "O que é consultoria híbrida?"
+    resposta: "Um modelo que combina o conhecimento do consultor com tecnologia (plataforma customizada), entregando valor com menos dependência de viagens e horários."
+  - pergunta: "Quais os modelos de consultoria?"
+    resposta: "Tradicional (consultor vai à empresa), compartilhada (cliente vai ao consultor, via workshops), faça-você-mesmo (conhecimento encapsulado) e híbrida (combinação com tecnologia)."
+  - pergunta: "Por que escolher a consultoria híbrida?"
+    resposta: "Porque entrega mais atenção e tempo ao cliente com menos preocupação com horários e deslocamentos, via plataforma."
 ---
 
 Se imagine sem tantas preocupações com horários, viagens a trabalho, questões pessoais, com muita mais atenção e tempo através de uma plataforma customizada para o seu cliente e para o negócio dele, tudo isso e mais um pouco por meio da consultoria híbrida.

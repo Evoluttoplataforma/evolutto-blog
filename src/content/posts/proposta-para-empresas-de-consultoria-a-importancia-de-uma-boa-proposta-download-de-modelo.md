@@ -5,6 +5,21 @@ pubDate: 2018-04-26
 category: "Gestão"
 author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2023/06/xbandeiras-cartao-300x149.png.pagespeed.ic_.VWfUhxJDfz.webp"
+seoDescription: "Proposta para empresas de consultoria: por que uma boa proposta é crucial na decisão de contratação — e os elementos essenciais (abertura, introdução e mais) + modelo para download."
+tldr: "A proposta é crucial na decisão de contratar uma consultoria — uma proposta mal feita pode inviabilizar até um bom consultor. Os elementos essenciais começam por uma página de abertura direta e personalizada e uma breve introdução que endereça o cliente. Há um modelo disponível para download."
+keywords:
+  - "proposta de consultoria"
+  - "modelo de proposta"
+  - "fechar contratos"
+  - "primeira impressão"
+  - "comercial"
+faq:
+  - pergunta: "Por que uma boa proposta é importante na consultoria?"
+    resposta: "Porque é crucial na decisão de contratação — uma proposta mal feita pode inviabilizar a contratação até de um bom consultor."
+  - pergunta: "Quais os elementos essenciais de uma proposta?"
+    resposta: "Página de abertura direta e personalizada, breve introdução que endereça o cliente e os demais itens que estruturam a oferta de forma clara."
+  - pergunta: "Como causar boa primeira impressão na proposta?"
+    resposta: "Sendo direto no título, personalizando com imagens relevantes ao cliente e organizando os elementos de forma clara e profissional."
 ---
 
 Sabia que a proposta para empresas de consultoria é crucial no momento de decisão pela contratação dos serviços de consultoria? É verdade! Uma proposta mal feita pode inviabilizar a contratação de um bom consultor. Neste pequeno post vou te dar dicas infalíveis para arrasar na proposta e deixar uma excelente primeira impressão!

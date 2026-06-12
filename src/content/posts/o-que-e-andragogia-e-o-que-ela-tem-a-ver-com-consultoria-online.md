@@ -5,6 +5,21 @@ pubDate: 2019-02-06
 category: "Geral"
 author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2023/06/xkit-produtizacao-servico-evolutto-min.jpg.pagespeed.ic_.bOLRtw7oeo-1024x495.jpg"
+seoDescription: "O que é andragogia e o que tem a ver com consultoria online: é o ensino para adultos — base da transferência de conhecimento, um dos 3 pilares da consultoria híbrida."
+tldr: "Andragogia é o ensino para adultos (assim como a pedagogia é para crianças). Ela é a base da transferência de conhecimento — um dos 3 pilares da consultoria híbrida, junto a método e tecnologia — e ensina como adultos realmente aprendem, essencial para a consultoria online."
+keywords:
+  - "andragogia"
+  - "ensino para adultos"
+  - "consultoria online"
+  - "transferência de conhecimento"
+  - "consultoria híbrida"
+faq:
+  - pergunta: "O que é andragogia?"
+    resposta: "É o ensino voltado para adultos — assim como a pedagogia é para crianças, a andragogia trata de como adultos aprendem."
+  - pergunta: "O que a andragogia tem a ver com consultoria online?"
+    resposta: "É a base da transferência de conhecimento, um dos 3 pilares da consultoria híbrida, garantindo que o cliente adulto realmente aprenda e se transforme."
+  - pergunta: "Quais os 3 pilares da consultoria híbrida?"
+    resposta: "Transferência de conhecimento (apoiada na andragogia), método e tecnologia."
 ---
 
 <div id="fws_64933e8abf4de" class="wpb_row vc_row-fluid vc_row" data-column-margin="default" data-midnight="dark">

@@ -5,6 +5,21 @@ pubDate: 2019-03-18
 category: "Digitalização"
 author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2023/06/xkit-produtizacao-servico-evolutto-min.jpg.pagespeed.ic_.bOLRtw7oeo-1024x495.jpg"
+seoDescription: "Como produtizar consultoria: transforme seu método em produto para dar ao cliente mais controle e profundidade, vencendo os gargalos e paradigmas do modelo tradicional."
+tldr: "Na nova economia, o debate não é mais como atender, e sim como produtizar a consultoria — mesmo havendo personalização em cada projeto. Produtizar dá ao cliente mais controle e profundidade e elimina os gargalos do modelo tradicional, mas exige vencer os paradigmas do setor."
+keywords:
+  - "como produtizar consultoria"
+  - "produtização"
+  - "escalar consultoria"
+  - "método de consultoria"
+  - "nova economia"
+faq:
+  - pergunta: "O que é produtizar consultoria?"
+    resposta: "É transformar o método e a expertise em um produto, dando ao cliente mais controle e profundidade e reduzindo os gargalos do modelo tradicional."
+  - pergunta: "Dá para produtizar mesmo com personalização?"
+    resposta: "Sim. Sempre há uma dose de personalização, mas o núcleo do serviço pode ser estruturado em produto replicável."
+  - pergunta: "O que dificulta a produtização?"
+    resposta: "Os paradigmas do setor — é preciso atitude para vencer crenças antigas sobre como a consultoria deve ser entregue."
 ---
 
 <div id="fws_6490ca27250aa" class="wpb_row vc_row-fluid vc_row" data-column-margin="default" data-midnight="dark">

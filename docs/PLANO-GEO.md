@@ -55,11 +55,21 @@ Para cada lote de posts:
 ## Status dos lotes
 | Fase | Posts | Status | Commit |
 |------|-------|--------|--------|
-| 0 — Piloto | 3 | ✅ concluído | 7ab0e3c |
-| 1 — Lote 1 | 10 | ✅ concluído (build ok, render ok) | 2b1b932 |
-| 2..N | ~138 restantes | em andamento (lotes de ~10) | — |
+| 0 — Piloto | 3 | ✅ | 7ab0e3c |
+| 1 — Lote 1 | 10 | ✅ | 2b1b932 |
+| 1 — Lote 2 | 14 | ✅ | b7fd421 |
+| 1 — Lote 3 | 14 | ✅ | e9bde3f |
+| 1 — Lote 4 | 14 | ✅ | 5aeb031 |
+| 1 — Lote 5 | 14 | ✅ | 8b00ff9 |
+| 1 — Lote 6 | 14 | ✅ | a253e08 |
+| 1 — Lote 7 | 14 | ✅ | c37d68b |
+| 1 — Lote 8 | 14 | ✅ | 2f52f99 |
+| 1 — Lote 9 | 14 | ✅ | fba7b8e |
+| 1 — Lote 10 | 14 | ✅ (+ remoção de spam) | 3e5ef04 |
+| 1 — Lote 11 | 12 | ✅ FINAL | (este commit) |
 
-**Progresso: 13/151 posts enriquecidos.**
+**✅ CONCLUÍDO: 151/151 posts enriquecidos com TL;DR + FAQ + keywords + seoDescription.**
+Build ok em todos os lotes; corpo dos artigos intocado; 0 alucinações (fiel ao texto).
 
 ### Posts do piloto (Fase 0)
 - modelo-de-negocio-para-consultoria-como-inovar-e-crescer

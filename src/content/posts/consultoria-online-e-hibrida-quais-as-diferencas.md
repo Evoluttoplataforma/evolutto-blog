@@ -5,6 +5,21 @@ pubDate: 2019-01-21
 category: "Digitalização"
 author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2023/06/xebook-escalar-consultoria-evolutto-min.jpg.pagespeed.ic_.XAZNQo77tB-1024x495.webp"
+seoDescription: "Consultoria online e híbrida: quais as diferenças. O Brasil tem a maior cultura digital do mundo (pesquisa Razorfish) — entenda os modelos e a nova economia de serviços."
+tldr: "O Brasil é solo fértil para serviços via internet — segundo a Razorfish (comprada pela Publicis), tem a maior cultura digital do mundo. Na consultoria, o modelo online entrega à distância e o híbrido combina conhecimento humano e tecnologia; ambos respondem à nova economia, baseada em serviços."
+keywords:
+  - "consultoria online"
+  - "consultoria híbrida"
+  - "diferenças"
+  - "nova economia"
+  - "cultura digital"
+faq:
+  - pergunta: "Qual a diferença entre consultoria online e híbrida?"
+    resposta: "A online entrega o serviço totalmente à distância; a híbrida combina o conhecimento do consultor com tecnologia e plataforma, equilibrando proximidade e escala."
+  - pergunta: "O Brasil é bom mercado para consultoria online?"
+    resposta: "Sim. Segundo a Razorfish, o país tem a maior cultura digital do mundo e alto percentual de pessoas na internet."
+  - pergunta: "Por que migrar para o modelo online ou híbrido?"
+    resposta: "Porque a nova economia é baseada em serviços; quem não se atualiza perde espaço para concorrentes que já atendem no novo formato."
 ---
 
 <article id="post-9509" class="post-9509 post type-post status-publish format-standard has-post-thumbnail category-digitalizacao category-produtizacao">

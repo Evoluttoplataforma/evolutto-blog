@@ -5,6 +5,21 @@ pubDate: 2019-04-29
 category: "Atendimento"
 author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2023/06/xkit-produtizacao-servico-evolutto-min.jpg.pagespeed.ic_.bOLRtw7oeo-1024x495.jpg"
+seoDescription: "O que a experiência do usuário (UX) tem a ver com consultoria online: na nova economia, o cliente precisa estar no centro — uma experiência incrível é diferencial decisivo."
+tldr: "Na nova economia, cercada de serviços, o cliente (usuário) precisa estar no centro de toda estratégia. A experiência do usuário (UX) — o foco total na satisfação ao usar o produto ou serviço — é decisiva também na consultoria online: uma experiência incrível fideliza e diferencia."
+keywords:
+  - "experiência do usuário"
+  - "UX"
+  - "consultoria online"
+  - "satisfação do cliente"
+  - "nova economia"
+faq:
+  - pergunta: "O que é experiência do usuário (UX)?"
+    resposta: "É o foco total na satisfação do usuário ao usar um produto ou serviço — colocar o cliente no centro de todas as estratégias."
+  - pergunta: "O que UX tem a ver com consultoria online?"
+    resposta: "Tudo: na nova economia, uma experiência incrível do cliente é o que fideliza e diferencia a consultoria da concorrência."
+  - pergunta: "Por que o cliente precisa estar no centro?"
+    resposta: "Porque, cercado de opções, ele escolhe quem oferece a melhor experiência — UX deixou de ser detalhe e virou estratégia."
 ---
 
 <div id="fws_649223fe43136" class="wpb_row vc_row-fluid vc_row" data-column-margin="default" data-midnight="dark">

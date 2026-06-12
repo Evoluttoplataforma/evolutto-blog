@@ -4,6 +4,21 @@ description: "Nos últimos meses falamos muito sobre a consultoria híbrida. Abo
 pubDate: 2018-05-14
 category: "Digitalização"
 author: "Equipe Evolutto"
+seoDescription: "Case Implantta Consultoria: como a consultora Aparecida, de Maceió, escala sua empresa com a consultoria híbrida. Um bate-papo real sobre conceito, método e benefícios."
+tldr: "A consultoria híbrida deixa de ser teoria neste case real: a consultora Aparecida, da Implantta Consultoria (Maceió), conta em um webinar como vem escalando sua empresa com o método híbrido — conceito, metodologia e benefícios aplicados na prática."
+keywords:
+  - "case Implantta"
+  - "consultoria híbrida"
+  - "case de sucesso"
+  - "escalar consultoria"
+  - "Aparecida"
+faq:
+  - pergunta: "O que mostra o case da Implantta Consultoria?"
+    resposta: "Como a consultora Aparecida, de Maceió, vem escalando sua empresa de consultoria aplicando o método da consultoria híbrida na prática."
+  - pergunta: "A consultoria híbrida funciona na prática?"
+    resposta: "Sim. O case da Implantta é um exemplo real de quem aderiu ao método e está escalando a empresa."
+  - pergunta: "Onde fica a Implantta Consultoria?"
+    resposta: "Em Maceió, com atuação em serviços de consultoria que adotaram o modelo híbrido."
 ---
 
 Nos últimos meses falamos muito sobre a consultoria híbrida. Abordamos o conceito, detalhamos a metodologia e, principalmente discorremos sobre os principais benefícios.

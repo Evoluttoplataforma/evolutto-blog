@@ -4,6 +4,21 @@ description: "Crescer sem cuidar de marketing e vendas é impossível. Ainda ou�
 pubDate: 2019-01-18
 category: "Escala"
 author: "Equipe Evolutto"
+seoDescription: "Marketplace Evolutto: novo canal de atração de leads para consultorias. Indicação é ótima, mas não pode ser o único canal — conheça o marketplace do ecossistema Evolutto."
+tldr: "Crescer sem marketing e vendas é impossível, e a indicação (member get member), embora ótima, não pode ser o único canal. O Marketplace Evolutto é um canal de atração de clientes para consultores: nos primeiros dias já gerou milhares de sessões, dezenas de leads, várias propostas e o primeiro contrato fechado."
+keywords:
+  - "Marketplace Evolutto"
+  - "atração de leads"
+  - "canais de aquisição"
+  - "indicação"
+  - "escalar consultoria"
+faq:
+  - pergunta: "O que é o Marketplace Evolutto?"
+    resposta: "Um canal do ecossistema Evolutto criado para atrair clientes (leads) para os consultores da plataforma."
+  - pergunta: "Indicação pode ser o único canal de vendas?"
+    resposta: "Não. A indicação (member get member) é excelente, mas depender só dela limita o crescimento — é preciso diversificar canais."
+  - pergunta: "O Marketplace Evolutto traz resultado?"
+    resposta: "Sim. Logo nos primeiros dias gerou milhares de sessões, dezenas de leads, várias propostas e o primeiro contrato fechado."
 ---
 
 Crescer sem cuidar de marketing e vendas é impossível.

@@ -5,6 +5,21 @@ pubDate: 2019-01-28
 category: "Disrupção"
 author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2023/06/xinfografico-autoridade-consultoria-evolutto-min.jpg.pagespeed.ic_.T451f7msqI-1024x495.jpg"
+seoDescription: "Marketing digital para consultoria: pare de depender só de indicação. Entenda os fundamentos, defina seu cliente ideal e construa autoridade — hoje isso é fundamental."
+tldr: "Na consultoria tradicional, os clientes vêm por indicação — mas, na nova economia, isso não basta. Entender os fundamentos do marketing digital, definir o cliente ideal e construir autoridade deixou de ser diferencial e virou fundamental para o consultor crescer."
+keywords:
+  - "marketing digital para consultoria"
+  - "autoridade"
+  - "cliente ideal"
+  - "consultoria híbrida"
+  - "atrair clientes"
+faq:
+  - pergunta: "Marketing digital é essencial para consultoria?"
+    resposta: "Sim. Hoje, entender os fundamentos do marketing digital, o posicionamento e a autoridade deixou de ser diferencial e virou fundamental."
+  - pergunta: "Dá para depender só de indicação?"
+    resposta: "Não na nova economia. A indicação é ótima, mas insuficiente — é preciso atrair clientes ativamente pelo digital."
+  - pergunta: "Por onde começar o marketing digital da consultoria?"
+    resposta: "Respondendo: quem é o cliente ideal, quantos clientes você quer e quanto precisa vender — para então estruturar a estratégia."
 ---
 
 <div id="fws_6491958e85b0d" class="wpb_row vc_row-fluid vc_row" data-column-margin="default" data-midnight="dark">

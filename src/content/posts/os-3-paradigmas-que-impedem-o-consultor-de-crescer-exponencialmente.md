@@ -4,6 +4,21 @@ description: "Existem coisas que só com o tempo nós adquirimos, uma delas é a
 pubDate: 2018-04-26
 category: "Disrupção"
 author: "Equipe Evolutto"
+seoDescription: "Os 3 paradigmas que impedem o consultor de crescer exponencialmente: começa por 'proteger o conhecimento' — crença limitante que trava a escala. Veja como quebrá-los."
+tldr: "Crescer exponencialmente exige quebrar paradigmas. O 1º é a crença de que o consultor precisa proteger o conhecimento — por medo de perder o cliente ou de ensinar o concorrente. É uma crença limitante: quanto mais conhecimento você compartilha, mais autoridade e clientes conquista."
+keywords:
+  - "paradigmas da consultoria"
+  - "crenças limitantes"
+  - "crescer exponencialmente"
+  - "proteger conhecimento"
+  - "escalar consultoria"
+faq:
+  - pergunta: "Qual o primeiro paradigma que trava o consultor?"
+    resposta: "A crença de que precisa proteger o conhecimento — por medo de perder o cliente ou de ensinar um concorrente."
+  - pergunta: "Compartilhar conhecimento faz perder clientes?"
+    resposta: "Não. É uma crença limitante: quanto mais conhecimento você compartilha, mais autoridade e clientes você conquista."
+  - pergunta: "Como crescer exponencialmente como consultor?"
+    resposta: "Quebrando os paradigmas limitantes do setor — começando por abandonar o medo de compartilhar o que sabe."
 ---
 
 Existem coisas que só com o tempo nós adquirimos, uma delas é a experiência! No texto de hoje, gostaria de compartilhar minha jornada empreendedora como consultor.

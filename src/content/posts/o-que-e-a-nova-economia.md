@@ -5,6 +5,21 @@ pubDate: 2019-02-18
 category: "Disrupção"
 author: "Equipe Evolutto"
 cover: "https://evolutto.com"
+seoDescription: "O que é a nova economia: a transição de uma economia de produtos para uma de serviços, onde o acesso vale mais que a posse (Spotify, Uber, Airbnb) — e o que muda na consultoria."
+tldr: "A nova economia é a transição de uma indústria baseada em produtos para uma economia de serviços, impulsionada pela tecnologia e por novos comportamentos de consumo. Nela, o acesso vale mais que a posse (como Spotify, Uber e Airbnb) — e a consultoria também precisa se reinventar nesse modelo."
+keywords:
+  - "nova economia"
+  - "economia de serviços"
+  - "acesso vs posse"
+  - "transformação digital"
+  - "consumo"
+faq:
+  - pergunta: "O que é a nova economia?"
+    resposta: "É a transição de uma economia baseada em produtos para uma voltada a serviços, impulsionada pela tecnologia e por mudanças no comportamento do consumidor."
+  - pergunta: "Por que o acesso vale mais que a posse?"
+    resposta: "Porque consumimos cada vez mais via serviços (Spotify, Uber, Airbnb) em vez de possuir bens — o foco é o acesso contínuo, não a propriedade."
+  - pergunta: "O que a nova economia muda na consultoria?"
+    resposta: "A consultoria também migra para serviços digitais e recorrentes, em vez do modelo tradicional baseado em presença e posse."
 ---
 
 <div id="fws_64911107ef900" class="wpb_row vc_row-fluid vc_row" data-column-margin="default" data-midnight="dark">

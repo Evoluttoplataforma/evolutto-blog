@@ -37,7 +37,7 @@ O mundo nunca esteve tão saturado de opções. Seja na internet, no varejo ou e
 Estudos mostram que o tempo médio de atenção das pessoas está diminuindo. Sua marca precisa captar e reter o interesse imediatamente, entregando uma mensagem clara e impactante.</li>
  	<li><strong>Mercado Saturado</strong>
 Com tantos produtos e serviços competindo, um posicionamento estratégico ajuda sua marca a ser lembrada e preferida.</li>
- 	<li><strong>Tomada de Decisão Emocional</strong>
+ 	<li><strong><a href="https://orbitgestao.com.br" target="_blank" rel="noopener">Tomada de Decisão</a> Emocional</strong>
 Pesquisas indicam que as pessoas compram com emoção e justificam com a razão. Um posicionamento estratégico eficaz ativa os gatilhos emocionais certos e cria um apelo irresistível.</li>
 </ol>
 <h3><strong>Os Pilares do Posicionamento Estratégico</strong></h3>

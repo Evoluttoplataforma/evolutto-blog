@@ -80,7 +80,7 @@ Existem penalidades severas devido a erros e omissões.
 
 Portanto, é mais indicado a contratação de uma contabilidade terceirizada, para ter sucesso, especialmente no momento de abertura de empresa.
 
-Esses profissionais não são apenas bons em burocracia, mas também atuam em auditoria, capitalização de investimentos, seguros, previdência social, perícia contábil e controle de direitos.
+Esses profissionais não são apenas bons em burocracia, mas também atuam em <a href="https://templum.com.br" target="_blank" rel="noopener">auditoria</a>, capitalização de investimentos, seguros, previdência social, perícia contábil e controle de direitos.
 
 Com um profissional tão importante ajudando sua empresa a manter a legitimidade jurídica sem pagar impostos abusivos, seu negócio consegue ter economia e se manter seguro.
 

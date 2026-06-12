@@ -97,7 +97,7 @@ O processo se baseia em seis elementos essenciais:
 <ol>
  	<li><strong>Onboarding</strong>: Orientação sobre uso, horários ideais, acordos e recomprometimento.</li>
 </ol>
-6. <strong>Gestão de Engajamento</strong>: Acompanhamento ativo por indicadores e alertas automáticos.
+6. <strong>Gestão de Engajamento</strong>: Acompanhamento ativo por <a href="https://orbitgestao.com.br" target="_blank" rel="noopener">indicadores</a> e alertas automáticos.
 
 Com isso, as maiores dores – como a desorganização das etapas, inadimplência no avanço, reincidência de dúvidas e baixa participação – desaparecem.
 <h3>Exemplo Prático: Jornada de Sucesso</h3>

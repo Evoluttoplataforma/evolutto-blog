@@ -99,7 +99,7 @@ Outro fator crucial para aumentar a monetização é diversificar seu portfólio
  	<li>Você é um consultor financeiro e oferece:
 <ul>
  	<li>Uma mentoria sobre gestão de fluxo de caixa (entrada).</li>
- 	<li>Um programa de análise financeira e planejamento estratégico (intermediário).</li>
+ 	<li>Um programa de análise financeira e <a href="https://orbitgestao.com.br" target="_blank" rel="noopener">planejamento estratégico</a> (intermediário).</li>
  	<li>Um acompanhamento personalizado mensal com análise de indicadores (premium).</li>
 </ul>
 </li>

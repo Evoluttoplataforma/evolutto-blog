@@ -22,7 +22,7 @@ faq:
     resposta: "Planejamento estratégico fundamentado na prática somado à digitalização acelerada do negócio."
 ---
 
-<h2>Planejamento Estratégico 2024: Transformando Consultorias em Potências Digitais</h2>
+<h2><a href="https://orbitgestao.com.br" target="_blank" rel="noopener">Planejamento Estratégico</a> 2024: Transformando Consultorias em Potências Digitais</h2>
 <span style="font-weight: 400;">À medida que entramos em 2024, as consultorias enfrentam um cenário de negócios transformado pela digitalização acelerada. </span><a href="https://www.youtube.com/watch?v=cqtYEogaw8E&amp;t=5491s&amp;pp=ygUIZXZvbHV0dG8%3D"><span style="font-weight: 400;">Neste vídeo</span></a><span style="font-weight: 400;">, nosso CEO, Igor Furniel, fala sobre o "Planejamento 2024: O Motor de Crescimento Evolutto" e oferece uma visão estratégica para as empresas de transformação neste novo ano.</span>
 
 https://www.youtube.com/watch?v=cqtYEogaw8E

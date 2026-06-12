@@ -75,7 +75,7 @@ Eliminar tarefas não significa deixar de entregar valor, mas sim encontrar form
 
 &nbsp;
 <h3 data-pm-slice="1 1 []"><strong>FAQs</strong></h3>
-<strong>O que significa eliminar tarefas em uma consultoria?</strong> Significa substituir tarefas manuais por processos automatizados e indicadores, liberando tempo e energia do consultor.
+<strong>O que significa eliminar tarefas em uma consultoria?</strong> Significa substituir tarefas manuais por processos automatizados e <a href="https://orbitgestao.com.br" target="_blank" rel="noopener">indicadores</a>, liberando tempo e energia do consultor.
 
 <strong>Posso personalizar sem executar tarefas?</strong> Sim, a tecnologia permite personalização por meio de diagnósticos e fluxos dinâmicos, sem execução manual.
 

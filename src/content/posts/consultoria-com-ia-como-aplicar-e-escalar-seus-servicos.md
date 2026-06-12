@@ -47,7 +47,7 @@ faq:
 <h3><b>Exemplo real: como escalar dores recorrentes com IA</b></h3>
 <span style="font-weight: 400;">Vamos a um caso prático. Uma consultoria que ajuda empresas a obter certificações ISO pode encerrar o projeto ao atingir o objetivo. Mas as dores não acabam ali.</span>
 
-<span style="font-weight: 400;">Gestão de documentos, monitoramento de indicadores e treinamentos são necessidades contínuas. É aqui que entram as </span><b>microsoluções com IA</b><span style="font-weight: 400;">: pequenas ferramentas que resolvem problemas específicos com alta eficiência — e geram receita contínua.</span>
+<span style="font-weight: 400;">Gestão de documentos, monitoramento de <a href="https://orbitgestao.com.br" target="_blank" rel="noopener">indicadores</a> e treinamentos são necessidades contínuas. É aqui que entram as </span><b>microsoluções com IA</b><span style="font-weight: 400;">: pequenas ferramentas que resolvem problemas específicos com alta eficiência — e geram receita contínua.</span>
 
 <span style="font-weight: 400;">Esse modelo é replicável em qualquer nicho: de RH a finanças, de marketing à educação corporativa.</span>
 <h3><b>A mentalidade por trás da transformação com IA</b></h3>

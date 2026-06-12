@@ -50,7 +50,7 @@ Ao organizar cada passo do atendimento em fases, tarefas e conteúdos acessívei
  	<li>Deixa o cliente seguro sobre o resultado;</li>
  	<li>Otimiza processos e reduz gargalos operacionais;</li>
  	<li>Cria diferenciação e valor percebido para cobrar mais;</li>
- 	<li>Pode delegar, automatizar e acompanhar tudo por indicadores.</li>
+ 	<li>Pode delegar, automatizar e acompanhar tudo por <a href="https://orbitgestao.com.br" target="_blank" rel="noopener">indicadores</a>.</li>
 </ul>
 <h3>Case Real: Da Insegurança ao Sucesso Exponencial</h3>
 Basta ouvir o exemplo do André, que começou com dúvidas, mas em 90 dias passou de poucos clientes presenciais para 45 atendimentos ativos no Evolutto. Seu faturamento cresceu 152% e, de quebra, ganhou tempo de qualidade para a família.

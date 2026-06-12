@@ -73,7 +73,7 @@ A documentação dos seus processos é fundamental para garantir que eles possam
 <ul>
  	<li><strong>Etapas do atendimento:</strong> Descreva as atividades de cada fase do processo.</li>
  	<li><strong>Materiais de suporte:</strong> Inclua templates, checklists e scripts para reuniões.</li>
- 	<li><strong>Indicadores de desempenho:</strong> Defina métricas para acompanhar o sucesso das suas entregas.</li>
+ 	<li><strong><a href="https://orbitgestao.com.br" target="_blank" rel="noopener">Indicadores</a> de desempenho:</strong> Defina métricas para acompanhar o sucesso das suas entregas.</li>
 </ul>
 Além de facilitar a padronização, essa documentação também ajuda na delegação de tarefas para outros membros da equipe ou parceiros.
 <h2>Treinando e Delegando Tarefas para Ampliar sua Capacidade</h2>

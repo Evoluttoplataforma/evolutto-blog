@@ -60,7 +60,7 @@ Significa que o cliente encontra sozinho as respostas porque você preparou o te
 <h2>Você quer um consultor estrela ou um produto funcional?</h2>
 O ego às vezes atrapalha. Alguns querem que o cliente precise deles o tempo todo. Mas um negócio que escala, um negócio que fatura milhões, precisa de autonomia. E autonomia vem da clareza.
 
-No nosso produto de auditoria, por exemplo, a comunicação está toda empacotada. Quando a gente quer falar diretamente, falamos. Mas quando não é preciso, o produto fala por si só. E o cliente agradece.
+No nosso produto de <a href="https://templum.com.br" target="_blank" rel="noopener">auditoria</a>, por exemplo, a comunicação está toda empacotada. Quando a gente quer falar diretamente, falamos. Mas quando não é preciso, o produto fala por si só. E o cliente agradece.
 <h2>Conclusão: a melhor comunicação é a que evita a conversa desnecessária</h2>
 A gestão de projetos de consultoria precisa parar de ser uma coleção de improvisos e se tornar um sistema. Comunicação boa é comunicação planejada. E comunicação planejada é aquela que orienta o cliente antes que ele precise perguntar.
 

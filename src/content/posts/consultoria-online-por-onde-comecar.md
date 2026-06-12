@@ -146,7 +146,7 @@ Você precisa mostrar que estará disponível ao cliente no momento que ele mais
 
 Isso pode ser feito de diferentes formas:
 <ul>
- 	<li><b>Videoconferência:</b> Ajuda a construir uma relação de confiança, olho-no-olho, além de ser efetivo em reuniões tanto individuais como em grupo. Com a opção de compartilhamento de tela também pode ser utilizado para inspeções/auditorias guiadas;</li>
+ 	<li><b>Videoconferência:</b> Ajuda a construir uma relação de confiança, olho-no-olho, além de ser efetivo em reuniões tanto individuais como em grupo. Com a opção de compartilhamento de tela também pode ser utilizado para inspeções/<a href="https://templum.com.br" target="_blank" rel="noopener">auditoria</a>s guiadas;</li>
  	<li><b>Chat: </b>Canal direto de comunicação via mensagem que facilita tanto para o cliente resolver um problema pontual no momento que ele precisa como para o consultor resolver mais de um problema em diferentes clientes de forma simultânea;</li>
  	<li><strong>Chamados</strong>: Atendimento assíncrono permite que o cliente reporte dúvidas a qualquer hora em qualquer lugar tendo a sensação de poder e controle sobre aquele projeto contratado. O consultor, por sua vez, desenvolverá o atendimento gerenciando todos os chamados de todos os clientes e terá acesso a rastreabilidade de todas as conversas desenvolvidas em cada ticket de chamado aberto;</li>
  	<li><strong>Transferência de documentos:</strong> Para enviar material de apoio, documentos legais, análises financeiras, entre outros arquivos que também serão enviados de forma segura pelos seus clientes.</li>

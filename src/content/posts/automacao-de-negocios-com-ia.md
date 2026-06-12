@@ -86,7 +86,7 @@ E tudo isso é ancorado em tecnologia de ponta:
 <ol start="1" data-spread="false">
  	<li><strong>Mapeie seu método</strong> de transformação</li>
  	<li><strong>Digitalize suas trilhas</strong> com apoio do Evolutto</li>
- 	<li><strong>Implemente checkpoints</strong> para controle de qualidade</li>
+ 	<li><strong>Implemente checkpoints</strong> para <a href="https://templum.com.br" target="_blank" rel="noopener">controle de qualidade</a></li>
  	<li><strong>Desenhe um produto digital mínimo viável (MVP)</strong></li>
  	<li><strong>Ajuste com base em feedback e análise de dados</strong></li>
 </ol>

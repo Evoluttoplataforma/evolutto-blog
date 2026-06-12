@@ -87,7 +87,7 @@ faq:
 <h3 class="" data-start="3899" data-end="3931"><strong data-start="3903" data-end="3931">Vantagens das Anotações:</strong></h3>
 <ul data-start="3933" data-end="4251">
  	<li class="" data-start="3933" data-end="4035">
-<p class="" data-start="3935" data-end="4035"><strong data-start="3935" data-end="3961">Histórico de Decisões:</strong> Registro de mudanças e justificativas, facilitando auditorias e revisões.</p>
+<p class="" data-start="3935" data-end="4035"><strong data-start="3935" data-end="3961">Histórico de Decisões:</strong> Registro de mudanças e justificativas, facilitando <a href="https://templum.com.br" target="_blank" rel="noopener">auditoria</a>s e revisões.</p>
 </li>
  	<li class="" data-start="4036" data-end="4147">
 <p class="" data-start="4038" data-end="4147"><strong data-start="4038" data-end="4059">Contextualização:</strong> Comentários vinculados a tarefas específicas, proporcionando clareza sobre o andamento.</p>

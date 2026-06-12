@@ -65,7 +65,7 @@ Para isso, use dados concretos, exemplos específicos e demonstre que você já 
 
 <b>Exemplo ruim:</b>
 
-“Percebemos que sua empresa tem dificuldades na gestão de processos.”
+“Percebemos que sua empresa tem dificuldades na <a href="https://orbitgestao.com.br" target="_blank" rel="noopener">gestão de processos</a>.”
 
 <b>Exemplo bom:</b>
 

@@ -54,7 +54,7 @@ faq:
 <p class="" data-start="1645" data-end="1802">Com a área do cliente, é possível garantir que todos os consultores, unidades ou franqueados sigam a mesma linha de entrega — mesmo em realidades diferentes.</p>
 
 <h3 class="" data-start="1804" data-end="1852"><strong data-start="1808" data-end="1852">3. Dados Para Decisões Mais Inteligentes</strong></h3>
-<p class="" data-start="1853" data-end="1985">Com dashboards e registros automáticos, a tomada de decisão deixa de ser baseada em percepção e passa a ser orientada por evidência.</p>
+<p class="" data-start="1853" data-end="1985">Com dashboards e registros automáticos, a <a href="https://orbitgestao.com.br" target="_blank" rel="noopener">tomada de decisão</a> deixa de ser baseada em percepção e passa a ser orientada por evidência.</p>
 
 <h3 class="" data-start="1987" data-end="2027"><strong data-start="1991" data-end="2027">4. Integração com a Entrega Real</strong></h3>
 <p class="" data-start="2028" data-end="2143">Ao invés de ferramentas isoladas, tudo está conectado: onboarding, cronogramas, formulários, reuniões e documentos.</p>

@@ -96,7 +96,7 @@ Porém, você também pode se locomover até a mesma farmácia pois tem o desejo
 
 Na consultoria é a mesma coisa. As pessoas compram por dor ou desejo. Vamos a dois exemplos.
 
-Uma vez fomos procurados pelo dono de uma construtora que precisava, necessariamente, conquistar a certificação do PBQP-H para arrecadar fundos na caixa econômica e poder fazer parte do programa Minha Casa Minha Vida.
+Uma vez fomos procurados pelo dono de uma construtora que precisava, necessariamente, conquistar a <a href="https://templum.com.br" target="_blank" rel="noopener">certificação</a> do PBQP-H para arrecadar fundos na caixa econômica e poder fazer parte do programa Minha Casa Minha Vida.
 
 Nessa situação, o dono dessa construtora possuía uma dor latente, pois a certificação é uma necessidade e exigência do mercado para aprovação e participação em projetos governamentais.
 

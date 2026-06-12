@@ -77,7 +77,7 @@ Sem uma estratégia bem definida, um CRM nada mais é do que um repositório de 
 </ul>
 <h4><strong>5. Revise Métricas Regularmente</strong></h4>
 <ul>
- 	<li>Monitore indicadores como:
+ 	<li>Monitore <a href="https://orbitgestao.com.br" target="_blank" rel="noopener">indicadores</a> como:
 <ul>
  	<li>Taxa de resposta.</li>
  	<li>Tempo médio para contato.</li>

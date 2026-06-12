@@ -41,7 +41,7 @@ faq:
 <span style="font-weight: 400;">Exemplo de correção:</span>
 <ul>
  	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">De: “Consultoria de gestão para qualquer empresa”</span>&nbsp;</li>
- 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Para: “Consultoria de certificação PBQP-H para construtoras de habitação popular com mais de 15 colaboradores”</span>&nbsp;</li>
+ 	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Para: “Consultoria de <a href="https://templum.com.br" target="_blank" rel="noopener">certificação</a> PBQP-H para construtoras de habitação popular com mais de 15 colaboradores”</span>&nbsp;</li>
 </ul>
 <b>Quanto mais específico o seu perfil de cliente ideal, mais fácil será atrair, vender e entregar.</b>
 

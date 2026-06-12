@@ -63,4 +63,4 @@ A consultoria 100% personalizada tem um limite: o número de horas disponíveis.
 
 Essa estratégia permite que você <b>atenda mais clientes ao mesmo tempo</b>, sem perder a personalização.
 
-<b>Exemplo prático</b>: Um consultor que ajuda empresas a melhorar a gestão de processos pode criar um <b>curso online estruturado</b>, com encontros quinzenais para tirar dúvidas.
+<b>Exemplo prático</b>: Um consultor que ajuda empresas a melhorar a <a href="https://orbitgestao.com.br" target="_blank" rel="noopener">gestão de processos</a> pode criar um <b>curso online estruturado</b>, com encontros quinzenais para tirar dúvidas.

@@ -34,7 +34,7 @@ faq:
 <span style="font-weight: 400;">Dor: Consultores frequentemente atingem um teto operacional, onde, apesar de terem uma base de clientes estável, não conseguem escalar seu faturamento devido às limitações de tempo e recursos.</span>
 
 <span style="font-weight: 400;">Solução: Para escalar o negócio, é essencial diversificar a oferta de serviços, integrando soluções digitais que permitam atender a um maior número de clientes simultaneamente. Isso pode incluir a criação de cursos online, webinars, e consultoria assíncrona, utilizando plataformas como o Evolutto para gerenciar processos de forma eficiente e escalável.</span>
-<h3><b>Desafio 4: Manutenção e Auditoria de Processos a Distância</b></h3>
+<h3><b>Desafio 4: Manutenção e <a href="https://templum.com.br" target="_blank" rel="noopener">Auditoria</a> de Processos a Distância</b></h3>
 <span style="font-weight: 400;">Dor: A complexidade de manter a qualidade dos processos de negócios e a dificuldade de realizar auditorias a distância são preocupações recorrentes.</span>
 
 <span style="font-weight: 400;">Solução: Implementar um sistema de gestão que inclua suporte contínuo, como chat e chamados ilimitados, além de oferecer treinamento para a equipe do cliente. A auditoria de processos pode ser realizada remotamente, fornecendo relatórios detalhados de não conformidades e recomendando melhorias. Ferramentas como o Evolutto permitem a criação de um produto digital que acompanha todas as fases do projeto, com todos os departamentos da empresa do seu cliente, destacando entregáveis e facilitando o acompanhamento contínuo.</span>

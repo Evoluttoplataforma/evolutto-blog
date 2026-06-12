@@ -26,7 +26,7 @@ O modelo tradicional de consultoria enfrenta um problema que limita o cresciment
 
 Com isso, o Retorno sobre Investimento (ROI) da consultoria tende a ser baixo, já que há um aumento de esforço proporcional ao crescimento do faturamento.
 <h2><b>O que é ROI e Por Que Ele Importa para Consultorias?</b></h2>
-O Retorno sobre Investimento (ROI) é um dos indicadores mais importantes para avaliar a eficiência financeira de uma consultoria. Ele representa o percentual de retorno obtido em relação ao valor investido no negócio.
+O Retorno sobre Investimento (ROI) é um dos <a href="https://orbitgestao.com.br" target="_blank" rel="noopener">indicadores</a> mais importantes para avaliar a eficiência financeira de uma consultoria. Ele representa o percentual de retorno obtido em relação ao valor investido no negócio.
 
 <b>ROI = (Receita – Custo) / Custo × 100</b>
 <h2><b>Como o Evolutto Aumenta o ROI das Consultorias</b></h2>

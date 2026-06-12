@@ -5,6 +5,24 @@ pubDate: 2025-11-27
 category: "Geral"
 author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2025/11/Banner-Blog-2-300x103.png"
+seoDescription: "Vídeos com IA dobraram a geração de leads (de 268 para 538/mês) e reduziram o custo por lead de R$96 para R$54. Veja como criar vídeos de anúncio com IA e escalar."
+tldr: "Vídeos curtos produzidos com IA podem dobrar a geração de leads e reduzir quase pela metade o custo por lead. Num case real, os leads saltaram de 268 para 538 por mês (+100%), o custo por lead caiu de R$96 para R$54 e a conversão na landing page subiu 47% — com produção rápida e barata via ChatGPT e Google Flow."
+keywords:
+  - "vídeos com IA"
+  - "gerar leads com IA"
+  - "reduzir custo por lead"
+  - "Meta Ads"
+  - "marketing com inteligência artificial"
+  - "criativos com IA"
+faq:
+  - pergunta: "Vídeos com IA realmente aumentam os leads?"
+    resposta: "Sim. Num case real com Meta Ads, a geração de leads saltou de 268 para 538 por mês (+100%) usando vídeos de anúncio criados com inteligência artificial."
+  - pergunta: "Quanto os vídeos com IA reduzem o custo por lead?"
+    resposta: "No mesmo case, o custo por lead caiu de R$96 para R$54 — quase 50% de economia — e a conversão na landing page aumentou 47%."
+  - pergunta: "Como criar vídeos de anúncio com IA?"
+    resposta: "Roteiros gerados pelo ChatGPT, imagens e cenas criadas com ferramentas como o Google Flow e ajustes em tempo real no navegador, o que permite testar ideias e achar o criativo vencedor."
+  - pergunta: "Vídeos com IA servem para pequenas empresas e consultorias?"
+    resposta: "Sim. A IA tornou a produção acessível e barata, sem equipe, atores ou edição cara — o que beneficia PMEs, consultorias, autônomos e pequenas agências."
 ---
 
 <strong>Mini Podcast</strong>

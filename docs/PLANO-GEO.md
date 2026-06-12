@@ -55,8 +55,13 @@ Para cada lote de posts:
 ## Status dos lotes
 | Fase | Posts | Status | Commit |
 |------|-------|--------|--------|
-| 0 — Piloto | 3 | pendente | — |
-| 1 — Estratégico | ~20 | pendente | — |
+| 0 — Piloto | 3 | ✅ concluído (build ok, render ok) | (este commit) |
+| 1 — Estratégico | ~20 | pendente — aguardando aprovação do piloto | — |
 | 2..N | restante | pendente | — |
+
+### Posts do piloto (Fase 0)
+- modelo-de-negocio-para-consultoria-como-inovar-e-crescer
+- transformando-consultorias-como-o-evolutto-multiplica-seus-resultados
+- videos-com-ia
 
 _(atualizar esta tabela a cada lote)_

@@ -4,6 +4,21 @@ description: "O mês de março trouxe uma excelente notícia para o empreendedor
 pubDate: 2025-03-13
 category: "Case de Sucesso"
 author: "Equipe Evolutto"
+seoDescription: "Evolutto foi reconhecida internacionalmente pela ONU (ITC/OMC) no programa Primeira Exportação – Mulheres no Mundo, do Banco do Brasil e ApexBrasil. Conheça o case."
+tldr: "O Evolutto foi reconhecido internacionalmente como plataforma de projeto na jornada consultiva do programa Primeira Exportação – Mulheres no Mundo (Banco do Brasil + ApexBrasil), que recebeu reconhecimento do International Trade Centre (ITC), agência vinculada à ONU e à OMC."
+keywords:
+  - "Evolutto prêmio ONU"
+  - "plataforma de projeto"
+  - "Primeira Exportação Mulheres no Mundo"
+  - "Banco do Brasil ApexBrasil"
+  - "case de sucesso"
+faq:
+  - pergunta: "Qual reconhecimento o Evolutto recebeu?"
+    resposta: "Reconhecimento internacional do International Trade Centre (ITC), agência vinculada à ONU e à OMC, pela atuação no programa Primeira Exportação – Mulheres no Mundo."
+  - pergunta: "O que é o programa Primeira Exportação – Mulheres no Mundo?"
+    resposta: "Uma iniciativa do Banco do Brasil em parceria com a ApexBrasil para apoiar micro e pequenas empresas lideradas por mulheres a ingressarem no mercado internacional."
+  - pergunta: "Qual foi o papel do Evolutto no programa?"
+    resposta: "Estruturar e digitalizar a jornada consultiva do programa, com entrega organizada e acompanhamento, contribuindo para o reconhecimento internacional."
 ---
 
 <p data-start="494" data-end="1071">O mês de março trouxe uma excelente notícia para o empreendedorismo brasileiro e reforçou a importância de soluções digitais inteligentes. O <strong data-start="635" data-end="690">Evolutto foi reconhecido como plataforma de projeto</strong> ao participar da entrega estruturada da jornada consultiva do <strong data-start="753" data-end="812">Programa Primeira Exportação – Edição Mulheres no Mundo</strong>, uma iniciativa do <strong data-start="832" data-end="880">Banco do Brasil em parceria com a ApexBrasil</strong>, que recebeu reconhecimento internacional do <strong data-start="926" data-end="962">International Trade Centre (ITC)</strong> — agência vinculada à <strong data-start="985" data-end="1024">Organização das Nações Unidas (ONU)</strong> e à <strong data-start="1029" data-end="1070">Organização Mundial do Comércio (OMC)</strong>.</p>

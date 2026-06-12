@@ -4,6 +4,21 @@ description: "A automação de negócios com IA está revolucionando o setor de 
 pubDate: 2025-04-11
 category: "Geral"
 author: "Equipe Evolutto"
+seoDescription: "Automação de negócios com IA: o Motor 2 de Crescimento do Evolutto transforma a consultoria tradicional em um modelo digital e escalável, com liberdade de tempo e lucro previsível."
+tldr: "A automação de negócios com IA está transformando consultorias. O Motor 2 de Crescimento (Evolutto) cria um modelo de negócio escalável e digital que se integra ao consultivo tradicional (Motor 1) — traduzindo sua expertise numa estrutura replicável, com liberdade de tempo, lucro previsível e crescimento sem sobrecarga."
+keywords:
+  - "automação de negócios com IA"
+  - "motor 2 de crescimento"
+  - "escalar consultoria"
+  - "IA na consultoria"
+  - "Evolutto"
+faq:
+  - pergunta: "O que é o Motor 2 de Crescimento?"
+    resposta: "Um modelo de negócio escalável e digital que se integra à atuação consultiva tradicional (Motor 1), traduzindo a expertise do consultor em uma estrutura replicável apoiada por IA."
+  - pergunta: "Automação com IA elimina a consultoria tradicional?"
+    resposta: "Não. O Motor 2 não elimina o que você faz bem (Motor 1) — ele potencializa, criando uma camada escalável por cima."
+  - pergunta: "Quais os ganhos da automação de negócios com IA?"
+    resposta: "Liberdade de tempo, lucro com previsibilidade e crescimento exponencial sem sobrecarga operacional."
 ---
 
 <p data-pm-slice="1 1 []">A automação de negócios com IA está revolucionando o setor de consultorias. Em 2025, o que antes era sinônimo de presença física, agendas lotadas e soluções altamente customizadas está sendo transformado pela digitalização e automação com Inteligência Artificial. Esta mudança tem nome no Evolutto: <strong>Motor 2 de Crescimento</strong>. Uma abordagem estruturada, digital e escalável para transformar o modo como consultorias entregam valor e expandem seus resultados.</p>

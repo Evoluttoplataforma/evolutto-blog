@@ -4,6 +4,21 @@ description: "Você já se sentiu no escuro, sem saber qual cliente está engaja
 pubDate: 2025-03-27
 category: "Gestão"
 author: "Equipe Evolutto"
+seoDescription: "Gestão de dados para consultorias: o Evolutto substitui Power BI e Tableau com dashboards nativos e o DSI (Dias Sem Interação), que alerta onde a consultoria perde engajamento."
+tldr: "Sem dados em tempo real você descobre tarde que um projeto travou e o cliente desengajou. O Evolutto substitui Power BI e Tableau com dashboards nativos e o DSI (Dias Sem Interação) — um alerta que mostra quem está executando, quem está atrasado e onde agir imediatamente."
+keywords:
+  - "gestão de dados consultoria"
+  - "dashboards para consultoria"
+  - "DSI dias sem interação"
+  - "alternativa Power BI"
+  - "Evolutto"
+faq:
+  - pergunta: "O que é o DSI (Dias Sem Interação)?"
+    resposta: "Um painel de alerta do Evolutto que identifica onde a consultoria está perdendo engajamento — há quantos dias o cliente está sem interagir — para agir a tempo."
+  - pergunta: "Por que Power BI e Tableau são ineficientes para consultorias?"
+    resposta: "Pelo custo de integração, tempo de atualização e falta de dados em tempo real — enquanto você decifra números, o cliente desengaja."
+  - pergunta: "Como a gestão de dados ajuda a escalar a consultoria?"
+    resposta: "Mostrando em tempo real quem executa, quem atrasa e quem precisa de ação, permitindo decisões estratégicas e evitando projetos travados."
 ---
 
 <p class="zw-paragraph heading0" data-header="0" data-textformat="{&quot;fgc&quot;:&quot;rgb(0, 0, 0)&quot;,&quot;size&quot;:&quot;12.00&quot;,&quot;type&quot;:&quot;text&quot;}" data-margin-bottom="12pt" data-margin-top="12pt" data-hd-info="0" data-line-height="1.2" data-doc-id="2003266000001301004" data-doc-type="writer">Você já se sentiu no escuro, sem saber qual cliente está engajado ou parado? Já foi pego de surpresa por um projeto travado, sem sinais prévios? A ausência de gestão de dados para consultorias não apenas limita decisões estratégicas — ela bloqueia crescimento.</p>

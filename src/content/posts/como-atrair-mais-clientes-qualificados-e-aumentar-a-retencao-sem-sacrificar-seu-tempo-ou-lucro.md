@@ -4,6 +4,21 @@ description: "A dor de cabeça de muitos consultores não está necessariamente 
 pubDate: 2025-01-08
 category: "Gestão"
 author: "Equipe Evolutto"
+seoDescription: "Como atrair clientes qualificados e aumentar a retenção sem sacrificar tempo ou lucro: resolva os dois gargalos — prospecção ativa e retenção — com processos claros."
+tldr: "Os dois gargalos que travam a consultoria não são a qualidade do serviço, e sim a prospecção (atrair) e a retenção (manter) clientes. Ferramentas caras e prospecção ativa sem processo viram um buraco negro de dados — o que destrava é estruturar processos claros de aquisição e retenção."
+keywords:
+  - "atrair clientes qualificados"
+  - "retenção de clientes"
+  - "prospecção ativa"
+  - "CRM"
+  - "gestão de consultoria"
+faq:
+  - pergunta: "Qual o maior gargalo para crescer uma consultoria?"
+    resposta: "Não é a qualidade do serviço, e sim os processos de atrair novos clientes (prospecção) e reter os atuais."
+  - pergunta: "Por que meu CRM não traz resultado?"
+    resposta: "Porque contratar pessoas e adotar um CRM sem processos claros de qualificação vira um buraco negro de dados, sem leads realmente qualificados."
+  - pergunta: "Como aumentar a retenção de clientes?"
+    resposta: "Estruturando o acompanhamento e a entrega com processos claros, em vez de uma maratona de ajustes e insatisfações a cada cliente."
 ---
 
 A dor de cabeça de muitos consultores não está necessariamente na qualidade do serviço oferecido, mas sim nos processos que envolvem <strong>atrair novos clientes</strong> e, principalmente, <strong>manter os que já estão na casa</strong>.

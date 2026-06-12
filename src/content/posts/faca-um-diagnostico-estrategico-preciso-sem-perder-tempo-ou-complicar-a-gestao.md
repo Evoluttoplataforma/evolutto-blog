@@ -4,6 +4,21 @@ description: "O diagnóstico estratégico não é apenas uma etapa preliminar de
 pubDate: 2024-11-26
 category: "Gestão"
 author: "Equipe Evolutto"
+seoDescription: "Diagnóstico estratégico preciso sem complicar a gestão: use a matriz SWOT, o framework de Adizes e o conceito Jobs to be Done para transformar a análise em vantagem competitiva."
+tldr: "O diagnóstico estratégico é um processo contínuo que define a capacidade de adaptação e crescimento da empresa. Ferramentas como a matriz SWOT (forças, fraquezas, oportunidades, ameaças) e o framework de Adizes, somadas ao conceito Jobs to be Done, transformam a análise em vantagem competitiva duradoura."
+keywords:
+  - "diagnóstico estratégico"
+  - "matriz SWOT"
+  - "jobs to be done"
+  - "Adizes"
+  - "análise estratégica"
+faq:
+  - pergunta: "O que é diagnóstico estratégico?"
+    resposta: "Um processo contínuo de compreender o ambiente interno e externo da empresa para traçar um caminho sustentável e assertivo — não apenas uma etapa preliminar."
+  - pergunta: "O que é a matriz SWOT?"
+    resposta: "Uma ferramenta que mapeia Forças e Fraquezas (internas) e Oportunidades e Ameaças (externas) para estruturar o diagnóstico."
+  - pergunta: "Quais frameworks ajudam no diagnóstico estratégico?"
+    resposta: "A matriz SWOT, o framework de Isac Adizes e o conceito Jobs to be Done, combinados, tornam a análise uma vantagem competitiva."
 ---
 
 O diagnóstico estratégico não é apenas uma etapa preliminar de planejamento; é um processo contínuo e dinâmico que define a capacidade de adaptação e crescimento de uma empresa. Em um mercado competitivo e em constante transformação, compreender o ambiente interno e externo da organização é indispensável para traçar um caminho sustentável e assertivo.

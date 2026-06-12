@@ -4,6 +4,21 @@ description: "No universo da consultoria, o debate entre modelo de produto e mod
 pubDate: 2024-12-12
 category: "Produtização"
 author: "Equipe Evolutto"
+seoDescription: "Modelo de produto x modelo de projeto na consultoria: como escalar e multiplicar resultados sem abrir mão da personalização — e como combinar os dois estrategicamente."
+tldr: "O debate produto x projeto define a escala da consultoria. No modelo de produto, o conhecimento é encapsulado em algo replicável (trilhas digitais, frameworks, cronogramas automatizados) que o cliente consome sem a presença constante do consultor. Combinar produto e projeto maximiza resultados sem perder personalização."
+keywords:
+  - "modelo de produto consultoria"
+  - "produto x projeto"
+  - "escalar consultoria"
+  - "produtização"
+  - "personalização"
+faq:
+  - pergunta: "Qual a diferença entre modelo de produto e de projeto?"
+    resposta: "No modelo de produto o conhecimento é encapsulado em algo replicável e escalável (trilhas, frameworks); no de projeto, cada entrega é customizada e depende mais do consultor."
+  - pergunta: "Dá para escalar sem perder personalização?"
+    resposta: "Sim. Combinando os modelos estrategicamente — uma base produtizada com camadas de personalização — você multiplica resultados mantendo a qualidade."
+  - pergunta: "O que é encapsular o conhecimento num produto?"
+    resposta: "Transformar o método em trilhas digitais, frameworks pré-estruturados ou cronogramas automatizados que o cliente consome sem depender da presença do consultor."
 ---
 
 No universo da consultoria, o debate entre modelo de produto e modelo de projeto ganhou força nos últimos anos. Com a crescente demanda por serviços ágeis e escaláveis, consultores enfrentam o desafio de atender mais clientes sem comprometer a qualidade ou a personalização. Nesse contexto, o modelo de produto, uma abordagem centrada na replicação e automatização, surge como uma tendência promissora.

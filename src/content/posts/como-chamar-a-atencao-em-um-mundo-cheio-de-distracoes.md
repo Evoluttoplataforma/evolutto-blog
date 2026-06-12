@@ -4,6 +4,21 @@ description: "Vivemos na economia da atenção , um cenário onde capturar o olh
 pubDate: 2024-12-03
 category: "Geral"
 author: "Equipe Evolutto"
+seoDescription: "Como chamar a atenção na economia da atenção: com o foco do público caindo de 15 para 8 segundos, descubra os critérios para tornar sua mensagem memorável e converter."
+tldr: "Vivemos a economia da atenção: o ciclo de foco caiu de 15 para 8 segundos. Para capturar o cliente, não basta ter uma mensagem — ela precisa ser memorável e se destacar. O cérebro prioriza só o que sobressai, então capturar atenção exige estratégia e critérios claros."
+keywords:
+  - "economia da atenção"
+  - "chamar atenção"
+  - "marketing"
+  - "mensagem memorável"
+  - "captar clientes"
+faq:
+  - pergunta: "Por que ficou mais difícil chamar a atenção?"
+    resposta: "Porque o ciclo de atenção caiu de 15 para 8 segundos e o excesso de informação faz o cérebro priorizar apenas o que se destaca."
+  - pergunta: "O que torna uma mensagem capaz de capturar atenção?"
+    resposta: "Ser memorável e se destacar do excesso de estímulos — não basta existir, precisa sobressair com estratégia."
+  - pergunta: "Atenção é mesmo tão valiosa?"
+    resposta: "Sim. Na economia da atenção, ela é um recurso escasso, o novo ouro — e capturá-la é o primeiro passo para converter curiosos em clientes."
 ---
 
 Vivemos na <strong>economia da atenção</strong>, um cenário onde capturar o olhar do cliente, mesmo que por alguns segundos, é um dos maiores desafios de quem empreende ou presta consultoria. Com um ciclo de atenção reduzido de 15 para 8 segundos nos últimos anos, como destacado na Masterclass de Marketing do Evolutto, a disputa pelo foco do público é intensa – e para vencer, é preciso estratégia.

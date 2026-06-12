@@ -17,3 +17,13 @@ body { font-family: 'Inter', sans-serif; }
 .prose-evolutto blockquote { border-left: 3px solid #3363ff; padding-left: 1rem; color: #57534e; font-style: italic; margin: 1.5rem 0; }
 .prose-evolutto strong { color: #18191b; }
 .prose-evolutto img { border-radius: 1rem; margin: 1.5rem 0; }
+
+/* Tabelas */
+.prose-evolutto table { width: 100%; border-collapse: collapse; margin: 1.75rem 0; font-size: .95rem; border: 1px solid #e7e5e4; border-radius: .9rem; overflow: hidden; display: table; }
+.prose-evolutto th { background: #3363ff; color: #fff; font-weight: 700; text-align: left; padding: .85rem 1rem; font-size: .8rem; text-transform: uppercase; letter-spacing: .03em; }
+.prose-evolutto td { padding: .8rem 1rem; border-top: 1px solid #eceae8; vertical-align: top; color: #3f424b; }
+.prose-evolutto tbody tr:nth-child(even) td { background: #f7f7f5; }
+.prose-evolutto table a { word-break: break-word; }
+/* rolagem horizontal no mobile */
+.prose-evolutto { overflow-x: auto; }
+@media (max-width: 640px) { .prose-evolutto table { font-size: .85rem; } .prose-evolutto th, .prose-evolutto td { padding: .6rem .7rem; } }

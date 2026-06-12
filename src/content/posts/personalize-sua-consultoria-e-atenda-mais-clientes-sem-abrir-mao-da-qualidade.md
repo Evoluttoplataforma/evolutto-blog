@@ -4,6 +4,21 @@ description: "Imagine a seguinte situação: você está na estrada, indo para m
 pubDate: 2024-10-24
 category: "Atendimento"
 author: "Equipe Evolutto"
+seoDescription: "Personalize sua consultoria e atenda mais clientes sem perder qualidade: a digitalização permite alcançar clientes em qualquer lugar mantendo proximidade e personalização."
+tldr: "Deslocamentos e reuniões presenciais consomem horas que poderiam atender mais clientes ou ficar com a família. A consultoria digital permite alcançar clientes em qualquer lugar com eficiência e personalização — o desafio é fazer essa transição sem perder a proximidade e a qualidade do atendimento."
+keywords:
+  - "personalizar consultoria"
+  - "consultoria digital"
+  - "atender mais clientes"
+  - "qualidade no atendimento"
+  - "digitalização"
+faq:
+  - pergunta: "Consultoria digital perde a personalização?"
+    resposta: "Não precisa. Com a plataforma certa, dá para combinar eficiência e personalização, mantendo a proximidade mesmo atendendo à distância."
+  - pergunta: "Como atender mais clientes sem deslocamentos?"
+    resposta: "Migrando para um modelo de consultoria digital que alcança clientes em qualquer lugar, sem as horas perdidas no trânsito."
+  - pergunta: "Qual o maior desafio da transição para o digital?"
+    resposta: "Fazer a mudança do presencial para o digital sem perder a proximidade e a qualidade que o cliente espera."
 ---
 
 <p class="zw-paragraph heading0" data-header="0" data-textformat="{&quot;fgc&quot;:&quot;rgb(0, 0, 0)&quot;,&quot;size&quot;:&quot;12.00&quot;,&quot;type&quot;:&quot;text&quot;}" data-margin-bottom="12pt" data-margin-top="12pt" data-hd-info="0" data-line-height="1.2" data-doc-id="2003266000000708007" data-doc-type="writer">Imagine a seguinte situação: você está na estrada, indo para mais uma reunião presencial. O trânsito é intenso, e o tempo de deslocamento consome horas que poderiam ser melhor aproveitadas atendendo outros clientes ou, quem sabe, dedicando-se a sua família. Essa era a realidade de muitos consultores tradicionais até pouco tempo atrás, até que a digitalização transformou radicalmente o modo de prestar serviços de consultoria.</p>

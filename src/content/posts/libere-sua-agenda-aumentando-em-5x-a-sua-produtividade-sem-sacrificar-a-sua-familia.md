@@ -4,6 +4,21 @@ description: "O mercado de consultoria está em plena transformação. Consultor
 pubDate: 2024-10-08
 category: "Disrupção"
 author: "Equipe Evolutto"
+seoDescription: "Libere sua agenda e aumente 5x a produtividade sem sacrificar a família: migre da venda de horas para um modelo que valoriza o valor gerado, não o tempo dedicado."
+tldr: "Vender horas cria um teto financeiro e pessoal: para ganhar mais, você precisa trabalhar mais. Migrar para um modelo que valoriza o valor gerado (não o tempo dedicado) libera a agenda, multiplica a produtividade e devolve tempo para a vida pessoal — sem sacrificar a família."
+keywords:
+  - "liberar agenda"
+  - "produtividade consultoria"
+  - "venda de horas"
+  - "valor gerado"
+  - "escalar consultoria"
+faq:
+  - pergunta: "Por que o modelo de venda de horas está ultrapassado?"
+    resposta: "Porque atrela a renda ao tempo: para ganhar mais é preciso trabalhar mais, criando um teto financeiro e pessoal insustentável."
+  - pergunta: "Como liberar a agenda na consultoria?"
+    resposta: "Migrando para um modelo que cobra pelo valor gerado, com processos e tecnologia que reduzem a dependência do seu tempo."
+  - pergunta: "Vender horas reflete o impacto que você gera?"
+    resposta: "Não. O cliente paga pelo resultado no negócio dele, não pelas suas horas — por isso o modelo por valor é mais justo e escalável."
 ---
 
 O mercado de consultoria está em plena transformação. Consultores de todos os tamanhos, que antes se sustentavam num modelo tradicional de venda de horas, estão sendo desafiados a migrar para um modelo que valorize não o tempo dedicado, mas o valor gerado. Esse movimento, além de necessário, é estratégico para quem deseja escalar e se destacar num mercado cada vez mais competitivo.

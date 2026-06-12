@@ -5,6 +5,21 @@ pubDate: 2024-09-18
 category: "Geral"
 author: "Equipe Evolutto"
 cover: "/wp-content/uploads/2024/09/Captura-de-Tela-2024-09-18-as-16.23.42.png"
+seoDescription: "Programa Deep Dive: imersão presencial na Praia Mole (Florianópolis) onde Igor Furniel desafiou consultores a transformar suas consultorias em potências de mercado."
+tldr: "O Programa Deep Dive foi uma imersão presencial de três dias na Praia Mole (Florianópolis), nos dias 11, 12 e 13 de setembro, onde Igor Furniel (CEO do Grupo NEST) desafiou consultores a repensar estratégias e transformar suas consultorias em verdadeiras potências de mercado."
+keywords:
+  - "Programa Deep Dive"
+  - "imersão para consultores"
+  - "Igor Furniel"
+  - "evento Evolutto"
+  - "transformar consultoria"
+faq:
+  - pergunta: "O que é o Programa Deep Dive?"
+    resposta: "Uma imersão presencial de três dias para consultores repensarem estratégias e transformarem suas consultorias em potências de mercado, conduzida por Igor Furniel."
+  - pergunta: "Onde e quando aconteceu o Deep Dive?"
+    resposta: "Na Praia Mole, em Florianópolis, nos dias 11, 12 e 13 de setembro."
+  - pergunta: "Para quem é o Deep Dive?"
+    resposta: "Para consultores que querem não apenas sobreviver, mas prosperar em um mercado cada vez mais competitivo."
 ---
 
 <p class="zw-paragraph heading0" data-header="0" data-textformat="{&quot;size&quot;:&quot;12.00&quot;,&quot;fgc&quot;:&quot;rgb(0, 0, 0)&quot;,&quot;type&quot;:&quot;text&quot;}" data-margin-bottom="12pt" data-margin-top="12pt" data-hd-info="0" data-line-height="1.2" data-doc-id="2003266000000595118" data-doc-type="writer">Nos dias <a href="/programa-deep-dive-2a-edicao">11, 12 e 13 de setembro</a>, a Praia Mole, em Florianópolis, se transformou no cenário perfeito para uma experiência única. O <strong>Programa Deep Dive</strong>, não foi apenas mais um evento corporativo — foi um ponto de virada para consultores que desejam não apenas sobreviver, mas prosperar em um mercado cada vez mais competitivo.</p>

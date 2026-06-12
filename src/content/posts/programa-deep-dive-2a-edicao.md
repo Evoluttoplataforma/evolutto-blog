@@ -4,6 +4,21 @@ description: "https://youtube.com/shorts/Abm-08KCRrk?feature=share   Depois de 
 pubDate: 2024-09-14
 category: "Geral"
 author: "Equipe Evolutto"
+seoDescription: "Deep Dive 2ª edição: três dias de imersão para consultores saírem com estratégias que movem a agulha do negócio e colocarem os insights em prática."
+tldr: "A 2ª edição do Deep Dive foram três dias intensos de imersão em que os consultores se aprofundaram nas estratégias que realmente movem a agulha do negócio — filtrando o essencial, eliminando ruído e saindo da teoria para a execução prática."
+keywords:
+  - "Deep Dive 2ª edição"
+  - "imersão para consultores"
+  - "estratégia de negócios"
+  - "execução"
+  - "evento Evolutto"
+faq:
+  - pergunta: "O que foi a 2ª edição do Deep Dive?"
+    resposta: "Três dias intensos de imersão para consultores se aprofundarem nas estratégias que movem a agulha do negócio e voltarem prontos para executar."
+  - pergunta: "O Deep Dive é teórico?"
+    resposta: "Não. Vai além da teoria: o foco é agir, executando com precisão as estratégias trabalhadas na imersão."
+  - pergunta: "O que os participantes levam do Deep Dive?"
+    resposta: "Clareza estratégica e insights acionáveis para gerir com precisão e identificar as oportunidades que trazem resultados tangíveis."
 ---
 
 https://youtube.com/shorts/Abm-08KCRrk?feature=share

@@ -4,6 +4,21 @@ description: "O modelo tradicional de consultoria, baseado na venda de horas de 
 pubDate: 2024-10-31
 category: "Disrupção"
 author: "Equipe Evolutto"
+seoDescription: "Transforme sua consultoria trabalhando menos e sem perder qualidade: compartilhe responsabilidades com o cliente e use plataformas digitais para ampliar o alcance."
+tldr: "O modelo de venda de horas limita o crescimento porque atrela a entrega ao seu tempo finito. Transformar a consultoria — compartilhando responsabilidades com o cliente e usando plataformas digitais como o Evolutto — amplia o alcance e otimiza a entrega sem comprometer a qualidade."
+keywords:
+  - "trabalhar menos consultoria"
+  - "venda de horas"
+  - "escalar consultoria"
+  - "plataforma digital"
+  - "qualidade na entrega"
+faq:
+  - pergunta: "Por que vender horas limita o crescimento da consultoria?"
+    resposta: "Porque o tempo é finito: depender dele restringe quantos clientes você atende e sobrecarrega sua carga de trabalho."
+  - pergunta: "Como atender mais clientes trabalhando menos?"
+    resposta: "Compartilhando responsabilidades com o cliente e usando plataformas digitais para ampliar o alcance e otimizar a entrega."
+  - pergunta: "Trabalhar menos significa entregar menos qualidade?"
+    resposta: "Não. Com processos e tecnologia, dá para ampliar o alcance mantendo ou elevando a qualidade da entrega."
 ---
 
 <p class="zw-paragraph heading0" data-header="0" data-textformat="{&quot;fgc&quot;:&quot;rgb(0, 0, 0)&quot;,&quot;size&quot;:&quot;12.00&quot;,&quot;type&quot;:&quot;text&quot;}" data-margin-bottom="12pt" data-margin-top="12pt" data-hd-info="0" data-line-height="1.2" data-doc-id="2003266000000730020" data-doc-type="writer">O modelo tradicional de consultoria, baseado na venda de horas de trabalho, tem mostrado suas limitações no crescimento sustentável de negócios de consultoria. Ao depender diretamente do tempo disponível, consultores enfrentam o desafio de atingir novos clientes sem sobrecarregar sua carga de trabalho.</p>

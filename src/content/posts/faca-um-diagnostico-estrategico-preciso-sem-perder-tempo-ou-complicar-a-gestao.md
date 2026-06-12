@@ -21,7 +21,7 @@ faq:
     resposta: "A matriz SWOT, o framework de Isac Adizes e o conceito Jobs to be Done, combinados, tornam a análise uma vantagem competitiva."
 ---
 
-O diagnóstico estratégico não é apenas uma etapa preliminar de planejamento; é um processo contínuo e dinâmico que define a capacidade de adaptação e crescimento de uma empresa. Em um mercado competitivo e em constante transformação, compreender o ambiente interno e externo da organização é indispensável para traçar um caminho sustentável e assertivo.
+O <a href="https://orbitgestao.com.br" target="_blank" rel="noopener">diagnóstico estratégico</a> não é apenas uma etapa preliminar de planejamento; é um processo contínuo e dinâmico que define a capacidade de adaptação e crescimento de uma empresa. Em um mercado competitivo e em constante transformação, compreender o ambiente interno e externo da organização é indispensável para traçar um caminho sustentável e assertivo.
 
 Este guia explora profundamente como ferramentas consagradas, como a matriz SWOT e o framework de Isac Adizes, combinadas a abordagens modernas, como o conceito "Jobs to be Done", podem transformar a análise estratégica em uma vantagem competitiva duradoura.
 <h3>Parte 1: Ferramentas Fundamentais do Diagnóstico Estratégico</h3>

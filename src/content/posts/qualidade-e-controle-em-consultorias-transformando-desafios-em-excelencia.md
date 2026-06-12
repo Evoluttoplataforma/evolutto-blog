@@ -28,7 +28,7 @@ faq:
 
 <span style="font-weight: 400;">Toda consultoria é obrigada a ter um entregável, ou seja, é crucial definir claramente os resultados esperados e assegurar que cada projeto atenda a esses critérios. Um projeto bem definido é um marco de transformação, seja na implementação de um sistema de controle de estoque ou na reestruturação financeira de uma empresa.</span>
 
-<span style="font-weight: 400;">Sendo assim, para garantir a qualidade, é vital utilizar ferramentas que permitam a auditoria e o monitoramento contínuo dos processos. O Evolutto oferece recursos que facilitam a gestão da qualidade, como o controle minucioso do atendimento, onde todos os chamados ficam registrados com um tempo de resposta previamente estipulado - importante para a troca de presença por disponibilidade​​.</span>
+<span style="font-weight: 400;">Sendo assim, para garantir a qualidade, é vital utilizar ferramentas que permitam a auditoria e o monitoramento contínuo dos processos. O Evolutto oferece recursos que facilitam a <a href="https://templum.com.br" target="_blank" rel="noopener">gestão da qualidade</a>, como o controle minucioso do atendimento, onde todos os chamados ficam registrados com um tempo de resposta previamente estipulado - importante para a troca de presença por disponibilidade​​.</span>
 
 <span style="font-weight: 400;">Além disso, a plataforma permite o acompanhamento do cronograma e das tarefas em tempo real, permitindo que você acompanhe o progresso dos projetos para identificar rapidamente quando o seu cliente começa a desengajar e tomar ações corretivas.</span><b></b>
 <h2></h2>

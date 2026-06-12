@@ -35,7 +35,7 @@ faq:
 
 <span style="font-weight: 400;">Ela precisa conter três elementos essenciais:</span>
 <ul>
- 	<li style="font-weight: 400;" aria-level="1"><b>Promessa clara</b><span style="font-weight: 400;"> (ex: “Conquiste a certificação PBQPH em tempo recorde”)</span><span style="font-weight: 400;">
+ 	<li style="font-weight: 400;" aria-level="1"><b>Promessa clara</b><span style="font-weight: 400;"> (ex: “Conquiste a <a href="https://templum.com.br" target="_blank" rel="noopener">certificação PBQPH</a> em tempo recorde”)</span><span style="font-weight: 400;">
 
 </span></li>
  	<li style="font-weight: 400;" aria-level="1"><b>Dor e desejo do cliente</b><span style="font-weight: 400;"> (ex: “Não perca contratos por falta de certificação”)</span><span style="font-weight: 400;">
